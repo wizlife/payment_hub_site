@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "morning-2026-11-30-63efead53e59",
+  "channel": "morning",
+  "date": "2026-11-30",
+  "title": "2026-11-30 조간스크랩",
+  "items": [
+    {
+      "id": "morning-2026-11-30-63efead53e59-001",
+      "articleId": "article-7ceefd347397432822f28385",
+      "rank": 1,
+      "title": "‘2037년 65세 정년’ 與주도 입법 초읽기",
+      "publisher": "세계일보",
+      "url": "https://n.news.naver.com/article/022/0004179009",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-11-30-63efead53e59-002",
+      "articleId": "article-043956acaa1ee2428f6c15e9",
+      "rank": 2,
+      "title": "\"시총 미달해도 이익 충족 땐 관리종목 제외\"",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005611233",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-11-30-63efead53e59-003",
+      "articleId": "article-c858b4ccac0b35a5d319f189",
+      "rank": 3,
+      "title": "증안펀드 운용지침 바꿨다",
+      "publisher": "머니투데이",
+      "url": "https://n.news.naver.com/article/008/0005447979",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-11-30-63efead53e59-004",
+      "articleId": "article-48a5539078f3d7249c899f6c",
+      "rank": 4,
+      "title": "토크노믹스 시대 개막…'회사채 토큰' 나온다",
+      "publisher": "한국경제",
+      "url": "https://n.news.naver.com/article/015/0005359565",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-11-30-63efead53e59-005",
+      "articleId": "article-66572e7ea7655a6cf071835c",
+      "rank": 5,
+      "title": "쇼핑·송금 새판 … 네카오 '원화 코인' 전쟁",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005770521",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-11-30-63efead53e59-006",
+      "articleId": "article-2737b49a8285524593a1f4fe",
+      "rank": 6,
+      "title": "금융 접근성 높인다더니… 공동 디지털 점포 1년째 '답보'",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005611282",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-11-30-63efead53e59-007",
+      "articleId": "article-3795a3a485077c7a8ce64178",
+      "rank": 7,
+      "title": "\"사이버 공격 막아라\" 기업은행, 모의해킹 긴급 확대...4대은행도 총력전",
+      "publisher": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2652867",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-11-30-63efead53e59-008",
+      "articleId": "article-a05c56130e2bf0679cba74b5",
+      "rank": 8,
+      "title": "징계에 막힌 임원 승진, 금융사 '인사족쇄' 푼다",
+      "publisher": "한국경제",
+      "url": "https://n.news.naver.com/article/015/0005359159",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-11-30-63efead53e59-009",
+      "articleId": "article-1933838510dcc6bbb057dc5f",
+      "rank": 9,
+      "title": "차기 4개 은행장 이번주 윤곽…KB·신한·하나 최종후보 발표",
+      "publisher": "이데일리",
+      "url": "https://n.news.naver.com/article/018/0006416981",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-11-30-63efead53e59-010",
+      "articleId": "article-30b6821a2ff2d2af292bacfd",
+      "rank": 10,
+      "title": "[이번주 한국은행 및 금융위·금감원 일정]",
+      "publisher": "연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447120",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    }
+  ]
+}
