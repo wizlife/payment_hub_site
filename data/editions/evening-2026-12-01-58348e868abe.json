@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "id": "evening-2026-12-01-58348e868abe",
+  "channel": "evening",
+  "date": "2026-12-01",
+  "title": "2026-12-01 지급결제 아침 스크랩",
+  "items": [
+    {
+      "id": "evening-2026-12-01-58348e868abe-001",
+      "articleId": "article-86fd9032d3b5f1bbcb085942",
+      "rank": 1,
+      "title": "내년 5월부터 잠자는 카트포인트, 지역사랑상품권으로 바꿔 쓴다",
+      "publisher": "segyebiz.com",
+      "url": "http://www.segyebiz.com/newsView/20261130513722?OutUrl=naver",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-11-30T15:34:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-002",
+      "articleId": "article-155187c616ccc864047956a1",
+      "rank": 2,
+      "title": "행정안전부, 카드포인트의 지역사랑상품권 전환 업무협약 [TF사진관]",
+      "publisher": "news.tf.co.kr",
+      "url": "https://news.tf.co.kr/read/photomovie/2394909.htm",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-11-30T11:41:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-003",
+      "articleId": "article-8f85dd3e4f38d2886d22c580",
+      "rank": 3,
+      "title": "BIS, 오픈파이낸스 속 빅테크 경고...韓 마이데이터도 남 일 아니다",
+      "publisher": "raonnews.com",
+      "url": "https://www.raonnews.com/news/article.html?no=63177",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-11-30T08:32:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-004",
+      "articleId": "article-52743a486600f77ac8e61273",
+      "rank": 4,
+      "title": "금주 한국은행 및 금융당국(금융위·금감원) 주요일정",
+      "publisher": "조세일보",
+      "url": "http://www.joseilbo.com/news/news_read.php?class=18&grp=&uid=580686",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-11-30T07:03:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-005",
+      "articleId": "article-b49930a0e343f34bac12bce4",
+      "rank": 5,
+      "title": "잇단 해킹에 저축은행 해외 IP 접속 제한...보안 강화 속도",
+      "publisher": "아주경제",
+      "url": "https://www.ajunews.com/view/20261130104730360",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-11-30T11:16:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-006",
+      "articleId": "article-c6555bb3b2bc50b4a26bbadb",
+      "rank": 6,
+      "title": "[원화 코인 판읽기]발행 길 열려도...외국환거래법 개정 없인 못쓴다",
+      "publisher": "news.bizwatch.co.kr",
+      "url": "https://news.bizwatch.co.kr/article/finance/2026/11/26/0016",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-11-30T08:30:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-007",
+      "articleId": "article-475e44f26c9b2fe201671728",
+      "rank": 7,
+      "title": "토스뱅크, 스테이블코인 실험 확대...\"기관 간 전송 기술검증\"",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202611301205241677",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-11-30T14:34:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-008",
+      "articleId": "article-2927f7bfef52e88d8036e8b8",
+      "rank": 8,
+      "title": "금투협, 해킹에 16명 개인정보 유출...거래소 이어 금융권 보안망 '비상...",
+      "publisher": "newsworks.co.kr",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904994",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-11-30T17:22:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-009",
+      "articleId": "article-bdd173406aa35071507e2e6e",
+      "rank": 9,
+      "title": "금융당국, 잇따르는 은행권 해킹에···보안 감독 실효성 '도마'",
+      "publisher": "finomy.com",
+      "url": "http://www.finomy.com/news/articleView.html?idxno=268235",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-11-30T15:28:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-010",
+      "articleId": "article-c9f8bbd76f98a6c1c6e798cc",
+      "rank": 10,
+      "title": "가나서 금융기관 사이버 공격...현금 인출 일시 제한",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261201002600099?input=1195m",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T03:24:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-011",
+      "articleId": "article-ed81259208d4917af929b794",
+      "rank": 11,
+      "title": "금융권 해킹 잇따르더니 한국거래소도 뚫렸다... 138명 개인정보 유출",
+      "publisher": "meconomynews.com",
+      "url": "https://www.meconomynews.com/news/articleView.html?idxno=204289",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-11-30T10:22:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-012",
+      "articleId": "article-f501b4b26555b7dcec3828e8",
+      "rank": 12,
+      "title": "금감원, 전자금융업 대주주 변경허가·등록 제도 안내",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261130_0003888800",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-11-30T15:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-013",
+      "articleId": "article-ef8063ad7d7373cd2bc718b9",
+      "rank": 13,
+      "title": "신한은행 베트남, 해킹 시도에 선제 대응...고객자산 보호 총력",
+      "publisher": "sateconomy.co.kr",
+      "url": "https://sateconomy.co.kr/news/view/1065608989143850",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-11-30T19:36:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-014",
+      "articleId": "article-570ee5b6f0bc4509468396e4",
+      "rank": 14,
+      "title": "iM뱅크, AI 기반 '음성송금' 서비스 출시",
+      "publisher": "idaegu.co.kr",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=566936",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-11-30T21:24:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-015",
+      "articleId": "article-4e96a7ff2aa1fa19ee407a11",
+      "rank": 15,
+      "title": "[기자수첩] 증권사 개인정보 유출, 반복되는 사고보다 무거운 보안 책임",
+      "publisher": "smartbizn.com",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=161043",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-11-30T15:46:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-016",
+      "articleId": "article-c626b5b6bb1766d627389bdf",
+      "rank": 16,
+      "title": "금융위, 오늘 금융권 긴급회의...10조원대 증안펀드 가동 주목",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261130013800002?input=1195m",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-11-30T07:51:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-017",
+      "articleId": "article-ac9ab2f4770ff32e05e8d477",
+      "rank": 17,
+      "title": "은행권 주담대 금리 연 5% 육박...중기대출과 역전 폭 역대 최대",
+      "publisher": "전자신문",
+      "url": "https://www.etnews.com/20261130000022",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-11-30T08:39:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-018",
+      "articleId": "article-9cd63b268196a6b0796a84c2",
+      "rank": 18,
+      "title": "기준금리 인상에 은행권 예금금리 ‘들썩’...국민·우리은행 줄인상",
+      "publisher": "헤럴드경제",
+      "url": "https://biz.heraldcorp.com/article/10953265?ref=naver",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-11-30T08:48:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-019",
+      "articleId": "article-b8194d15e7a45917522abe9b",
+      "rank": 19,
+      "title": "한국은행, 국제 기후금융 협의체 부의장 맡는다...이지호 부총재보 선임",
+      "publisher": "아주경제",
+      "url": "https://www.ajunews.com/view/20261130085900783",
+      "category": "한국은행·금융위 인사",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "evening-2026-12-01-58348e868abe-020",
+      "articleId": "article-e404703cbf2e36d9aba153fc",
+      "rank": 20,
+      "title": "금융위 '세대교체' 인사태풍·금감원 승진인사 '반토막'?..엇갈린 표정",
+      "publisher": "머니투데이",
+      "url": "https://www.mt.co.kr/finance/2026/12/01/2026113012575739891",
+      "category": "한국은행·금융위 인사",
+      "categoryBasis": "source"
+    }
+  ]
+}
