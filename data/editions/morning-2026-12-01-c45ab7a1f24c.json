@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "morning-2026-12-01-c45ab7a1f24c",
+  "channel": "morning",
+  "date": "2026-12-01",
+  "title": "2026-12-01 조간스크랩",
+  "items": [
+    {
+      "id": "morning-2026-12-01-c45ab7a1f24c-001",
+      "articleId": "article-47719ba93068a5b0a079efc1",
+      "rank": 1,
+      "title": "카드포인트, 지역사랑상품권으로 바꿔 쓴다...\"할인, 캐시백도 추진\"",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005611679",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-01-c45ab7a1f24c-002",
+      "articleId": "article-e3e7c571535a173456f63cea",
+      "rank": 2,
+      "title": "한일 상의 “출입국 간소화·청년 채용 확대”… 양국 의원연맹, 특별결의문 채택으로 화답",
+      "publisher": "서울신문",
+      "url": "https://n.news.naver.com/article/081/0003704692",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-01-c45ab7a1f24c-003",
+      "articleId": "article-41b238d086c7128bf57e6346",
+      "rank": 3,
+      "title": "해외 코인거래소 M&A로 몸집 확장…韓 지분 규제로 '갈라파고스' 위기",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005611913",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-01-c45ab7a1f24c-004",
+      "articleId": "article-0d8303ceafc6fbe62c126936",
+      "rank": 4,
+      "title": "\"또 털리면 큰일\"… 플랫폼업계 'AI비서 접근금지' 잇따라",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005611888",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-01-c45ab7a1f24c-005",
+      "articleId": "article-b99302bb1ee501dfb7ba907d",
+      "rank": 5,
+      "title": "반도체 호황에 AI 수출 4배 넘게 뛰어도… 일자리 유발효과는 고작 20%",
+      "publisher": "한국일보",
+      "url": "https://n.news.naver.com/article/469/0000968624",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-01-c45ab7a1f24c-006",
+      "articleId": "article-c5df78ab284c83280152ccb6",
+      "rank": 6,
+      "title": "\"빚투 개미들, 7% 이자 어쩌나\"…신용대출 가계 부실 '뇌관' 우려",
+      "publisher": "이데일리",
+      "url": "https://n.news.naver.com/article/018/0006417622",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-01-c45ab7a1f24c-007",
+      "articleId": "article-8d57692eee8c8f0b9d5b7ecf",
+      "rank": 7,
+      "title": "김민석 \"초과세수 국민배당, 확정 아니고 현금 지원 고정 아냐\"",
+      "publisher": "뉴스1",
+      "url": "https://n.news.naver.com/article/421/0009318865",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-01-c45ab7a1f24c-008",
+      "articleId": "article-d16c89373aaae590efe44f70",
+      "rank": 8,
+      "title": "올해 집 사는 데 쓴 사내대출 8천억 돌파",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005771047",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-01-c45ab7a1f24c-009",
+      "articleId": "article-d3fb39cda080c4c80d54ec88",
+      "rank": 9,
+      "title": "금융위 '세대교체' 인사태풍·금감원 승진인사 '반토막'?..엇갈린 표정",
+      "publisher": "머니투데이",
+      "url": "https://n.news.naver.com/article/008/0005448431",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-01-c45ab7a1f24c-010",
+      "articleId": "article-8f411371380b02a0efa679fd",
+      "rank": 10,
+      "title": "차기 국민은행장에 서기원 부행장 내정… 72년생 깜짝 발탁",
+      "publisher": "서울신문",
+      "url": "https://n.news.naver.com/article/081/0003704750",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    }
+  ]
+}
