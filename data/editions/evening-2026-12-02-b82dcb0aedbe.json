@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "evening-2026-12-02-b82dcb0aedbe",
+  "channel": "evening",
+  "date": "2026-12-02",
+  "title": "2026-12-02 지급결제 아침 스크랩",
+  "items": [
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-001",
+      "articleId": "article-ad35b24bb44dc9ab32494ff5",
+      "rank": 1,
+      "title": "국민성장펀드, AI 분야 매년 10조 투자...'민관합동 AX 추진단' 가동",
+      "publisher": "뉴스1",
+      "url": "https://www.news1.kr/finance/general-finance/6371756",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T16:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-002",
+      "articleId": "article-0ee7289ab0a8382dfebe00b1",
+      "rank": 2,
+      "title": "글로벌 시장 규모만 1.4조 달러...韓도 AI커머스 생태계 키운다",
+      "publisher": "서울경제",
+      "url": "https://www.sedaily.com/article/20121444?ref=naver",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T18:09:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-003",
+      "articleId": "article-b243bf5fbf56c71896b791c4",
+      "rank": 3,
+      "title": "이체서 예금까지...AI비서 단계적 허용",
+      "publisher": "서울경제",
+      "url": "https://www.sedaily.com/article/20121415?ref=naver",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T17:49:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-004",
+      "articleId": "article-9c21a2741341ba49300b7e7c",
+      "rank": 4,
+      "title": "해외 코인거래소 '레퍼럴' 겨눈 금융당국...추천인도 처벌 가능",
+      "publisher": "전자신문",
+      "url": "https://www.etnews.com/20261201000429",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T17:04:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-005",
+      "articleId": "article-b0d42ad84fdce150779ec38d",
+      "rank": 5,
+      "title": "금융결제원에서 열린 금융권 AX 추진 방안 발표 간담회",
+      "publisher": "newspim.com",
+      "url": "https://www.newspim.com/news/view/20261201001178",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T17:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-006",
+      "articleId": "article-9244a18da568497c2917c307",
+      "rank": 6,
+      "title": "카드사 AI 결제 실증 속도, 국내 공통 결제 표준 구축",
+      "publisher": "dnews.co.kr",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011231228330434",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T16:40:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-007",
+      "articleId": "article-69732a9a8034656eed0af194",
+      "rank": 7,
+      "title": "AI에 돈 더 풀고 금융 규제 다시 짠다...‘금융·AI 선순환’ 시동",
+      "publisher": "조세일보",
+      "url": "http://www.joseilbo.com/news/news_read.php?class=18&grp=&uid=580846",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T16:01:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-008",
+      "articleId": "article-d206016a1c7038f27271282e",
+      "rank": 8,
+      "title": "사람대신 결제하는 AI...‘지급지시업’으로 에이전틱 커머스 길 튼다",
+      "publisher": "zdnet.co.kr",
+      "url": "https://zdnet.co.kr/view/?no=20261201110812",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T16:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-009",
+      "articleId": "article-cbb3978b8ef21b6dcb91d0a4",
+      "rank": 9,
+      "title": "FIU, 메신저·SNS 타고 번지는 불법 가상자산 영업 잡는다...신고 매뉴얼...",
+      "publisher": "newsprime.co.kr",
+      "url": "http://www.newsprime.co.kr/news/article.html?no=757282",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T14:18:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-010",
+      "articleId": "article-f7109bdf119597629c49e5d1",
+      "rank": 10,
+      "title": "금융권 AI 예산 1450억·클라우드 3980억...AI 자체 구축 89.9%",
+      "publisher": "조세일보",
+      "url": "http://www.joseilbo.com/news/news_read.php?class=18&grp=&uid=580797",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T10:46:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-011",
+      "articleId": "article-0e4205b155c92a8e6ee456af",
+      "rank": 11,
+      "title": "케이뱅크, 외국인 서비스 개시...내년 해외송금·오픈뱅킹까지 확대",
+      "publisher": "디지털타임스",
+      "url": "https://www.dt.co.kr/article/12098180?ref=naver",
+      "category": "지급결제·인증·보안",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T10:50:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-012",
+      "articleId": "article-37e9606e4745bb249ab1fd91",
+      "rank": 12,
+      "title": "NH투자증권, 일부 개인정보 유출 확인...긴급 보안 조치",
+      "publisher": "데일리안",
+      "url": "https://www.dailian.co.kr/news/view/1721906/?sc=Naver",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T14:20:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-013",
+      "articleId": "article-98b3bea929ac1ace9357780c",
+      "rank": 13,
+      "title": "국민은행, 예금토큰으로 지급결제 혁신 가속...디지털자산 시대 금융 주...",
+      "publisher": "upkoreanews.kr",
+      "url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101465",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T12:19:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-014",
+      "articleId": "article-2df74ea6342a0a56db78c1ca",
+      "rank": 14,
+      "title": "[단독] CJ ONE, 자체 간편결제 접는다...'CJ페이' 출시 3년 만에 종료",
+      "publisher": "뉴스1",
+      "url": "https://www.news1.kr/industry/distribution/6371815",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T12:48:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-015",
+      "articleId": "article-4e4d3742ad344b4125f9c447",
+      "rank": 15,
+      "title": "두 번째 보험사 해킹···한화생명서 288명 개인정보 유출",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612011705176846",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T17:16:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-016",
+      "articleId": "article-b672d96b19f96c0b257a5516",
+      "rank": 16,
+      "title": "카카오·넷마블, 원화 스테이블코인 기반 게임 결제 생태계 구축",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612010810498285",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T15:32:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-017",
+      "articleId": "article-dc0e71e39d0850b8e6a5af0e",
+      "rank": 17,
+      "title": "AI가 대신 송금·결제한다...금융위, 지급지시업 신설 추진",
+      "publisher": "아주경제",
+      "url": "https://www.ajunews.com/view/20261201111202703",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T16:02:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-018",
+      "articleId": "article-50f6e09236ccaa7202957146",
+      "rank": 18,
+      "title": "치솟는 금리에도 11월 가계대출 2.7조 증가...'이자폭탄' 비상",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261201_0003890913",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T15:23:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-019",
+      "articleId": "article-aba1cfcb383d2ff0e69001d9",
+      "rank": 19,
+      "title": "李대통령 \"기준금리 조정 불가피, 정부가 민생 어려움 덜어야\"",
+      "publisher": "아시아경제",
+      "url": "https://view.asiae.co.kr/article/2026120109471111936",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T11:10:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-02-b82dcb0aedbe-020",
+      "articleId": "article-03c966a2d68806a63f72dfb6",
+      "rank": 20,
+      "title": "저축은행 4%대 예금 다시 늘었다...1년 만기는 절반 넘어",
+      "publisher": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120108511",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-01T15:55:00+09:00"
+    }
+  ]
+}
