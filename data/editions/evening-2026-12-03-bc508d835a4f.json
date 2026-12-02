@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "id": "evening-2026-12-03-bc508d835a4f",
+  "channel": "evening",
+  "date": "2026-12-03",
+  "title": "2026-12-03 지급결제 아침 스크랩",
+  "items": [
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-001",
+      "articleId": "article-78926717b4605cbed51f767f",
+      "rank": 1,
+      "title": "국민은행, 금융결제원과 AI 에이전트 결제 생태계 조성 협약",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612021042595794",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T10:59:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-002",
+      "articleId": "article-827d9f89744013e44a4f673a",
+      "rank": 2,
+      "title": "AI가 대신 결제하는 시대 온다...카카오페이, 금융결제원과 기술 실증",
+      "publisher": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02269766645674584",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T09:40:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-003",
+      "articleId": "article-0a66b603bfbc319c81b332fa",
+      "rank": 3,
+      "title": "카카오페이, 금융결제원과 ‘AI 에이전트 결제’ 기술 실증 나서",
+      "publisher": "한국경제",
+      "url": "https://magazine.hankyung.com/money/article/202612023637c",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T09:16:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-004",
+      "articleId": "article-7b6831b79219dac93fe4ed59",
+      "rank": 4,
+      "title": "국민은행, 금결원 등 17개 기관·기업과 AI 결제 모델 검증 진행",
+      "publisher": "kpinews.kr",
+      "url": "https://www.kpinews.kr/newsView/1065590844992759",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T15:58:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-005",
+      "articleId": "article-3c811bcb741c23d450863aa8",
+      "rank": 5,
+      "title": "[뉴스워커_카카오페이] AI가 결제하는 시대 온다...금융결제원과 공동 기...",
+      "publisher": "newsworker.co.kr",
+      "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=517437",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T13:30:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-006",
+      "articleId": "article-50227d6b55b98c0dc6d60e6f",
+      "rank": 6,
+      "title": "크래프톤, 5270억 대규모 ‘AI 투자’...데이터센터 전담 자회사 설립",
+      "publisher": "서울경제",
+      "url": "https://www.sedaily.com/article/20121679?ref=naver",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T10:31:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-007",
+      "articleId": "article-93f0e3f2c55cf566865f6831",
+      "rank": 7,
+      "title": "금결원, AI 결제 공통 규격 만든다...계좌·카드·간편결제 연동",
+      "publisher": "전자신문",
+      "url": "https://www.etnews.com/20261202000111",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T10:11:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-008",
+      "articleId": "article-458764b01e394825a6f15c7f",
+      "rank": 8,
+      "title": "[뱅크 NOW] KB국민은행·신한금융·신한은행·하나금융·하나은행·우리...",
+      "publisher": "wikileaks-kr.org",
+      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195650",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T18:34:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-009",
+      "articleId": "article-633824ef6f0c16bd120588d8",
+      "rank": 9,
+      "title": "[은행 뉴스브리핑] 농협은행, 직원 주도 'AX혁신대상' 시상",
+      "publisher": "asiatime.co.kr",
+      "url": "https://www.asiatime.co.kr/article/20261202500388",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T18:18:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-010",
+      "articleId": "article-2888393ea9a83923db763e8d",
+      "rank": 10,
+      "title": "[은행 뉴스브리핑] 신한금융, 구룡마을서 '솔선수범 릴레이' 연탄 나눔",
+      "publisher": "asiatime.co.kr",
+      "url": "https://www.asiatime.co.kr/article/20261202500384",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T17:10:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-011",
+      "articleId": "article-ea9e4c0b149cecd744f2c996",
+      "rank": 11,
+      "title": "[더밸류 브리핑] 오늘의 디지털금융 소식...두나무·카카오페이",
+      "publisher": "thevaluenews.co.kr",
+      "url": "http://www.thevaluenews.co.kr/news/view.php?idx=203911",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T16:50:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-012",
+      "articleId": "article-4d6dfac2bf2ed7cfad3b23d9",
+      "rank": 12,
+      "title": "[보험·카드24시] 토스인컴, '연말정산 미리보기' 90만 돌파 外",
+      "publisher": "news.dealsitetv.com",
+      "url": "https://news.dealsitetv.com/articles/179535",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T15:28:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-013",
+      "articleId": "article-7f94794c53e01088de97581d",
+      "rank": 13,
+      "title": "잠자는 2조1000억원 깨운다...카드업계, 지역화폐 전환 본격 대비",
+      "publisher": "newsprime.co.kr",
+      "url": "http://www.newsprime.co.kr/news/article.html?no=757475",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T15:24:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-014",
+      "articleId": "article-173c37d81bd303bb80167bf3",
+      "rank": 14,
+      "title": "iM뱅크, 범 금융권이 함께하는 안전한 AI 에이전트 결제 동참",
+      "publisher": "queen.co.kr",
+      "url": "http://www.queen.co.kr/news/articleView.html?idxno=467262",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T11:20:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-015",
+      "articleId": "article-f0be1596c5dbf74a07e69e1a",
+      "rank": 15,
+      "title": "[재계는 지금] 삼성 TV 플러스, 고객 맞춤형 콘텐츠 라인업 강화 外",
+      "publisher": "dealsite.co.kr",
+      "url": "https://dealsite.co.kr/articles/173943",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T11:16:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-016",
+      "articleId": "article-db01c5f2e0c90ed2a9e98898",
+      "rank": 16,
+      "title": "KB국민은행, AI 대리결제 시대 대비...금융권 공동 인프라 구축",
+      "publisher": "g-enews.com",
+      "url": "https://www.g-enews.com/view.php?ud=202612020935117602cd0bfacc1c_1",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T10:40:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-017",
+      "articleId": "article-c005716a0ffe8073b5bed8b8",
+      "rank": 17,
+      "title": "AI가 대신 쇼핑하고 결제한다...KB국민은행, 생태계 조성 착수",
+      "publisher": "jnilbo.com",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000088826",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T10:29:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-018",
+      "articleId": "article-738f2ac485fca6ec7216abb5",
+      "rank": 18,
+      "title": "AI가 상품 고르고 결제까지...금융권 공동 인프라 구축 나선다",
+      "publisher": "조세일보",
+      "url": "http://www.joseilbo.com/news/news_read.php?class=18&grp=&uid=580901",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T10:22:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-019",
+      "articleId": "article-05fa161a8fbd5bce8f902cf3",
+      "rank": 19,
+      "title": "AI가 쇼핑하고 결제까지...KB국민은행, 차세대 지급결제 인프라 구축 나...",
+      "publisher": "viva100.com",
+      "url": "https://www.viva100.com/article/20261202500400",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T09:58:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-020",
+      "articleId": "article-d05d1f528dd32e108ee197ad",
+      "rank": 20,
+      "title": "KB국민은행, AI가 대신 쇼핑·결제하는 금융서비스 구축 나선다",
+      "publisher": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2655686",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T09:54:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-03-bc508d835a4f-021",
+      "articleId": "article-a23783f46c72ce133825da74",
+      "rank": 21,
+      "title": "[핀포인트] [IBK투자증권] IPO 청약 먹통에 매도 지연까지...전산 안정성...",
+      "publisher": "news.dealsitetv.com",
+      "url": "https://news.dealsitetv.com/articles/179336",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-02T08:02:00+09:00"
+    }
+  ]
+}
