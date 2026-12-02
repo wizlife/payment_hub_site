@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "morning-2026-12-02-14b8be3c5773",
+  "channel": "morning",
+  "date": "2026-12-02",
+  "title": "2026-12-02 조간스크랩",
+  "items": [
+    {
+      "id": "morning-2026-12-02-14b8be3c5773-001",
+      "articleId": "article-370f98ef0c88ff1a661ab86b",
+      "rank": 1,
+      "title": "“AI, 은행 계좌로 돈 보내줘” …내년부터 금융 AI 에이전트로 이체 실험",
+      "publisher": "서울경제",
+      "url": "https://n.news.naver.com/article/011/0004688360",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-02-14b8be3c5773-002",
+      "articleId": "article-11565974f4118dab2c86d48b",
+      "rank": 2,
+      "title": "해외 코인거래소 '레퍼럴' 겨눈 금융당국…추천인도 처벌 가능",
+      "publisher": "전자신문",
+      "url": "https://n.news.naver.com/article/030/0003492024",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-02-14b8be3c5773-003",
+      "articleId": "article-a5a5a9715345bfd86055e4a8",
+      "rank": 3,
+      "title": "7만6000명이 안 찾아간 퇴직연금 1710억원",
+      "publisher": "조선일보",
+      "url": "https://n.news.naver.com/article/023/0004012871",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-02-14b8be3c5773-004",
+      "articleId": "article-e07a5b8b48a37acb21fe5345",
+      "rank": 4,
+      "title": "양자내성암호 빈틈 찾은 앤트로픽…아모데이 “차기모델 훈련 6주 연기”",
+      "publisher": "서울경제",
+      "url": "https://n.news.naver.com/article/011/0004688279",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-02-14b8be3c5773-005",
+      "articleId": "article-2c0602c771c73bb32fb1942b",
+      "rank": 5,
+      "title": "해외 오가는 코인 정보 '한은'에 모인다…닥사, 26개사 전산망 연결",
+      "publisher": "전자신문",
+      "url": "https://n.news.naver.com/article/030/0003491839",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-02-14b8be3c5773-006",
+      "articleId": "article-ab6d800fec4a25068c6ff616",
+      "rank": 6,
+      "title": "농협, 보안 철옹성 구축한다...대규모 보안투자 착수",
+      "publisher": "전자신문",
+      "url": "https://n.news.naver.com/article/030/0003491920",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-02-14b8be3c5773-007",
+      "articleId": "article-f1185c75cb3d5ba5d45ebcf2",
+      "rank": 7,
+      "title": "카카오뱅크·케이뱅크 이어 토스뱅크도 퇴직연금 상품 시장 진출",
+      "publisher": "이데일리",
+      "url": "https://n.news.naver.com/article/018/0006418027",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-02-14b8be3c5773-008",
+      "articleId": "article-64c88a17a74e418c6497d2ad",
+      "rank": 8,
+      "title": "[단독]'배민 지역화폐 연동' 멈췄다…공공앱 지원 사업은 '차일피일'",
+      "publisher": "머니투데이",
+      "url": "https://n.news.naver.com/article/008/0005448985",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-02-14b8be3c5773-009",
+      "articleId": "article-fa42364f532766f4f0f6e131",
+      "rank": 9,
+      "title": "서울시, 내년 3월 외국인 결제 앱 첫선",
+      "publisher": "동아일보",
+      "url": "https://n.news.naver.com/article/020/0003766773",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-02-14b8be3c5773-010",
+      "articleId": "article-3334250c7efe6eb74c94dec7",
+      "rank": 10,
+      "title": "72년생 행장 내세운 '리딩뱅크' KB…은행권 세대교체 빨라지나",
+      "publisher": "머니투데이",
+      "url": "https://n.news.naver.com/article/008/0005449072",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-02-14b8be3c5773-011",
+      "articleId": "article-223220c19f0883b0a559b02d",
+      "rank": 11,
+      "title": "해 넘긴 차기 수협은행장 인선…\"누가 돼도 임원 인사 '부담'\"",
+      "publisher": "머니투데이",
+      "url": "https://n.news.naver.com/article/008/0005449094",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-02-14b8be3c5773-012",
+      "articleId": "article-21409623b2ba428c6199ae59",
+      "rank": 12,
+      "title": "박종복 은행연합회장 \"은행산업 새 항로 개척\"",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005612620",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    }
+  ]
+}
