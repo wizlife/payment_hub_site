@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "id": "evening-2026-12-04-91d8f73f7c0c",
+  "channel": "evening",
+  "date": "2026-12-04",
+  "title": "2026-12-04 지급결제 아침 스크랩",
+  "items": [
+    {
+      "id": "evening-2026-12-04-91d8f73f7c0c-001",
+      "articleId": "article-2b47a9f9dede8a7e961a64f3",
+      "rank": 1,
+      "title": "국민은행, 금융결제원과 협약...AI 에이전트 결제 생태계 조성",
+      "publisher": "bizwnews.com",
+      "url": "http://www.bizwnews.com/news/articleView.html?idxno=153947",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-03T11:12:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-04-91d8f73f7c0c-002",
+      "articleId": "article-786a049ef73c4686c7b297df",
+      "rank": 2,
+      "title": "‘K-에이전트 결제’ 만든다...금융망 연동 공동 실증 착수",
+      "publisher": "zdnet.co.kr",
+      "url": "https://zdnet.co.kr/view/?no=20261203083136",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-03T13:38:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-04-91d8f73f7c0c-003",
+      "articleId": "article-3c5c83aa255273f3eb072032",
+      "rank": 3,
+      "title": "[이성진의 金맥 지도] 외국인도 은행 창구서 오픈뱅킹...은행권엔 새 고...",
+      "publisher": "아주경제",
+      "url": "https://www.ajunews.com/view/20261203142324745",
+      "category": "지급결제·인증·보안",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-03T15:12:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-04-91d8f73f7c0c-004",
+      "articleId": "article-08bc2cc282392948f8e9736d",
+      "rank": 4,
+      "title": "토스뱅크, 체크카드에 '애플 페이' 간편결제 도입",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261203_0003894289",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-03T13:29:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-04-91d8f73f7c0c-005",
+      "articleId": "article-725c396a1cba8fdb187e4543",
+      "rank": 5,
+      "title": "간편결제 선불 수수료 1.68%로 하락... 배민·11번가는 영세 가맹점도 같...",
+      "publisher": "조선일보",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/03/F42E4M25OZGK5IHLTJYZPHYF2E/",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-03T08:36:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-04-91d8f73f7c0c-006",
+      "articleId": "article-c71658811701d145476d86c4",
+      "rank": 6,
+      "title": "금감원, '보안' 망분리 규제 풀어준다...금융사서 외부 해킹 신속 탐지",
+      "publisher": "연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447779",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-03T08:48:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-04-91d8f73f7c0c-007",
+      "articleId": "article-e276de234b66b3a3c6721ae4",
+      "rank": 7,
+      "title": "은행권 “예금토큰 디지털자산법 적용 제외해야...출자 규제도 완화”",
+      "publisher": "서울경제",
+      "url": "https://www.sedaily.com/article/20122001?ref=naver",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-03T06:20:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-04-91d8f73f7c0c-008",
+      "articleId": "article-fcde89e6ea56d4ebbb90e230",
+      "rank": 8,
+      "title": "ECB, 디지털 유로 발행 목표 삭제...한은 예금토큰 실거래도 내년 연기",
+      "publisher": "raonnews.com",
+      "url": "https://www.raonnews.com/news/article.html?no=63293",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-03T08:52:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-04-91d8f73f7c0c-009",
+      "articleId": "article-a6079a7a94d36949b800cfcb",
+      "rank": 9,
+      "title": "해킹 통로 된 '위탁'...금감원, 보험중개사 점검 확대",
+      "publisher": "SBS",
+      "url": "https://biz.sbs.co.kr/article_hub/20000350563?division=NAVER",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-03T11:27:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-04-91d8f73f7c0c-010",
+      "articleId": "article-719b17bb51154322425fdcc3",
+      "rank": 10,
+      "title": "국회 공청회 \"거래소 지분 20% 제한 논란⋯스테이블코인 외환 규율엔 공...",
+      "publisher": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2656396",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-03T13:50:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-04-91d8f73f7c0c-011",
+      "articleId": "article-d9f4f688c68ce864c0b4ad89",
+      "rank": 11,
+      "title": "[단독] 우리은행, 스테이블코인 해외송금 테스트 착수...BNB체인·BPN과 협...",
+      "publisher": "theguru.co.kr",
+      "url": "https://www.theguru.co.kr/news/article.html?no=110547",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-03T09:48:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-04-91d8f73f7c0c-012",
+      "articleId": "article-2c9c62e0f8994506e4b1e4cc",
+      "rank": 12,
+      "title": "외화 선불충전금 타인 양도 허용...유학생 등록금 PG 결제도 가능",
+      "publisher": "노컷뉴스",
+      "url": "https://www.nocutnews.co.kr/news/6616282",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-03T09:01:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-04-91d8f73f7c0c-013",
+      "articleId": "article-0b8eecd69bf1f896061c70b8",
+      "rank": 13,
+      "title": "[단독] 금감원 해킹 긴급점검반 10명 중 보험 전문인력 '0명'",
+      "publisher": "shinailbo.co.kr",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090906",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-03T11:42:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-04-91d8f73f7c0c-014",
+      "articleId": "article-c60afa27d782f0b61e4316e3",
+      "rank": 14,
+      "title": "‘반도체 달러’에 외국인들 코스피 귀환...달러 환율 1321원, 26개월 만에...",
+      "publisher": "경향신문",
+      "url": "https://www.khan.co.kr/article/202612032015005",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-03T20:15:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-04-91d8f73f7c0c-015",
+      "articleId": "article-ca2df72973873f50e4f4181f",
+      "rank": 15,
+      "title": "“일본은행, 이달 금융정책회의서 추가 금리 인상 공산...1.5%로↑”",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261203_0003894240",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-03T13:47:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-04-91d8f73f7c0c-016",
+      "articleId": "article-64012aff335faecb9d6b8ab1",
+      "rank": 16,
+      "title": "기업 밀고 가계 조이자...주담대 5% 육박, 역대급 금리 역전",
+      "publisher": "데일리안",
+      "url": "https://www.dailian.co.kr/news/view/1722653/?sc=Naver",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-03T07:04:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-04-91d8f73f7c0c-017",
+      "articleId": "article-a20f087c3a6be7b2911fc8d3",
+      "rank": 17,
+      "title": "[인사] 금융위원회",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261203189100002?input=1195m",
+      "category": "한국은행·금융위 인사",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "evening-2026-12-04-91d8f73f7c0c-018",
+      "articleId": "article-989aef037537b1c464546cb7",
+      "rank": 18,
+      "title": "[인사] 금융위원회",
+      "publisher": "중앙일보",
+      "url": "https://www.joongang.co.kr/article/25484469",
+      "category": "한국은행·금융위 인사",
+      "categoryBasis": "source"
+    }
+  ]
+}
