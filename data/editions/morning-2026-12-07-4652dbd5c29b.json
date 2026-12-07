@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "morning-2026-12-07-4652dbd5c29b",
+  "channel": "morning",
+  "date": "2026-12-07",
+  "title": "2026-12-07 조간스크랩",
+  "items": [
+    {
+      "id": "morning-2026-12-07-4652dbd5c29b-001",
+      "articleId": "article-28f66f0e6474dced54481a10",
+      "rank": 1,
+      "title": "\"영업 담당자가 내부통제까지\"…금감원, 대출중개법인 관리 강화 주문",
+      "publisher": "머니투데이",
+      "url": "https://n.news.naver.com/article/008/0005450916",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-07-4652dbd5c29b-002",
+      "articleId": "article-7cd02f1462b3ec3cb0d5c138",
+      "rank": 2,
+      "title": "국내도 PQC전환 '발등의 불' 일부 당겼지만 산업은 '아직'",
+      "publisher": "머니투데이",
+      "url": "https://n.news.naver.com/article/008/0005451385",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-07-4652dbd5c29b-003",
+      "articleId": "article-e3ef8c4c54f41a762e8bf637",
+      "rank": 3,
+      "title": "‘비트코인=디지털 금’ 신뢰 흔들...美 금리인상 땐 약세 길어질 듯",
+      "publisher": "서울경제",
+      "url": "https://n.news.naver.com/article/011/0004689606",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-07-4652dbd5c29b-004",
+      "articleId": "article-f3a6dfe2982592f46070e4cc",
+      "rank": 4,
+      "title": "한은 4.1% vs 노무라 2.9%… 내년 韓성장 소비따라 '출렁'",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005774013",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-07-4652dbd5c29b-005",
+      "articleId": "article-08a4bd581dbac81bba088b61",
+      "rank": 5,
+      "title": "컴퓨터·태블릿 20% ‘칩플레이션’… 반도체 호황에 소비자 ‘가격 부담’",
+      "publisher": "서울신문",
+      "url": "https://n.news.naver.com/article/081/0003706463",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-07-4652dbd5c29b-006",
+      "articleId": "article-fc999027439604752f3c31df",
+      "rank": 6,
+      "title": "반도체 성과급은 세계 최고인데... 최고기술책임자 대우는 달랐다",
+      "publisher": "한국일보",
+      "url": "https://n.news.naver.com/article/469/0000969834",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-07-4652dbd5c29b-007",
+      "articleId": "article-c5f1ade8168e03fd6e517055",
+      "rank": 7,
+      "title": "갱신권 안 쓴 전세, 보증금 12% 넘게 올랐다",
+      "publisher": "서울경제",
+      "url": "https://n.news.naver.com/article/011/0004689914",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-07-4652dbd5c29b-008",
+      "articleId": "article-16cf7a0c2c4aea2606ed7765",
+      "rank": 8,
+      "title": "주식으로 돈 벌었다… ‘금융 자산 10억’ 부자, 인구 첫 1% 돌파",
+      "publisher": "국민일보",
+      "url": "https://n.news.naver.com/article/005/0001889547",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-07-4652dbd5c29b-009",
+      "articleId": "article-864a51e12b641ff0b5800cc3",
+      "rank": 9,
+      "title": "나스닥 23시간 문 연다 … 오전 11시부터 거래",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005774032",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-07-4652dbd5c29b-010",
+      "articleId": "article-b37d2e9037ace78c377674f2",
+      "rank": 10,
+      "title": "토스 vs 네이버, 얼굴결제 이어 뉴스도 '격돌'",
+      "publisher": "한국경제",
+      "url": "https://n.news.naver.com/article/015/0005362124",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-07-4652dbd5c29b-011",
+      "articleId": "article-6a6d4edddd0a63e710708784",
+      "rank": 11,
+      "title": "[이번주 한국은행 및 금융위·금감원 일정]",
+      "publisher": "연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448227",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    }
+  ]
+}
