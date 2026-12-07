@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "id": "evening-2026-12-08-ec3eb9a43b03",
+  "channel": "evening",
+  "date": "2026-12-08",
+  "title": "2026-12-08 지급결제 아침 스크랩",
+  "items": [
+    {
+      "id": "evening-2026-12-08-ec3eb9a43b03-001",
+      "articleId": "article-2e22ef8d45f3d4bc889b9123",
+      "rank": 1,
+      "title": "안보의 시대, 한·인도의 새로운 협력 전략[오늘, 세계]",
+      "publisher": "한국일보",
+      "url": "https://www.hankookilbo.com/news/article/A2026120709380002122?did=NA",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-08T04:31:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-08-ec3eb9a43b03-002",
+      "articleId": "article-dd17c04218550a3704efc9a2",
+      "rank": 2,
+      "title": "[단독]공동인증서 PQC 전환 시동...내년 2월 ‘암호체계’ 고도화",
+      "publisher": "서울경제",
+      "url": "https://www.sedaily.com/article/20123769?ref=naver",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-07T17:44:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-08-ec3eb9a43b03-003",
+      "articleId": "article-1b49301ae008da2d14859c84",
+      "rank": 3,
+      "title": "원화 코인 발행 논의 속도 ...업계는 달러 코인 결제ᆞ정산 우선 검토",
+      "publisher": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2657229",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-07T05:56:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-08-ec3eb9a43b03-004",
+      "articleId": "article-06cfa5d15818553a0aa337cd",
+      "rank": 4,
+      "title": "KISA, 내년 PQC 시범전환 5개 분야 확대...9일 민간 가이드라인 발표",
+      "publisher": "thelec.kr",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66442",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-07T14:56:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-08-ec3eb9a43b03-005",
+      "articleId": "article-615726a2f49df9a0ece528f6",
+      "rank": 5,
+      "title": "산업은행 해킹에 주민번호·계좌번호 유출...금융당국 현장점검",
+      "publisher": "thepublic.kr",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=330294",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-07T18:28:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-08-ec3eb9a43b03-006",
+      "articleId": "article-78c32f8c819acc3f13f0d7be",
+      "rank": 6,
+      "title": "광주은행, 해외 IP 접속 금융거래 제한...\"고객 자산 보호 강화\"",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261207_0003898893",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-07T15:21:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-08-ec3eb9a43b03-007",
+      "articleId": "article-46c45f2634edf2d54e618b45",
+      "rank": 7,
+      "title": "증권사, 해킹 위협에 보안 대응 강화···해외 IP 차단 범위 확대",
+      "publisher": "seoulfn.com",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645141",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-07T16:07:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-08-ec3eb9a43b03-008",
+      "articleId": "article-32a9357e70e125e165e64c0d",
+      "rank": 8,
+      "title": "[이슈+] 영국, 토큰화 로드맵에 날짜 박았다...스테이블코인 2027년 10월...",
+      "publisher": "biztribune.co.kr",
+      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=363923",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-07T19:24:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-08-ec3eb9a43b03-009",
+      "articleId": "article-c4e37e5590a17710c6b68e21",
+      "rank": 9,
+      "title": "[사설] 양자내성암호 전환, 국가 안보와 산업 미래 달렸다",
+      "publisher": "헤럴드경제",
+      "url": "https://biz.heraldcorp.com/article/10961181?ref=naver",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-07T11:29:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-08-ec3eb9a43b03-010",
+      "articleId": "article-e3962cbb93fc35b623eedfdb",
+      "rank": 10,
+      "title": "지금은 못 푸는 암호, 미래 기술엔 뚫린다... KISA “양자내성암호 전환...",
+      "publisher": "조선일보",
+      "url": "https://biz.chosun.com/it-science/ict/2026/12/07/4ENIXM3YYRFLPBZNFTQJHNFOXI/",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-07T11:01:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-08-ec3eb9a43b03-011",
+      "articleId": "article-e2c0f964eca0a88e35b27905",
+      "rank": 11,
+      "title": "[대경초대석] 이용준 극동대 교수 “금융보안, 인간 중심 넘어 AI 자율보...",
+      "publisher": "dnews.co.kr",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612060710270720107",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-07T07:20:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-08-ec3eb9a43b03-012",
+      "articleId": "article-6486cf9ba66559168a955216",
+      "rank": 12,
+      "title": "우리은행, 전자서명 활용 확대...한국인터넷진흥원장 표창",
+      "publisher": "mediaus.co.kr",
+      "url": "https://www.mediaus.co.kr/news/articleView.html?idxno=319396",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-07T10:16:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-08-ec3eb9a43b03-013",
+      "articleId": "article-505304cf2ae9d4a05e5d14bf",
+      "rank": 13,
+      "title": "[인터뷰] 김형연 의원의 금융보안 재설계上···취약한 곳을 노리는 공...",
+      "publisher": "womaneconomy.co.kr",
+      "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262028",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-07T15:30:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-08-ec3eb9a43b03-014",
+      "articleId": "article-5ca1c730967c58b3583b2234",
+      "rank": 14,
+      "title": "\"유명 증권사 앱인 줄 알고 깔았는데 가짜?\"...금감원, 소비자경보 발령",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261207_0003898353",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-07T12:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-08-ec3eb9a43b03-015",
+      "articleId": "article-541b07bcf5b22295c9a8b450",
+      "rank": 15,
+      "title": "오르는 은행권 예금금리",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISI20261207_0021559067",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-07T13:23:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-08-ec3eb9a43b03-016",
+      "articleId": "article-3ea1b601db0614f1bfa6ab4d",
+      "rank": 16,
+      "title": "[경제 포커스] 한은 금통위원 “불확실성 커져 기준금리 전망 ‘점도표...",
+      "publisher": "조선일보",
+      "url": "https://biz.chosun.com/policy/policy_sub/2026/12/07/RN74K5F65RGQZBEJNHU6ZPXJWA/",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-07T15:01:00+09:00"
+    }
+  ]
+}
