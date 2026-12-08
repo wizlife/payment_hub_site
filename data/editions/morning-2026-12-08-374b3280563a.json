@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "morning-2026-12-08-374b3280563a",
+  "channel": "morning",
+  "date": "2026-12-08",
+  "title": "2026-12-08 조간스크랩",
+  "items": [
+    {
+      "id": "morning-2026-12-08-374b3280563a-001",
+      "articleId": "article-d541df7d7f12946d4f1a2fb5",
+      "rank": 1,
+      "title": "내년 2월부터 보안 강화된 새 공동인증서 발급 개시",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005774630",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-08-374b3280563a-002",
+      "articleId": "article-dbd658bd67310ea263bc7cd9",
+      "rank": 2,
+      "title": "암호 죄다 깨는 ‘공포의 해커’…다음엔 당신 계좌 노린다",
+      "publisher": "중앙일보",
+      "url": "https://n.news.naver.com/article/025/0003570826",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-08-374b3280563a-003",
+      "articleId": "article-dc71f1966fc271e01336cf9e",
+      "rank": 3,
+      "title": "\"앤트로픽·구글도 중단\" 美안보국 'AI 암호 연구' 제동…中 웃고 있다?",
+      "publisher": "머니투데이",
+      "url": "https://n.news.naver.com/article/008/0005451985",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-08-374b3280563a-004",
+      "articleId": "article-6b613061f6bcdd0a7058b25e",
+      "rank": 4,
+      "title": "사이버 테러, 대기업 공장까지 멈춰세웠다",
+      "publisher": "동아일보",
+      "url": "https://n.news.naver.com/article/020/0003768075",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-08-374b3280563a-005",
+      "articleId": "article-2423b23f9a133c12557b2b98",
+      "rank": 5,
+      "title": "1년 만에 국민소득 5만달러 넘지만…체감경기는 '싸늘'",
+      "publisher": "한국경제",
+      "url": "https://n.news.naver.com/article/015/0005362932",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-08-374b3280563a-006",
+      "articleId": "article-a4672daee8b8c7c878887297",
+      "rank": 6,
+      "title": "경력직 몸값 뛰고 신입은 찬밥… 채용도 양극화",
+      "publisher": "조선일보",
+      "url": "https://n.news.naver.com/article/023/0004014028",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-08-374b3280563a-007",
+      "articleId": "article-bccb430fe804afa50a10ff6e",
+      "rank": 7,
+      "title": "소상공인 정부 예산 27% 늘었는데... ‘주무부처’ 중기부 예산은 왜 줄었나",
+      "publisher": "헤럴드경제",
+      "url": "https://n.news.naver.com/article/016/0002733513",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-08-374b3280563a-008",
+      "articleId": "article-357260cd4de5dea603651222",
+      "rank": 8,
+      "title": "\"대주주만 돈버는 M&A안돼\"… 정부안 제동 건 자본시장委",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005774598",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-08-374b3280563a-009",
+      "articleId": "article-984311e18a6eb5f5dcdd9cc9",
+      "rank": 9,
+      "title": "BC카드, 3000만원 상당 온라인 소비데이터 28일까지 무료 공개",
+      "publisher": "이데일리",
+      "url": "https://n.news.naver.com/article/018/0006421458",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    }
+  ]
+}
