@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "id": "evening-2026-12-09-287f6d52f1d3",
+  "channel": "evening",
+  "date": "2026-12-09",
+  "title": "2026-12-09 지급결제 아침 스크랩",
+  "items": [
+    {
+      "id": "evening-2026-12-09-287f6d52f1d3-001",
+      "articleId": "article-e80995ba2c5ce8c0a103b2b8",
+      "rank": 1,
+      "title": "랜섬웨어 공격 70.6% 폭증...IT 보안 인력 수요 늘어난다",
+      "publisher": "서울경제",
+      "url": "https://www.sedaily.com/article/20124012?ref=naver",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-08T11:01:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-09-287f6d52f1d3-002",
+      "articleId": "article-81a20afd5939a13c6a268481",
+      "rank": 2,
+      "title": "제조업까지 들이닥친 랜섬웨어...보안에 기업 명운 달렸다",
+      "publisher": "서울경제",
+      "url": "https://www.sedaily.com/article/20124017?ref=naver",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-08T11:01:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-09-287f6d52f1d3-003",
+      "articleId": "article-55bd0e4f7eebfa8018bbaa52",
+      "rank": 3,
+      "title": "[기자노트/홍지인] AI는 아는데 나는 모르는 내 지갑",
+      "publisher": "sidae.com",
+      "url": "https://www.sidae.com/article/2026120710251553272",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-09T04:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-09-287f6d52f1d3-004",
+      "articleId": "article-02b4074c72dc7af4394c6dc9",
+      "rank": 4,
+      "title": "금융사 해킹 과징금 강화법 또 불발...디지털자산기본법은 상정도 못해",
+      "publisher": "newspim.com",
+      "url": "https://www.newspim.com/news/view/20261208001133",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-08T17:18:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-09-287f6d52f1d3-005",
+      "articleId": "article-969a83cd20e08c39b23667af",
+      "rank": 5,
+      "title": "금융권 해킹 확산...예탁결제원 주주 개인정보도 유출",
+      "publisher": "ebn.co.kr",
+      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734226",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-08T20:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-09-287f6d52f1d3-006",
+      "articleId": "article-6ccf207e3be65904b0a6a7c5",
+      "rank": 6,
+      "title": "은행권, 점포 감소에 공동ATM 확대...지역 금융접근성 강화",
+      "publisher": "weekly.hankooki.com",
+      "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7197831",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-08T14:12:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-09-287f6d52f1d3-007",
+      "articleId": "article-800f4b44d6fa388e21f108fa",
+      "rank": 7,
+      "title": "서울시, 지자체 최초 예금토큰 도입 추진...가맹점 정산 단축",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261207144700004?input=1195m",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-08T06:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-09-287f6d52f1d3-008",
+      "articleId": "article-0c04bacf2a325540c74936f7",
+      "rank": 8,
+      "title": "[속보] NHN페이코 해킹, 개인정보 570만건 유출...\"결제정보 미포함\"",
+      "publisher": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120865667",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-08T13:53:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-09-287f6d52f1d3-009",
+      "articleId": "article-a6dfcf131e48d03be705bd45",
+      "rank": 9,
+      "title": "스테이블코인 자금세탁방지 은행 공조 제안 [H-EXCLUSIVE]",
+      "publisher": "헤럴드경제",
+      "url": "https://biz.heraldcorp.com/article/10962487?ref=naver",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-08T11:44:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-09-287f6d52f1d3-010",
+      "articleId": "article-b5e3f17136657877e23509b9",
+      "rank": 10,
+      "title": "삼성 월렛, 연간 결제액 100조 돌파...국내 간편결제 최초",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612081121277581",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-08T11:42:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-09-287f6d52f1d3-011",
+      "articleId": "article-67dbf9b86104a1297a1ae7fa",
+      "rank": 11,
+      "title": "[단독] 해킹당한 산업은행, 100억 들여 방어망 강화...화이트해커 투입",
+      "publisher": "news.mtn.co.kr",
+      "url": "https://news.mtn.co.kr/article/2026120815023916485",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-08T15:12:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-09-287f6d52f1d3-012",
+      "articleId": "article-ecb49c13a9d8bdddbeb8c1a4",
+      "rank": 12,
+      "title": "AI가 카드 결제하는 시대...비자·마스터는 '인증망 구축', 국내는 '제도...",
+      "publisher": "wikileaks-kr.org",
+      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195870",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-08T15:48:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-09-287f6d52f1d3-013",
+      "articleId": "article-a8ae0da5a44d81d0c619ac8e",
+      "rank": 13,
+      "title": "현대카드 개인정보 유출...금융권 보안 비상",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISI20261208_0021560909",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-08T20:08:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-09-287f6d52f1d3-014",
+      "articleId": "article-464b761f597c57fcc5b77f08",
+      "rank": 14,
+      "title": "현대카드, 가맹점주 개인정보 유출에 신속 대응...금전 피해 보상한다",
+      "publisher": "apnews.kr",
+      "url": "https://www.apnews.kr/news/articleView.html?idxno=3053945",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-08T22:10:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-09-287f6d52f1d3-015",
+      "articleId": "article-5c58ad2e7ff2825b68694c51",
+      "rank": 15,
+      "title": "원/달러 환율 5.8원 오른 1,320.2원...미국 FOMC 경계감",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261208144400002?input=1195m",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-08T16:25:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-09-287f6d52f1d3-016",
+      "articleId": "article-37e0b09e500ce301a570153d",
+      "rank": 16,
+      "title": "신현송 \"물가상승률 2% 수렴 확신까지 통화정책 엄격히 유지\"",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261208_0003900987",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-08T20:48:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-09-287f6d52f1d3-017",
+      "articleId": "article-bec25c5162cb270048ccf50e",
+      "rank": 17,
+      "title": "내년부터 은행권 '잠자는 돈' 환급 실적 공개된다",
+      "publisher": "뉴스1",
+      "url": "https://www.news1.kr/finance/general-finance/6378797",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-08T06:10:00+09:00"
+    }
+  ]
+}
