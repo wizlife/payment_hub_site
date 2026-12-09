@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "id": "evening-2026-12-10-96a8b64f8952",
+  "channel": "evening",
+  "date": "2026-12-10",
+  "title": "2026-12-10 지급결제 아침 스크랩",
+  "items": [
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-001",
+      "articleId": "article-a1f9f1f932f883e9c72e3528",
+      "rank": 1,
+      "title": "양자컴퓨터 위협 대비할 PQC...통신·금융·국방 등 5개 산업에 시범 적용",
+      "publisher": "뉴스1",
+      "url": "https://www.news1.kr/it-science/security-hacking/6380573",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-09T10:20:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-002",
+      "articleId": "article-5b654e12cb70489dbefaa0b6",
+      "rank": 2,
+      "title": "모바일 금융부터 교통관제까지... 양자내성암호 전환 속도",
+      "publisher": "한국일보",
+      "url": "https://www.hankookilbo.com/news/article/A2026120914000005451?did=NA",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-09T14:29:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-003",
+      "articleId": "article-147680c550aa98d4ffac3f2d",
+      "rank": 3,
+      "title": "정부, PQC 전환 가이드 배포...암호체계 무력화 우려",
+      "publisher": "서울경제",
+      "url": "https://www.sedaily.com/article/20124579?ref=naver",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-09T11:31:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-004",
+      "articleId": "article-cf9b8de31e071a334ff03705",
+      "rank": 4,
+      "title": "과기정통부, 민간 PQC 전환 확대...가이드 초안 배포",
+      "publisher": "ddaily.co.kr",
+      "url": "https://www.ddaily.co.kr/page/view/2026120909365374509",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-09T10:01:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-005",
+      "articleId": "article-217d4878053db96a3baecfbd",
+      "rank": 5,
+      "title": "[피클發 AI 에이전트 전쟁] 2책 분량 프롬프트로 무장한 피클... 네카오...",
+      "publisher": "dnews.co.kr",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081246039440413",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-09T06:02:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-006",
+      "articleId": "article-9e85dc6463003adb5f431601",
+      "rank": 6,
+      "title": "해킹도 벅찬데 AI 에이전트 결제까지 확산...카드사 보안 대응 과제는",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261209_0003901791",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-09T13:53:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-007",
+      "articleId": "article-ab1640fedb7ba8e0951cb6a2",
+      "rank": 7,
+      "title": "은행은 보안투자 늘리는데...감독·관제 역량은 한계 [무너지는 금융방어...",
+      "publisher": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2658910",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T05:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-008",
+      "articleId": "article-802a9946b5f8f5ff8cfc0545",
+      "rank": 8,
+      "title": "금감원, 금융권 해킹 확산에 보험사·GA 보안 강화 주문",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261209079900002?input=1195m",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-09T14:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-009",
+      "articleId": "article-92ee067ca2242282bd5492c9",
+      "rank": 9,
+      "title": "[단독]상품권 테더 결제...동대문 뚫은 달러코인",
+      "publisher": "서울경제",
+      "url": "https://www.sedaily.com/article/20124803?ref=naver",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-09T17:50:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-010",
+      "articleId": "article-adc57d5ba4d175aabd1b355b",
+      "rank": 10,
+      "title": "하나페이·위성통신에 양자내성암호 시험...민간 전환 가이드 초안 배포",
+      "publisher": "아시아경제",
+      "url": "https://view.asiae.co.kr/article/2026120907434563909",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-09T10:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-011",
+      "articleId": "article-91406fb83503507011fe3bc4",
+      "rank": 11,
+      "title": "전수점검에도 금융권 해킹 확산...보안체계 재정비 시급",
+      "publisher": "아주경제",
+      "url": "https://www.ajunews.com/view/20261209142446995",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-09T14:48:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-012",
+      "articleId": "article-5402186b993f9d1a40786d88",
+      "rank": 12,
+      "title": "금융사 해킹 책임 강화한다더니...'전금법' 개정 해 넘기나",
+      "publisher": "news.bizwatch.co.kr",
+      "url": "https://news.bizwatch.co.kr/article/finance/2026/12/09/0006",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-09T10:16:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-013",
+      "articleId": "article-294f5925b67b10e8b1dd5dab",
+      "rank": 13,
+      "title": "5대 핵심 산업 양자내성암호 시범 전환 '성과'",
+      "publisher": "koit.co.kr",
+      "url": "https://www.koit.co.kr/news/articleView.html?idxno=210359",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-09T19:30:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-014",
+      "articleId": "article-4adfdef4bba5fb91c73817c6",
+      "rank": 14,
+      "title": "금융사 보안 책임 강화 전금법 개정안 처리 지지부진 왜",
+      "publisher": "ekoreanews.co.kr",
+      "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89663",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-09T17:06:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-015",
+      "articleId": "article-ba316fbb03573b7eef7d548e",
+      "rank": 15,
+      "title": "현대카드, 보안 강화에도 뚫렸다...금융권 해킹 비상",
+      "publisher": "서울경제TV",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612090164",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-09T17:56:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-016",
+      "articleId": "article-31b6a8431bc266d7e26b16fe",
+      "rank": 16,
+      "title": "금융권 잇단 해킹...금감원, 보험업계 정보보호 강조",
+      "publisher": "newsprime.co.kr",
+      "url": "http://www.newsprime.co.kr/news/article.html?no=758525",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-09T17:54:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-017",
+      "articleId": "article-92f6488a1b8ada806b4c27e9",
+      "rank": 17,
+      "title": "원/달러 환율 1,319.9원...미국 금리 결정 앞두고 소폭 하락",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261209143600002?input=1195m",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-09T16:13:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-018",
+      "articleId": "article-71d9631e7880c38037290052",
+      "rank": 18,
+      "title": "이찬진 금감원장 “민생특사경 도입...서민약탈 금융범죄 강력 단속”",
+      "publisher": "헤럴드경제",
+      "url": "https://biz.heraldcorp.com/article/10964568?ref=naver",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-09T17:53:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-10-96a8b64f8952-019",
+      "articleId": "article-56621be26ce94040b0f73435",
+      "rank": 19,
+      "title": "캐나다, 기준금리 연 2.75%로 올려...고물가에 2회 연속 인상",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261210001600072?input=1195m",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T01:25:00+09:00"
+    }
+  ]
+}
