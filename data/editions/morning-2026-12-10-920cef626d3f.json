@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "morning-2026-12-10-920cef626d3f",
+  "channel": "morning",
+  "date": "2026-12-10",
+  "title": "2026-12-10 조간스크랩",
+  "items": [
+    {
+      "id": "morning-2026-12-10-920cef626d3f-001",
+      "articleId": "article-3f6fc927fd712a4d1875a482",
+      "rank": 1,
+      "title": "과기정통부, '양자내성암호 전환' 통신·금융 등 5개분야 확대",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005616526",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-10-920cef626d3f-002",
+      "articleId": "article-2a05f736eff14d70db83e042",
+      "rank": 2,
+      "title": "비트코인 반등했다, 앤트로픽 한마디에",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005775701",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-10-920cef626d3f-003",
+      "articleId": "article-33f46ab25ffd8ebd3186d407",
+      "rank": 3,
+      "title": "“USDT 맞서 디지털 통화주권 지킨다”…유럽 은행 37곳, 유로코인 공동 발행",
+      "publisher": "서울경제",
+      "url": "https://n.news.naver.com/article/011/0004691085",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-10-920cef626d3f-004",
+      "articleId": "article-3df9274d32bd36314dca81da",
+      "rank": 4,
+      "title": "토큰증권 두 달 뒤 시행하는데…조각투자 넓힐 입법 해 넘긴다",
+      "publisher": "서울경제",
+      "url": "https://n.news.naver.com/article/011/0004691198",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-10-920cef626d3f-005",
+      "articleId": "article-cea4400a0d9537a63045ba04",
+      "rank": 5,
+      "title": "AI해킹 대란에 '사이버차르' 조기가동",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005775732",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-10-920cef626d3f-006",
+      "articleId": "article-e7ba58418f144bcad81af1fa",
+      "rank": 6,
+      "title": "MS 사장 “AI, 그들만의 언어로 소통 식수·식량·전기 등 필수재 위협할 것”",
+      "publisher": "국민일보",
+      "url": "https://n.news.naver.com/article/005/0001890340",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-10-920cef626d3f-007",
+      "articleId": "article-ed7302769b7abe914660d954",
+      "rank": 7,
+      "title": "[단독] 모두의AI 14일 일반 공개…‘에이전트 슈퍼위크’ 격돌",
+      "publisher": "서울경제",
+      "url": "https://n.news.naver.com/article/011/0004691150",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-10-920cef626d3f-008",
+      "articleId": "article-2f2cca243c323432cbf207a1",
+      "rank": 8,
+      "title": "'5200조' 공포 덮쳤다…\"한 곳만 무너져도 끝\" 섬뜩한 경고",
+      "publisher": "한국경제",
+      "url": "https://n.news.naver.com/article/015/0005363865",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-10-920cef626d3f-009",
+      "articleId": "article-6c883bfbdc39df1cf369b4d0",
+      "rank": 9,
+      "title": "5대 은행은 1년 새 788명 줄고 인터넷은행은 255명 늘어",
+      "publisher": "조선일보",
+      "url": "https://n.news.naver.com/article/023/0004014453",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-10-920cef626d3f-010",
+      "articleId": "article-42d4c989f09b0f1c9b84496e",
+      "rank": 10,
+      "title": "'신의 직장' 한은도 채용 한파…내년 신입 5년 내 최소",
+      "publisher": "이데일리",
+      "url": "https://n.news.naver.com/article/018/0006423076",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-10-920cef626d3f-011",
+      "articleId": "article-a60e76bc88b7eb81de538982",
+      "rank": 11,
+      "title": "公기관 떠난 수도권 땅에 공공주택 짓는다",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005775706",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    }
+  ]
+}
