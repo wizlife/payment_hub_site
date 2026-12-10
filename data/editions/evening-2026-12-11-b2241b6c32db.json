@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "evening-2026-12-11-b2241b6c32db",
+  "channel": "evening",
+  "date": "2026-12-11",
+  "title": "2026-12-11 지급결제 아침 스크랩",
+  "items": [
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-001",
+      "articleId": "article-d9c69fe877b775563abd66e4",
+      "rank": 1,
+      "title": "다음달부터 토스서 교보SBI저축은행·12개 증권사 자동이체 막힌다",
+      "publisher": "SBS",
+      "url": "https://biz.sbs.co.kr/article_hub/20000351923?division=NAVER",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T15:01:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-002",
+      "articleId": "article-f077a3354ba843fd4c17042c",
+      "rank": 2,
+      "title": "[일문일답] \"중소 금융사 해킹피해 60억원···고객 자금 탈취 없어\"",
+      "publisher": "seoulfn.com",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645514",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T17:34:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-003",
+      "articleId": "article-213f834ded0861918851fa8a",
+      "rank": 3,
+      "title": "금융위 \"해킹으로 60억원 무단이체...현재까지 고객 금전 피해 없어\"",
+      "publisher": "데일리안",
+      "url": "https://www.dailian.co.kr/news/view/1725914/?sc=Naver",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T17:23:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-004",
+      "articleId": "article-c67030234c8f87343f475748",
+      "rank": 4,
+      "title": "양자내성암호, 금융·교통·국방에 적용해보니",
+      "publisher": "byline.network",
+      "url": "https://byline.network/?p=9004111222631463",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T17:08:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-005",
+      "articleId": "article-fcc5ec560e7ef2bd562a075a",
+      "rank": 5,
+      "title": "당국, '약한 고리' 전금·온투업에 '촘촘한 보안' 주문...실효성은 과제",
+      "publisher": "newspim.com",
+      "url": "https://www.newspim.com/news/view/20261210000375",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T14:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-006",
+      "articleId": "article-6769c95806b79779188fe0d2",
+      "rank": 6,
+      "title": "넥스원소프트, KB국민카드 금융서비스에 통합인증 '넥스비싸인' 적용",
+      "publisher": "dailysecu.com",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210140",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T13:52:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-007",
+      "articleId": "article-7bc5157d584c16b689118565",
+      "rank": 7,
+      "title": "금융권 '약한 고리'서 60억 탈취...오픈뱅킹이 피해 키웠다(종합)",
+      "publisher": "뉴스1",
+      "url": "https://www.news1.kr/finance/general-finance/6383064",
+      "category": "지급결제·인증·보안",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T17:52:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-008",
+      "articleId": "article-f8fb0e91288b73898d189d5a",
+      "rank": 8,
+      "title": "오픈뱅킹 악용한 해킹 자금 분산...금융위, 등록 계좌로만 정산 허용",
+      "publisher": "raonnews.com",
+      "url": "https://www.raonnews.com/news/article.html?no=63535",
+      "category": "지급결제·인증·보안",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T14:38:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-009",
+      "articleId": "article-4e269b447f1cb0bd53e9ae7e",
+      "rank": 9,
+      "title": "구멍 난 금융 보안...野 반대에 전금법 또 제동",
+      "publisher": "kbanker.co.kr",
+      "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226641",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T06:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-010",
+      "articleId": "article-4f13d94b5afdcd404022238f",
+      "rank": 10,
+      "title": "'해킹 취약' 중소금융 보안 대수술...의심 계좌 신고 전부터 동결 가능해...",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261210_0003903179",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T14:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-011",
+      "articleId": "article-5d9d02420c4d37af8a96f5b1",
+      "rank": 11,
+      "title": "[이슈+] 영국, 스테이블코인을 전자화폐 규제에서 분리...준비자산도 펀...",
+      "publisher": "biztribune.co.kr",
+      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364165",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T22:08:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-012",
+      "articleId": "article-931dfeb499800b982072ab5f",
+      "rank": 12,
+      "title": "[단독] \"양자컴퓨터 해킹 막아라\"..금융권, 연내 '양자내성암호' 전환 논...",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612091046032957",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T17:19:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-013",
+      "articleId": "article-cce165efee37171f56155bbb",
+      "rank": 13,
+      "title": "금융권 '약한 고리' 47곳 해킹 피해...60억 탈취에 '킬스위치' 도입",
+      "publisher": "뉴스1",
+      "url": "https://www.news1.kr/finance/general-finance/6382442",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T14:01:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-014",
+      "articleId": "article-d0d6ceaa6bbc8b22c6dd9cc6",
+      "rank": 14,
+      "title": "금융권 보안침해위협 공동 대응 확대...대형사 탐지 정보 실시간 공유",
+      "publisher": "newsworks.co.kr",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=906238",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T14:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-015",
+      "articleId": "article-27d3f4264b4868d74d0630c0",
+      "rank": 15,
+      "title": "해킹 60억원 탈취⋯금융당국, 중소 금융권 보안 관리 강화 [종합]",
+      "publisher": "inews24.com",
+      "url": "http://www.inews24.com/view/2036208",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T17:47:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-016",
+      "articleId": "article-d3a9d5c232c4bfb969c44a45",
+      "rank": 16,
+      "title": "“해킹에 금융사 자금 60억원 털렸다”...금융위, 전 금융권 보안 강화 ...",
+      "publisher": "ddaily.co.kr",
+      "url": "https://www.ddaily.co.kr/page/view/2026121015395404820",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T15:41:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-017",
+      "articleId": "article-76ce7ea48eece9f8f019341b",
+      "rank": 17,
+      "title": "중소 금융권 침해사고 47건·무단이체 60억...보안규율 강화",
+      "publisher": "sisunnews.co.kr",
+      "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251425",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T15:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-018",
+      "articleId": "article-4fefe87ffa078a13343d64a1",
+      "rank": 18,
+      "title": "늘어나는 주담대에...은행 가계대출 두달째 1200조원↑",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261210_0003903208",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T13:02:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-019",
+      "articleId": "article-92b737f8de23177bfd80a772",
+      "rank": 19,
+      "title": "美기준금리 인상 기조에...새해 대출금리 더 오르나",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261210_0003903424",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T11:24:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-11-b2241b6c32db-020",
+      "articleId": "article-e9f8c6a2d2758a7e42f033f8",
+      "rank": 20,
+      "title": "덜어내도 또 쌓이네... 캐피탈사 신규 부실채권 공포",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612101828275847",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-10T18:28:00+09:00"
+    }
+  ]
+}
