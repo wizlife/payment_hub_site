@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "morning-2026-12-11-6db66f01df42",
+  "channel": "morning",
+  "date": "2026-12-11",
+  "title": "2026-12-11 조간스크랩",
+  "items": [
+    {
+      "id": "morning-2026-12-11-6db66f01df42-001",
+      "articleId": "article-813b129b2a3f1ffada00fc95",
+      "rank": 1,
+      "title": "'해킹 취약' 중소금융 보안 대수술…의심 계좌 신고 전부터 동결 가능해진다",
+      "publisher": "뉴시스",
+      "url": "https://n.news.naver.com/article/003/0014375484",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-11-6db66f01df42-002",
+      "articleId": "article-3fc04f6f373515f1a395de91",
+      "rank": 2,
+      "title": "양자컴 보안공격 사전 대비 금융권 암호체계 싹 바꾼다",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005617570",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-11-6db66f01df42-003",
+      "articleId": "article-c793d47a7ecfaa7f72ca44be",
+      "rank": 3,
+      "title": "부산·경남銀 통합 재점화… ‘한 지붕 두 가족’ 깨지나",
+      "publisher": "세계일보",
+      "url": "https://n.news.naver.com/article/022/0004182197",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-11-6db66f01df42-004",
+      "articleId": "article-e0c8bd432e2c05cc34fb8057",
+      "rank": 4,
+      "title": "내년부터 15억 넘는 주택대출 문턱 높인다",
+      "publisher": "한국경제",
+      "url": "https://n.news.naver.com/article/015/0005364385",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-11-6db66f01df42-005",
+      "articleId": "article-c42d78717e7e00790f6ea321",
+      "rank": 5,
+      "title": "美 내년 최소 2회 금리인상…'동시다발 긴축'의 시대로",
+      "publisher": "한국경제",
+      "url": "https://n.news.naver.com/article/015/0005364423",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-11-6db66f01df42-006",
+      "articleId": "article-5300f77c02d1cf41477cf7c8",
+      "rank": 6,
+      "title": "“새해 서울 전역 오늘·새벽배송”…네이버, AI·피지컬 기술로 배송 판도 뒤집는다",
+      "publisher": "전자신문",
+      "url": "https://n.news.naver.com/article/030/0003495482",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-11-6db66f01df42-007",
+      "articleId": "article-7c22532ae3496a79b2ec8ead",
+      "rank": 7,
+      "title": "50년 뒤 국민 절반이 ‘60세 이상’...세계서 가장 빨리 늙는 대한민국 [Pick코노미]",
+      "publisher": "서울경제",
+      "url": "https://n.news.naver.com/article/011/0004691737",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-11-6db66f01df42-008",
+      "articleId": "article-4209071de2c081b1acdb391f",
+      "rank": 8,
+      "title": "피클·닷츠 이어 '뮤즈' 韓 상륙… AI에이전트 주도권 누가 잡나",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005617525",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-11-6db66f01df42-009",
+      "articleId": "article-09a4a95af09fe5ba41ad3476",
+      "rank": 9,
+      "title": "농협금융 회장에 관료 출신 하마평… 인사 독립성 시험대",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005617558",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    }
+  ]
+}
