@@ -9,9 +9,10 @@
     const requested = [...normalize(query).matchAll(/"([^"]+)"|([^\s"]+)/gu)].map(match => (match[1] || match[2]).trim().toLowerCase()).filter(Boolean);
     return [...new Set(requested)].sort((a, b) => b.length - a.length);
   }
-  function find(records, query, { channel = 'all', date = 'all', sort = 'relevance', kind = 'all', institution = 'all', type = 'all', region = 'all' } = {}) {
+  function find(records, query, { channel = 'all', date = 'all', from = '', to = '', sort = 'relevance', kind = 'all', institution = 'all', type = 'all', region = 'all' } = {}) {
     const words = terms(query);
     return records.filter(item => (channel === 'all' || item.channel === channel) && (date === 'all' || item.date === date)
+      && (!from || item.date >= from) && (!to || item.date <= to)
       && (kind === 'all' || (item.kind || 'news') === kind)
       && (region === 'all' || item.region === region) && (institution === 'all' || item.institution === institution) && (type === 'all' || item.type === type))
       .map(item => {
@@ -56,7 +57,16 @@
     const start = Math.max(0, first - 70);
     return `${start ? '…' : ''}${text.slice(start, start + limit)}${start + limit < text.length ? '…' : ''}`;
   }
-  const api = { fields, content, terms, find, group, pieces, hasMatch, excerpt };
+  function validRange(from, to) {
+    return [from,to].every(day => /^\d{4}-\d{2}-\d{2}$/.test(day) && day >= '0001-01-01' &&
+      Number.isFinite(Date.parse(day)) && new Date(day).toISOString().slice(0,10) === day) && from <= to;
+  }
+  function recent(days, now = Date.now()) {
+    const korean = now + 9 * 3600000;
+    const day = offset => new Date(korean - offset * 86400000).toISOString().slice(0,10);
+    return { from: day(days - 1), to: day(0) };
+  }
+  const api = { validRange, recent, fields, content, terms, find, group, pieces, hasMatch, excerpt };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else globalThis.SearchText = api;
 })();

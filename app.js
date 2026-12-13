@@ -32,7 +32,9 @@ function readRoute() {
   const params = new URLSearchParams(location.search);
   const edition = params.get('edition') || '';
   const view = edition ? 'archive' : (['latest', 'archive', 'search', 'library'].includes(params.get('view')) ? params.get('view') : params.has('q') ? 'search' : 'latest');
-  return { view, edition, region: Object.hasOwn(regionLabels, params.get('region')) ? params.get('region') : 'all', kind: view === 'library' ? 'document' : (['news','document'].includes(params.get('kind')) ? params.get('kind') : 'all'), institution: Object.hasOwn(institutionLabels, params.get('institution')) ? params.get('institution') : 'all', type: Object.hasOwn(documentTypes, params.get('type')) ? params.get('type') : 'all', query: params.get('q') || '', highlight: params.get('highlight') || '', channel: ['morning', 'evening', 'ai'].includes(params.get('channel')) ? params.get('channel') : 'all', date: /^\d{4}-\d{2}-\d{2}$/.test(params.get('date') || '') ? params.get('date') : 'all', sort: params.get('sort') === 'latest' ? 'latest' : 'relevance' };
+  const from = params.get('from'), to = params.get('to');
+  const ranged = ['search','library'].includes(view) && !params.has('date') && SearchText.validRange(from,to);
+  return { view, edition, from:ranged ? from : '', to:ranged ? to : '', region: Object.hasOwn(regionLabels, params.get('region')) ? params.get('region') : 'all', kind: view === 'library' ? 'document' : (['news','document'].includes(params.get('kind')) ? params.get('kind') : 'all'), institution: Object.hasOwn(institutionLabels, params.get('institution')) ? params.get('institution') : 'all', type: Object.hasOwn(documentTypes, params.get('type')) ? params.get('type') : 'all', query: params.get('q') || '', highlight: params.get('highlight') || '', channel: ['morning', 'evening', 'ai'].includes(params.get('channel')) ? params.get('channel') : 'all', date: /^\d{4}-\d{2}-\d{2}$/.test(params.get('date') || '') ? params.get('date') : 'all', sort: params.get('sort') === 'latest' ? 'latest' : 'relevance' };
 }
 function routeUrl(next, hash = '') {
   const url = new URL(siteRoot);
@@ -44,6 +46,10 @@ function routeUrl(next, hash = '') {
   if (next.view !== 'latest' && next.date !== 'all') url.searchParams.set('date', next.date);
   if (['search','library'].includes(next.view) && next.sort === 'latest') url.searchParams.set('sort', 'latest');
   if (['search','library'].includes(next.view)) for (const field of ['kind','institution','type','region']) if (next[field] && next[field] !== 'all') url.searchParams.set(field, next[field]);
+  if (['search','library'].includes(next.view) && next.date==='all' && next.from && next.to) {
+    url.searchParams.set('from',next.from);
+    url.searchParams.set('to',next.to);
+  }
   url.hash = hash;
   return url;
 }
@@ -53,10 +59,13 @@ function navigate(changes, { replace = false, hash = '', scroll = false } = {}) 
     history.replaceState({ version: activeSnapshot.manifest.version, route: location.href,
       position: readingPosition() }, '', location.href);
   }
+  if (changes.view) {
+    changes = {from:'',to:'',...changes};
+  }
   state = { ...state, ...changes };
   history[replace ? 'replaceState' : 'pushState'](null, '', routeUrl(state, hash));
   renderRoute();
-  if (scroll) $('#briefing').scrollIntoView({ block: 'start' });
+  if (scroll) (state.view==='latest' ? $('.hero') : $('#briefing')).scrollIntoView({ block: 'start' });
 }
 function openEdition(id, hash = '', highlight = '') { navigate({ view: 'archive', edition: id, channel: 'all', date: 'all', highlight }, { hash, scroll: !hash }); }
 function linkUrl(value) {
@@ -91,6 +100,87 @@ function setOptions(select, values, selected) {
   select.replaceChildren(...values.map(([value, text]) => { const option = element('option', '', text); option.value = value; return option; }));
   select.value = values.some(([value]) => value === selected) ? selected : values[0]?.[0] || '';
 }
+const topics = [
+  ['스테이블코인', 'Stablecoin', '원화 스테이블코인'],
+  ['CBDC', '중앙은행 디지털화폐', '프로젝트 한강', '한강'],
+  ['예금토큰', '예금 토큰', 'Deposit Token', '프로젝트 한강'],
+  ['금융결제원', '금결원', 'KFTC'],
+  ['한국은행', '한은', 'BOK'],
+  ['오픈뱅킹', 'Open Banking', '마이데이터'],
+  ['AI', '인공지능', '생성형 AI']
+];
+function choice(label, select, active) {
+  const button = element('button','choice',label);
+  button.type = 'button';
+  if (active !== undefined) button.setAttribute('aria-pressed',String(active));
+  button.addEventListener('click', select);
+  return button;
+}
+const recentKey = 'payment-hub-searches';
+function historyTerms() {
+  try {
+    const entries = JSON.parse(sessionStorage.getItem(recentKey));
+    return Array.isArray(entries) ? entries.filter(x=>typeof x === 'string').slice(0,5) : [];
+  } catch { return []; }
+}
+function remember(query) {
+  const q = query.trim();
+  if (!q || q.length > 100) return;
+  try { sessionStorage.setItem(recentKey, JSON.stringify([q,...historyTerms().filter(v=>v!==q)].slice(0,5))); }
+  catch { /* Search remains available without storage. */ }
+}
+function suggest(empty = false) {
+  const target = $('#suggestions');
+  const q = state.query.trim().toLowerCase();
+  const related = topics.filter(group=>group.some(v=>v.toLowerCase()===q)).flat();
+  const parts = empty && SearchText.terms(q).length > 1 ? SearchText.terms(q) : [];
+  const options = q ? [...new Set([...parts,...related])].filter(v=>v.toLowerCase()!==q).slice(0,6) : historyTerms();
+  target.hidden = !options.length;
+  target.replaceChildren(element('span','', q ? (parts.length ? '따로 검색' : '관련 검색어') : '이 탭의 최근 검색'));
+  for (const word of options) target.append(choice(word,()=>{
+    remember(word);
+    navigate({query:word},{replace:true});
+  }));
+  if (!q && options.length) target.append(choice('기록 삭제',()=>{
+    try { sessionStorage.removeItem(recentKey); } catch { /* Storage is optional. */ }
+    suggest();
+  }));
+}
+function syncRange() {
+  const {from,to,date} = state;
+  $('#from-day').value = from;
+  $('#to-day').value = to;
+  $('#to-day').setCustomValidity('');
+  const periods = $('#periods');
+  const apply = range=>navigate({...range,date:'all',query:$('#news-search').value},{replace:true});
+  periods.replaceChildren(choice('전체 기간',()=>apply({from:'',to:''}),!from && date==='all'));
+  for (const days of [7,30,90]) {
+    const range = SearchText.recent(days);
+    periods.append(choice('최근 '+days+'일',()=>apply(SearchText.recent(days)),from===range.from && to===range.to));
+  }
+  const active = ['channel','region','institution','type'].filter(k=>state[k]!=='all')
+    .map(k=>$('#search-'+k).selectedOptions[0]?.textContent);
+  if (date !== 'all') active.push(date);
+  if (from) active.push(from+' ~ '+to);
+  $('#filter-summary').textContent = active.join(' · ');
+}
+$('#date-range').addEventListener('submit',event=>{
+  event.preventDefault();
+  const from = $('#from-day').value, to = $('#to-day').value;
+  if (!SearchText.validRange(from,to)) {
+    $('#to-day').setCustomValidity('종료일은 시작일과 같거나 이후여야 합니다.');
+    $('#to-day').reportValidity();
+    return;
+  }
+  navigate({from,to,date:'all',query:$('#news-search').value},{replace:true});
+  $('#advanced').open = false;
+});
+$('#date-range').addEventListener('input',()=>$('#to-day').setCustomValidity(''));
+for (const [topic] of topics) $('#topics').append(choice(topic,()=>{
+  $('#home-search').value = topic;
+  $('#home-search-form').requestSubmit();
+}));
+
 function fillFilters() {
   const channels = [['all', '전체 채널'], ...catalog.channels.map(channel => [channel.id, labels[channel.id] || channel.label])];
   const channelEditions = catalog.editions.filter(edition => state.channel === 'all' || edition.channel === state.channel);
@@ -124,6 +214,7 @@ function fillFilters() {
   $('#news-search').value = state.query;
   $('#clear-search').hidden = !state.query;
   $('#search-sort').value = state.sort;
+  syncRange();
 }
 function editionVariant(edition) {
   const prefixes = [labels[edition.channel] || edition.channel];
@@ -157,13 +248,21 @@ function renderOverview() {
   $('#item-total').textContent = catalog.editions.reduce((sum, edition) => sum + edition.itemCount, 0);
   $('#channel-total').textContent = catalog.channels.filter(channel => channel.status === 'available' && channel.latestEditionId).length;
   $('#coverage-label').textContent = latest ? `공개 자료 범위 ${oldest.replaceAll('-', '.')} — ${latest.replaceAll('-', '.')} · 일부 날짜` : '공개 자료를 준비하고 있습니다.';
-  $('#channel-overview').replaceChildren(...catalog.channels.map(channel => {
+  const latestByChannel = channel => catalog.editions.find(e=>e.id===channel.latestEditionId)?.date || '';
+  const channels = [...catalog.channels].sort((a,b)=>latestByChannel(b).localeCompare(latestByChannel(a)));
+  $('#channel-overview').replaceChildren(...channels.map(channel => {
     const edition = catalog.editions.find(edition => edition.id === channel.latestEditionId);
     const card = element('article', `channel-card${edition ? '' : ' channel-pending'}`);
-    const top = element('div', 'channel-card-top'); top.append(element('span', 'eyebrow', subtitles[channel.id] || channel.id), element('span', 'channel-status', edition ? '최신 등록본' : '연결 준비'));
-    card.append(top, element('h2', '', labels[channel.id] || channel.label));
+    card.dataset.channel = channel.id;
+    const heading = element('h2', '', labels[channel.id] || channel.label);
+    if (edition?.date === SearchText.recent(1).to) {
+      const flag = element('span','new-label','NEW');
+      flag.title = '오늘 기준 정리본';
+      heading.append(flag);
+    }
+    card.append(heading);
     if (edition) {
-      const button = element('button', 'channel-open', `${dateLabel(edition.date)} · ${edition.itemCount}건`);
+      const button = element('button', 'channel-open', `${edition.date.slice(5).replace('-', '.')} · ${edition.itemCount}건`);
       button.type = 'button'; button.append(element('span', '', '→')); button.addEventListener('click', () => openEdition(edition.id));
       card.append(button);
       if (editionVariant(edition)) card.append(element('p', 'channel-caption', editionVariant(edition)));
@@ -188,7 +287,7 @@ function documentCard(meta, heading = 'h2') {
   if (meta.issueUrl) { const issueLink=externalLink({...meta,url:meta.issueUrl},'간행물 해당 호 ↗'); footer.append(issueLink); }
   card.append(footer);
   if (meta.summaryStatus === 'ready') {
-    if (meta.region === 'domestic') { const intro=element('p','document-intro'); appendHighlighted(intro,meta.summary.split('\n')[0]); card.append(intro); }
+    if (heading === 'h2' && meta.region === 'domestic') { const intro=element('p','document-intro'); appendHighlighted(intro,meta.summary.split('\n')[0]); card.append(intro); }
     const details = element('details','document-summary');
     details.append(element('summary','',meta.region === 'domestic' ? '주요 내용 보기' : '국문 요약 전체 보기'));
     const body = element('div','document-summary-body'); appendHighlighted(body,meta.summary); details.append(body);
@@ -196,7 +295,7 @@ function documentCard(meta, heading = 'h2') {
     if (meta.institution === 'esma') details.append(element('p','document-access-note','This document has been drafted using material downloaded from ESMA’s website. ESMA가 승인한 요약이 아닙니다.'));
     if (meta.institution === 'bis') details.append(element('p','document-access-note','출처: BIS 및 원문에 표시된 발행기관. BIS는 이 비공식 국문 요약의 정확성·완전성을 보증하지 않습니다.'));
     details.append(externalLink({...meta,url:meta.summarySourceUrl},'요약에 사용한 원문 ↗'));
-    if (state.query && SearchText.pieces(meta.summary,state.query).some(p=>p.match)) details.open=true;
+    if (heading === 'h2' && state.query && SearchText.pieces(meta.summary,state.query).some(p=>p.match)) details.open=true;
     card.append(details);
   } else if (meta.language === 'en') card.append(element('p','document-access-note','국문 요약 없이 발행기관의 원문 링크로 제공합니다.'));
   if (meta.institution === 'kif') card.append(element('p','document-access-note','서지 정보 페이지로 연결합니다. 전문은 기관 사이트에서 추가 조회가 필요할 수 있습니다.'));
@@ -205,6 +304,15 @@ function documentCard(meta, heading = 'h2') {
 function renderDocumentPreview() {
   const section=$('#document-preview'); section.replaceChildren();
   section.append(element('h2','','최근 기관자료'),element('p','section-description','자료실에 공개된 국내·해외 자료를 발행일 기준으로 각각 최신 3건씩 보여줍니다.'));
+  const switches = element('div','choices');
+  for (const [key, label] of [['all','전체'],['domestic','국내'],['international','해외·국제기구']]) {
+    const button = choice(label,()=>{
+      for (const child of switches.children) child.setAttribute('aria-pressed',String(child===button));
+      for (const group of section.querySelectorAll('.document-region')) group.hidden = key !== 'all' && key !== group.dataset.region;
+    },key==='all');
+    switches.append(button);
+  }
+  section.append(switches);
   for (const [region,label] of Object.entries(regionLabels)) {
     const group=element('section','document-region');group.dataset.region=region;
     const head=element('div','section-heading');head.append(element('h3','',label));
@@ -303,6 +411,27 @@ async function renderRoute({ preservePosition = false } = {}) {
   try {
     const data = await Promise.all(records.map(fetchEdition));
     if (token !== routeToken) return;
+    if (state.view === 'latest') {
+      for (const card of document.querySelectorAll('.channel-card')) {
+        const edition = data.find(row=>row.channel===card.dataset.channel);
+        card.querySelector('.headlines')?.remove();
+        if (!edition) continue;
+        const list = element('ol','headlines');
+        for (const item of edition.items.slice(0,2)) {
+          const row = element('li');
+          const link = element('a','',item.title);
+          link.href = '#'+item.id;
+          link.addEventListener('click',event=>{
+            if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            history.pushState(null,'',link.href);
+            jumpToHash();
+          });
+          row.append(link); list.append(row);
+        }
+        card.append(list);
+      }
+    }
     $('#edition-content').replaceChildren(...data.map(renderEdition));
     $('#results-status').textContent = `${data.length}개 정리본 · ${data.reduce((sum, edition) => sum + edition.items.length, 0)}개 기사 항목${state.view === 'latest' ? ' · 채널별 기준일을 확인해 주세요.' : ' · 같은 기사가 다른 정리본에도 포함될 수 있습니다.'}`;
     if (!preservePosition) requestAnimationFrame(jumpToHash);
@@ -380,6 +509,7 @@ async function runSearch() {
     if (token !== searchToken || !['search','library'].includes(state.view)) return;
     const matches = SearchText.find(records, state.query, state);
     searchResults = SearchText.group(matches);
+    suggest(!searchResults.length);
     const queryTerms = SearchText.terms(state.query);
     const newsMatches=matches.filter(r=>r.kind !== 'document');
     $('#results-status').textContent = `${state.query.trim() ? `“${state.query.trim()}” 검색 결과 · ` : ''}기사 ${SearchText.group(newsMatches).length}개 · 게재 ${newsMatches.length}건 · 기관자료 ${matches.length-newsMatches.length}건`;
@@ -510,11 +640,12 @@ function load() { return checkForUpdates({ apply: true, force: true, userInitiat
 for (const node of document.querySelectorAll('[data-view]')) node.addEventListener('click', event => { event.preventDefault(); navigate({ view: node.dataset.view, kind:node.dataset.view === 'library' ? 'document' : 'all', region:'all',institution:'all', type:'all', edition: '', channel: 'all', date: 'all', query: '', highlight: '', sort: 'relevance' }, { scroll: node.tagName === 'A' }); });
 for (const field of ['channel', 'date']) $('#archive-' + field).addEventListener('change', event => navigate({ [field]: event.target.value, edition: '', highlight: '' }));
 $('#archive-edition').addEventListener('change', event => navigate({ edition: event.target.value, highlight: '' }));
-$('#home-search-form').addEventListener('submit', event => { event.preventDefault(); navigate({ view: 'search', kind:'all', region:'all',institution:'all', type:'all', edition: '', query: $('#home-search').value, highlight: '', channel: 'all', date: 'all', sort: 'relevance' }, { scroll: true }); $('#news-search').focus({ preventScroll: true }); });
-$('#search-form').addEventListener('submit', event => { event.preventDefault(); navigate({ query: $('#news-search').value }, { replace: true }); });
+$('#home-search-form').addEventListener('submit', event => { event.preventDefault(); remember($('#home-search').value); navigate({ view: 'search', kind:'all', region:'all',institution:'all', type:'all', edition: '', query: $('#home-search').value, highlight: '', channel: 'all', date: 'all', sort: 'relevance' }, { scroll: true }); $('#news-search').focus({ preventScroll: true }); });
+$('#search-form').addEventListener('submit', event => { event.preventDefault(); remember($('#news-search').value); navigate({ query: $('#news-search').value }, { replace: true }); });
 $('#news-search').addEventListener('input', event => { const query = event.target.value; $('#clear-search').hidden = !query; clearTimeout(searchTimer); ++searchToken; $('#load-more').hidden = true; searchTimer = setTimeout(() => navigate({ query }, { replace: true }), 280); });
 for (const field of ['channel','date','sort','kind','institution','type','region']) $('#search-'+field).addEventListener('change', event => {
   const changes={ [field]:event.target.value,query:$('#news-search').value };
+  if(field==='date')Object.assign(changes,{from:'',to:''});
   if(field==='kind')Object.assign(changes,{channel:'all',region:'all',institution:'all',type:'all',date:'all'});
   if(['institution','type','region'].includes(field))Object.assign(changes,{kind:'document',channel:'all',date:'all'});
   if(field==='channel')Object.assign(changes,{kind:event.target.value==='all'?'all':'news',region:'all',institution:'all',type:'all',date:'all'});
@@ -523,7 +654,7 @@ for (const field of ['channel','date','sort','kind','institution','type','region
   navigate(changes,{replace:true});
 });
 $('#clear-search').addEventListener('click', () => { navigate({ query: '' }, { replace: true }); $('#news-search').focus(); });
-$('#reset-search').addEventListener('click', () => navigate({ query: '', kind:state.view==='library'?'document':'all',region:'all',institution:'all',type:'all',channel: 'all', date: 'all', sort: 'relevance' }, { replace: true }));
+$('#reset-search').addEventListener('click', () => navigate({ from:'',to:'',query: '', kind:state.view==='library'?'document':'all',region:'all',institution:'all',type:'all',channel: 'all', date: 'all', sort: 'relevance' }, { replace: true }));
 $('#retry-load').addEventListener('click', load);
 $('#check-updates').addEventListener('click', () => checkForUpdates({ apply: !activeSnapshot, force: true, userInitiated: true }));
 $('#apply-update').addEventListener('click', load);

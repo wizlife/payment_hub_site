@@ -104,3 +104,19 @@ test('translated document titles are searchable without changing original titles
   assert.equal(search.find([doc],'인공지능')[0],doc);
   assert.equal(doc.title,'AI governance');
 });
+
+test('period presets include today in Seoul, across leap days and year boundaries',()=>{
+  assert.deepEqual(search.recent(7,Date.parse('2026-12-31T15:00:00Z')),{from:'2026-12-26',to:'2027-01-01'});
+  assert.deepEqual(search.recent(30,Date.parse('2024-03-01T14:59:59Z')),{from:'2024-02-01',to:'2024-03-01'});
+  assert.ok(search.validRange('2024-02-29','2024-02-29'));
+  assert.ok(!search.validRange('2025-02-29','2025-03-01'));
+  assert.ok(!search.validRange('2026-01-02','2026-01-01'));
+});
+test('range includes both boundaries before grouping and combines with channel and text',()=>{
+  const dates=['2026-12-01','2026-12-02','2026-12-03','2026-12-04'];
+  const rows=dates.map(date=>record({date,title:'CBDC',articleId:'same'}));
+  rows.push(record({date:dates[1],title:'CBDC',channel:'morning'}),record({date:dates[2],title:'other'}));
+  const hits=search.find(rows,'cbdc',{from:dates[1],to:dates[2],channel:'ai'});
+  assert.deepEqual(search.group(hits)[0].appearances.map(x=>x.date),[dates[2],dates[1]]);
+  assert.equal(hits.length,2);
+});
