@@ -2,16 +2,18 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
+  <!-- Only the exact manual beacon URL, never the additional versioned edge script. -->
+  <meta http-equiv="Content-Security-Policy" content="script-src-elem 'self' 'unsafe-inline' https://static.cloudflareinsights.com/beacon.min.js">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f8f5">
-  <meta name="hub-ui-version" content="ca80ae9ae0798f8d33869860823986c9f672f14d62b8c6b90aee1851b399af64">
+  <meta name="hub-ui-version" content="489e27a57f19b421954f37e0d9bbe45b869ff1ff4da4cd36e26e53a460bae4fa">
   <meta name="description" content="조간스크랩, 지급결제 스크랩, AI 뉴스의 최신 정리본을 한곳에서 확인하고 지난 자료를 검색하는 Payment Hub.">
   <title>최신 브리핑 · Payment Hub</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css?v=e3b62cffe432273bcaef4fe9698e87e7692377ac66e14bf512b621da61b6e068">
   <script src="./search-text.js?v=d070a4f64c203d3b2c1853df4af506943a6a88720f3fa98ba0c3938a94b83956" defer></script>
   <script src="./data-client.js?v=a71af894933a19e6200f0b1ba4e939df7c6abfa7cbb9dbed886ee815a7a35191" defer></script>
-  <script src="./app.js?v=e9f7fe028d2d4a02f9108fd80cd8592d3a374692a2ec1ca354c1ff6b8ad6005a" defer></script>
+  <script src="./app.js?v=21e952e6ac02f6e3fedbafa03f98c9f5e62082e4349841016d294c1a44ca6875" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#briefing">브리핑으로 건너뛰기</a>
@@ -41,7 +43,7 @@
           <div class="search-field"><label class="sr-only" for="home-search">제목, 제공된 요약, 언론사·발행기관 검색</label><input type="search" id="home-search" placeholder="제목, 제공된 요약, 언론사·발행기관로 검색" autocomplete="off"></div>
           <button class="primary-button search-submit" type="submit">검색</button>
         </form>
-        <p class="data-update"><span>뉴스 반영</span> <time id="data-updated-at">—</time></p>
+        <p class="data-update"><span>뉴스 반영</span> <time id="data-updated-at">—</time><br><span>기관자료 반영</span> <time id="documents-updated-at">—</time></p>
       </div>
       <div class="edition-card" aria-label="현재 공개 자료 범위">
         <p class="edition-caption">최신 정리본 기준일 <strong class="archive-date" id="latest-date">—</strong></p>

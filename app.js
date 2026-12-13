@@ -49,6 +49,10 @@ function routeUrl(next, hash = '') {
 }
 function navigate(changes, { replace = false, hash = '', scroll = false } = {}) {
   clearTimeout(searchTimer);
+  if (!replace && activeSnapshot && ['search', 'library'].includes(state.view) && shownResults) {
+    history.replaceState({ version: activeSnapshot.manifest.version, route: location.href,
+      position: readingPosition() }, '', location.href);
+  }
   state = { ...state, ...changes };
   history[replace ? 'replaceState' : 'pushState'](null, '', routeUrl(state, hash));
   renderRoute();
@@ -143,11 +147,12 @@ function renderOverview() {
   const latest = catalog.editions.map(edition => edition.date).sort().at(-1);
   const oldest = catalog.editions.map(edition => edition.date).sort()[0];
   $('#latest-date').textContent = latest ? latest.replaceAll('-', '.') : '자료 준비 중';
-  const updated = new Date(catalog.updatedAt);
-  if (!Number.isNaN(updated.getTime())) {
-    $('#data-updated-at').dateTime = catalog.updatedAt;
-    $('#data-updated-at').textContent = new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(updated) + ' (한국시간)';
-  } else $('#data-updated-at').textContent = '시각 미제공';
+  const formatter = new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
+  for (const [node, value] of [[$('#data-updated-at'), catalog.updatedAt], [$('#documents-updated-at'), documents.updatedAt]]) {
+    const updated = new Date(value);
+    node.dateTime = value || '';
+    node.textContent = value && !Number.isNaN(updated.getTime()) ? formatter.format(updated) + ' (한국시간)' : '시각 미제공';
+  }
   $('#edition-total').textContent = catalog.editions.length;
   $('#item-total').textContent = catalog.editions.reduce((sum, edition) => sum + edition.itemCount, 0);
   $('#channel-total').textContent = catalog.channels.filter(channel => channel.status === 'available' && channel.latestEditionId).length;
@@ -317,7 +322,7 @@ function searchCard(group) {
   // The first appearance follows the selected search order and matches all terms itself.
   const meta = group.appearances[0];
   if (meta.kind === 'document') return documentCard(meta);
-  const card = element('article', 'search-result'); card.dataset.articleId = group.articleId;
+  const card = element('article', 'search-result'); card.dataset.articleId = group.articleId; card.id = `result-${group.articleId}`;
   const topline = element('div', 'search-result-meta');
   const publisher = element('span', 'publisher'); appendHighlighted(publisher, meta.publisher || '출처 미상');
   topline.append(element('span', 'topic-label', labels[meta.channel] || meta.channelLabel || '뉴스'), element('span', '', `${dateLabel(meta.date)} 정리본`), publisher);
@@ -391,9 +396,12 @@ function readingPosition() {
 }
 async function restorePosition(saved) {
   if (!saved) return;
-  while (['search','library'].includes(state.view) && shownResults < saved.shown && shownResults < searchResults.length) await appendSearchResults(searchToken);
+  const route = routeToken, search = searchToken;
+  while (route === routeToken && search === searchToken && ['search','library'].includes(state.view) && shownResults < saved.shown && shownResults < searchResults.length) await appendSearchResults(searchToken);
+  if (route !== routeToken || search !== searchToken) return;
   for (const [id, index] of saved.open || []) { const detail = document.getElementById(id)?.querySelectorAll('details')[index]; if (detail) detail.open = true; }
   await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+  if (route !== routeToken || search !== searchToken) return;
   const anchor = saved.anchor && document.getElementById(saved.anchor);
   window.scrollTo({ left: saved.x || 0, top: anchor ? scrollY + anchor.getBoundingClientRect().top - saved.top : saved.y || 0, behavior: 'instant' });
   const focus = document.getElementById(saved.focus === 'apply-update' ? 'check-updates' : saved.focus);
@@ -526,7 +534,21 @@ $('#load-more').addEventListener('click', () => {
   });
 });
 $('#back-to-top').addEventListener('click', event => { event.preventDefault(); window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' }); });
-window.addEventListener('popstate', () => { clearTimeout(searchTimer); state = readRoute(); renderRoute(); });
+window.addEventListener('popstate', async event => {
+  clearTimeout(searchTimer);
+  state = readRoute();
+  const saved = event.state;
+  const rendering = renderRoute();
+  const route = routeToken, search = searchToken;
+  await rendering;
+  if (route !== routeToken || search !== searchToken || !saved?.position || !shownResults ||
+      !['search','library'].includes(state.view)) return;
+  if (saved.version === activeSnapshot.manifest.version && saved.route === location.href) {
+    await restorePosition(saved.position);
+  } else {
+    $('#briefing').scrollIntoView({ block: 'start', behavior: 'instant' });
+  }
+});
 const resumeCheck = () => checkForUpdates({ apply: !activeSnapshot });
 document.addEventListener('visibilitychange', resumeCheck);
 window.addEventListener('focus', resumeCheck);
