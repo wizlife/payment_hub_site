@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "morning-2026-12-14-63ce2c2e2311",
+  "channel": "morning",
+  "date": "2026-12-14",
+  "title": "2026-12-14 조간스크랩",
+  "items": [
+    {
+      "id": "morning-2026-12-14-63ce2c2e2311-001",
+      "articleId": "article-00740fd8f141670c86d593b2",
+      "rank": 1,
+      "title": "내 AI 비서가 밤새 같은 걸 세 번 결제했다면?…국회도 ‘에이전틱 커머스’ 제도 정비 착수",
+      "publisher": "헤럴드경제",
+      "url": "https://n.news.naver.com/article/016/0002736264",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-14-63ce2c2e2311-002",
+      "articleId": "article-2de7fb6bf112ae39f9dbd5c9",
+      "rank": 2,
+      "title": "NH농협금융 차기 회장 후보에 이세훈 등 3인 압축",
+      "publisher": "서울경제",
+      "url": "https://n.news.naver.com/article/011/0004692243",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-14-63ce2c2e2311-003",
+      "articleId": "article-520ec767eabad5ef0919b27c",
+      "rank": 3,
+      "title": "동남아 넘어 중앙아시아·몽골로…K금융, 새 시장 개척 속도",
+      "publisher": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2660071",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-14-63ce2c2e2311-004",
+      "articleId": "article-4690c89ad6e48715b3e78967",
+      "rank": 4,
+      "title": "다시 추진되는 인뱅·저축銀 공동대출…업계 셈법은 제각각",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005618367",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-14-63ce2c2e2311-005",
+      "articleId": "article-e335b8dcad2c833d58134411",
+      "rank": 5,
+      "title": "통신사 새 먹거리 양자보안… 전용회선 구축땐 수익 9배 뛴다",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005618407",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-14-63ce2c2e2311-006",
+      "articleId": "article-fb180779f934418e95640e12",
+      "rank": 6,
+      "title": "정부 \"고위험시스템부터 양자내성암호로\"…금융·결제 우선 권고",
+      "publisher": "연합뉴스",
+      "url": "https://n.news.naver.com/article/001/0016495839",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-14-63ce2c2e2311-007",
+      "articleId": "article-dcf788ce3a33624fd90acb0e",
+      "rank": 7,
+      "title": "신청서 작성부터 심사 보조까지…中企 정책금융 AI 도입 추진",
+      "publisher": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2659928",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-14-63ce2c2e2311-008",
+      "articleId": "article-e2c284379f3d76b35de1668e",
+      "rank": 8,
+      "title": "\"내가 놓친 복지 있어?\"… 질문만 하면 지원금 신청 뚝딱",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005777226",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-14-63ce2c2e2311-009",
+      "articleId": "article-b881886e987a43a917e594bc",
+      "rank": 9,
+      "title": "가계부채 비율 80% 조기 달성…반도체 호황 없었다면 87.6%",
+      "publisher": "서울경제",
+      "url": "https://n.news.naver.com/article/011/0004692315",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-14-63ce2c2e2311-010",
+      "articleId": "article-019c2841e29a707ce7f70785",
+      "rank": 10,
+      "title": "대통령 직보 자대위의 거침없는 행보… 다음 타깃은 주가 누르기 방지법?",
+      "publisher": "한국일보",
+      "url": "https://n.news.naver.com/article/469/0000971167",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-14-63ce2c2e2311-011",
+      "articleId": "article-92667a58006c6f3f3cb6ba69",
+      "rank": 11,
+      "title": "[이번주 한국은행 및 금융위·금감원 일정]",
+      "publisher": "연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449350",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    }
+  ]
+}
