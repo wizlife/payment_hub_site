@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T05:05:24.385183+09:00",
+  "updatedAt": "2026-12-15T08:56:25.365466+09:00",
   "window": {
     "from": "2026-07-22",
-    "to": "2026-12-07"
+    "to": "2026-12-14"
   },
   "scope": "지급결제·전자금융·인증·금융데이터·AI·보안·거래 보호 등 금융결제원 관련 공식 기관자료의 서지 목록. 첫 화면은 지급결제 중심. 원문 링크와 검증된 영문 자료의 국문 요약 제공. PDF 원문 미복제. 전체 자료의 완전 수집은 아님.",
   "coverage": [
@@ -111,6 +111,46 @@
     }
   ],
   "items": [
+    {
+      "id": "doc-kcmi-7283ddd509a57e3c",
+      "title": "K-자본시장 정책시리즈 7: 주식 토큰화의 확산과 정책적 시사점",
+      "publisher": "자본시장연구원",
+      "institution": "kcmi",
+      "date": "2026-12-14",
+      "type": "report",
+      "series": "이슈보고서",
+      "issue": "[26-25]",
+      "issueUrl": "",
+      "url": "https://www.kcmi.re.kr/report/report_view?report_no=2384",
+      "summary": "자본시장연구원 이슈보고서로, 주식 토큰화를 발행인 주도형·시장인프라 주도형·제3자 주도형으로 구분하고 유형별 토큰 보유자의 권리 차이와 글로벌 시장 확산 현황을 살펴본다. 미국 Nasdaq의 토큰형 증권 거래 승인과 DTC 토큰화 서비스 개시 등 제도권 인프라의 변화, 원자적 결제와 기존 결제주기의 관계, 온체인 결제자산 정비 필요성 같은 결제 측면의 쟁점을 다루며, 국내 자본시장의 단계적 제도·시장인프라 개선 방향을 제시한다.",
+      "region": "domestic",
+      "summarySourceUrl": "https://www.kcmi.re.kr/report/report_view?report_no=2384",
+      "summaryStatus": "ready",
+      "summaryBasis": "official-description",
+      "focus": "payment",
+      "language": "ko",
+      "titleKo": ""
+    },
+    {
+      "id": "doc-fsc-bd557fbdb5ddb5e1",
+      "title": "가상자산사업자 변경신고 심사결과  및 유의사항 안내 - FIU, 가상자산 보관·관리업자의 교환중개 업무 추가 변경신고 수리 결정",
+      "publisher": "금융위원회",
+      "institution": "fsc",
+      "date": "2026-12-14",
+      "type": "policy",
+      "series": "보도자료",
+      "issue": "",
+      "issueUrl": "",
+      "url": "https://www.fsc.go.kr/no010101/88365",
+      "summary": "금융정보분석원(FIU)이 가상자산 보관·관리업자로 신고된 한국디지털자산수탁(KDAC)의 교환중개 업무 추가 변경신고를 수리한 결과를 알리는 보도자료다. 장외거래 데스크와 중개 게시판 방식의 중개가 특정금융정보법상 신고 대상 업무에 해당하는지 검토한 내용, 그리고 고객확인·거래모니터링·트래블룰 등 자금세탁방지 체계와 이용자 보호 체계를 중점 점검한 내용을 담았다. 거래 형식과 관계없이 실질적으로 중개하는 영업에는 신고·변경신고 의무가 있다는 점도 안내한다.",
+      "region": "domestic",
+      "summarySourceUrl": "https://www.fsc.go.kr/no010101/88365",
+      "summaryStatus": "ready",
+      "summaryBasis": "official-description",
+      "focus": "related",
+      "language": "ko",
+      "titleKo": ""
+    },
     {
       "id": "doc-boe-18745e89d070245d",
       "title": "A pathway to the UK’s future settlement regime",
