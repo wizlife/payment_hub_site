@@ -6,14 +6,14 @@
   <meta http-equiv="Content-Security-Policy" content="script-src-elem 'self' 'unsafe-inline' https://static.cloudflareinsights.com/beacon.min.js">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f8f5">
-  <meta name="hub-ui-version" content="25b85f733ba0b07eacfb80bb86be968f0fe5e388b5bdc2ca375b4bc4a0655243">
+  <meta name="hub-ui-version" content="e140f6285f6c7f0f4d34a3b12f91d9f6a75249e01da8bf23a0cb0df227fd53a2">
   <meta name="description" content="조간스크랩, 지급결제 스크랩, AI 뉴스의 최신 정리본을 한곳에서 확인하고 지난 자료를 검색하는 Payment Hub.">
   <title>최신 브리핑 · Payment Hub</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=eee27baa07d511b4cf7952a466d2eeba4b0725821bdb850084f366fa04230c84">
+  <link rel="stylesheet" href="./styles.css?v=ce64c6098b700174a9fb6e7f6f25a2d633e0bca6003ac01c76f979258a8e01e2">
   <script src="./search-text.js?v=234e3e5ce67076a39f258d3d15e55481efdc6b816f3f672d386c38138e966adf" defer></script>
   <script src="./data-client.js?v=a71af894933a19e6200f0b1ba4e939df7c6abfa7cbb9dbed886ee815a7a35191" defer></script>
-  <script src="./app.js?v=58fbf6b2e45ce7810d586cae769924678fed5b4dbd8b66055aeb1e99cb1f95e2" defer></script>
+  <script src="./app.js?v=e298431d23a5dd85994e16eacc7d05798cf78ca8aaa7976fbc6bb466f68f52c0" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#briefing">브리핑으로 건너뛰기</a>
@@ -26,6 +26,7 @@
         <a href="?view=library" data-view="library">자료실</a>
         <a href="?view=search" data-view="search">전체 검색</a>
       </nav>
+      <a id="saved-link" href="?view=search&amp;saved=1&amp;sort=latest">★ 즐겨찾기</a>
 
     </div>
   </header>
@@ -35,6 +36,7 @@
       <div><p id="refresh-status" role="status" aria-live="polite">최신 자료를 확인하고 있습니다.</p><small id="refresh-checked"></small></div>
       <div class="refresh-actions"><button id="check-updates" class="text-button" type="button">새 자료 확인</button><button id="apply-update" class="primary-button" type="button" hidden>업데이트</button></div>
     </div>
+    <p id="storage-warning" role="status" hidden>브라우저 저장소를 사용할 수 없습니다. 새로고침하면 변경한 읽음·즐겨찾기 표시가 사라질 수 있습니다.</p>
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <h1 id="hero-title">지급결제 <span>브리핑</span></h1>
@@ -78,6 +80,12 @@
         <div class="filter-field"><label for="search-sort">정렬</label><select id="search-sort"><option value="relevance">제목 일치 우선</option><option value="latest">최신 날짜순</option></select></div>
         <button type="button" id="reset-search" class="text-button">초기화</button>
       </div>
+      <div class="personal-filters">
+        <button type="button" id="only-saved" aria-pressed="false">★ 즐겨찾기만</button>
+        <label for="reading" class="sr-only">읽음 상태</label>
+        <select id="reading"><option value="all">읽음 상태 전체</option><option value="unread">안 읽은 자료</option><option value="read">읽은 자료</option></select>
+      </div>
+      <p id="saved-note" class="search-scope" hidden>이 브라우저에 저장한 자료입니다. 사이트 데이터를 지우면 즐겨찾기와 읽음 표시도 삭제됩니다.</p>
       <div id="periods" class="choices" aria-label="검색 기간"></div>
       <details id="advanced">
         <summary>상세 필터 <span id="filter-summary"></span></summary>
@@ -96,7 +104,7 @@
         <p class="search-scope">한국시간 기준으로 양 끝 날짜를 포함합니다. 기간과 특정 날짜 중 마지막에 선택한 조건이 적용됩니다.</p>
       </details>
       <p class="search-scope">제목·국문 제목·제공된 요약·출처에서 검색합니다. 기사 및 PDF 전문은 제외됩니다.</p>
-      <details class="search-help"><summary>검색 범위 자세히 보기</summary><p>띄어 쓴 단어는 모두 포함해야 합니다. 정확한 문구는 “공급망 보안”처럼 곧은 큰따옴표(&quot;)로 감싸세요. 영문 대소문자는 구분하지 않습니다. 공통 분류명과 기사 원문 전체는 검색 대상에 포함하지 않으며 동의어·오타를 자동으로 확장하지 않습니다. 같은 기사는 한 결과로 묶고, 검색 조건에 맞는 정리본을 각각 선택할 수 있습니다.</p></details>
+      <details class="search-help"><summary>검색 범위 자세히 보기</summary><p>띄어 쓴 단어는 모두 포함해야 합니다. 정확한 문구는 “공급망 보안”처럼 곧은 큰따옴표(&quot;)로 감싸세요. 즐겨찾기와 읽음 표시는 이 브라우저에만 저장됩니다. 원문 링크를 열면 읽음으로 바뀌며 버튼으로 취소할 수 있습니다. 영문 대소문자는 구분하지 않습니다. 공통 분류명과 기사 원문 전체는 검색 대상에 포함하지 않으며 동의어·오타를 자동으로 확장하지 않습니다. 같은 기사는 한 결과로 묶고, 검색 조건에 맞는 정리본을 각각 선택할 수 있습니다.</p></details>
     </section>
 
     <div class="results-line"><p id="results-status" role="status" aria-live="polite">자료를 불러오고 있습니다.</p></div>

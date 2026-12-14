@@ -34,7 +34,10 @@ function readRoute() {
   const view = edition ? 'archive' : (['latest', 'archive', 'search', 'library'].includes(params.get('view')) ? params.get('view') : params.has('q') ? 'search' : 'latest');
   const from = params.get('from'), to = params.get('to');
   const ranged = ['search','library'].includes(view) && !params.has('date') && SearchText.validRange(from,to);
-  return { view, edition, from:ranged ? from : '', to:ranged ? to : '', region: Object.hasOwn(regionLabels, params.get('region')) ? params.get('region') : 'all', kind: view === 'library' ? 'document' : (['news','document'].includes(params.get('kind')) ? params.get('kind') : 'all'), institution: Object.hasOwn(institutionLabels, params.get('institution')) ? params.get('institution') : 'all', type: Object.hasOwn(documentTypes, params.get('type')) ? params.get('type') : 'all', query: params.get('q') || '', highlight: params.get('highlight') || '', channel: ['morning', 'evening', 'ai'].includes(params.get('channel')) ? params.get('channel') : 'all', date: /^\d{4}-\d{2}-\d{2}$/.test(params.get('date') || '') ? params.get('date') : 'all', sort: params.get('sort') === 'latest' ? 'latest' : 'relevance' };
+  const personal = ['search','library'].includes(view);
+  const saved = personal && params.get('saved')==='1';
+  const reading = personal && ['read','unread'].includes(params.get('reading')) ? params.get('reading') : 'all';
+  return { view, edition, saved, reading, from:ranged ? from : '', to:ranged ? to : '', region: Object.hasOwn(regionLabels, params.get('region')) ? params.get('region') : 'all', kind: view === 'library' ? 'document' : (['news','document'].includes(params.get('kind')) ? params.get('kind') : 'all'), institution: Object.hasOwn(institutionLabels, params.get('institution')) ? params.get('institution') : 'all', type: Object.hasOwn(documentTypes, params.get('type')) ? params.get('type') : 'all', query: params.get('q') || '', highlight: params.get('highlight') || '', channel: ['morning', 'evening', 'ai'].includes(params.get('channel')) ? params.get('channel') : 'all', date: /^\d{4}-\d{2}-\d{2}$/.test(params.get('date') || '') ? params.get('date') : 'all', sort: params.get('sort') === 'latest' ? 'latest' : 'relevance' };
 }
 function routeUrl(next, hash = '') {
   const url = new URL(siteRoot);
@@ -50,6 +53,10 @@ function routeUrl(next, hash = '') {
     url.searchParams.set('from',next.from);
     url.searchParams.set('to',next.to);
   }
+  if (['search','library'].includes(next.view)) {
+    if (next.saved) url.searchParams.set('saved','1');
+    if (next.reading && next.reading!=='all') url.searchParams.set('reading',next.reading);
+  }
   url.hash = hash;
   return url;
 }
@@ -60,7 +67,7 @@ function navigate(changes, { replace = false, hash = '', scroll = false } = {}) 
       position: readingPosition() }, '', location.href);
   }
   if (changes.view) {
-    changes = {from:'',to:'',...changes};
+    changes = {from:'',to:'',saved:false,reading:'all',...changes};
   }
   state = { ...state, ...changes };
   history[replace ? 'replaceState' : 'pushState'](null, '', routeUrl(state, hash));
@@ -181,6 +188,98 @@ for (const [topic] of topics) $('#topics').append(choice(topic,()=>{
   $('#home-search-form').requestSubmit();
 }));
 
+// Local preferences are keyed by the public article/document ID, never by placement.
+const markPrefix = 'payment-hub:marks:v1:';
+const marks = { saved: new Set(), read: new Set() };
+const markKey = (kind,id) => markPrefix + kind + ':' + id;
+function storageWarning() {
+  $('#storage-warning').hidden = false;
+}
+function loadMarks() {
+  try {
+    const next = { saved:new Set(), read:new Set() };
+    for (let i=0; i<localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (!key?.startsWith(markPrefix)) continue;
+      const [kind,id] = key.slice(markPrefix.length).split(':');
+      if (Object.hasOwn(next,kind) && id && localStorage.getItem(key)==='1') next[kind].add(id);
+    }
+    Object.assign(marks,next);
+  } catch { storageWarning(); }
+}
+function drawMarks(node) {
+  const id = node.dataset.markId;
+  const read = marks.read.has(id), saved = marks.saved.has(id);
+  node.classList.toggle('is-read',read);
+  node.classList.toggle('is-saved',saved);
+  const favorite = node.querySelector('.save-toggle');
+  if (!favorite) return;
+  favorite.setAttribute('aria-pressed',String(saved));
+  favorite.textContent = saved ? '★ 저장됨' : '☆ 즐겨찾기';
+  const toggle = node.querySelector('.read-toggle');
+  toggle.setAttribute('aria-pressed',String(read));
+  toggle.textContent = read ? '✓ 읽음' : '읽음 표시';
+  toggle.title = read ? '안 읽은 상태로 변경' : '읽은 상태로 변경';
+}
+function refreshMarks(kind) {
+  document.querySelectorAll('[data-mark-id]').forEach(drawMarks);
+  if (!['search','library'].includes(state.view) || !activeSnapshot) return;
+  if (!((!kind || kind==='saved') && state.saved) && !((!kind || kind==='read') && state.reading!=='all')) return;
+  const saved = readingPosition();
+  const rendering = runSearch();
+  const token = searchToken;
+  rendering.then(()=>{ if (token===searchToken && shownResults) return restorePosition(saved); });
+}
+function setMark(kind,id,on) {
+  if (marks[kind].has(id)===on) return;
+  try {
+    if (on) localStorage.setItem(markKey(kind,id),'1');
+    else localStorage.removeItem(markKey(kind,id));
+  } catch { storageWarning(); }
+  if (on) marks[kind].add(id);
+  else marks[kind].delete(id);
+  refreshMarks(kind);
+}
+function addMarks(card,footer,id,title) {
+  card.dataset.markId = id;
+  const bar = element('div','mark-actions');
+  const favorite = element('button','save-toggle');
+  const read = element('button','read-toggle');
+  favorite.type = read.type = 'button';
+  favorite.setAttribute('aria-label',title+' 즐겨찾기');
+  read.setAttribute('aria-label',title+' 읽음');
+  favorite.addEventListener('click',()=>setMark('saved',id,!marks.saved.has(id)));
+  read.addEventListener('click',()=>setMark('read',id,!marks.read.has(id)));
+  bar.append(favorite,read);
+  footer.append(bar);
+  drawMarks(card);
+}
+function markOriginal(event) {
+  if (event.defaultPrevented || (event.type==='auxclick' && event.button!==1)) return;
+  const link = event.target.closest('a[target="_blank"]');
+  const card = link?.closest('article[data-mark-id]');
+  if (!card || link.classList.contains('unavailable')) return;
+  // Let the browser open the link before a filtered-out card is removed.
+  setTimeout(()=>setMark('read',card.dataset.markId,true),0);
+}
+loadMarks();
+document.addEventListener('click',markOriginal);
+document.addEventListener('auxclick',markOriginal);
+window.addEventListener('storage',event=>{
+  if (event.key !== null && !event.key.startsWith(markPrefix)) return;
+  loadMarks();
+  refreshMarks();
+});
+$('#saved-link').addEventListener('click',event=>{
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  navigate({view:'search', saved:true, reading:'all', kind:'all', query:'', sort:'latest',
+    channel:'all', date:'all', region:'all', institution:'all', type:'all', edition:'', highlight:''},{scroll:true});
+});
+$('#only-saved').addEventListener('click',()=>navigate({saved:!state.saved,query:$('#news-search').value},{replace:true}));
+$('#reading').addEventListener('change',event=>navigate({reading:event.target.value,query:$('#news-search').value},{replace:true}));
+
+
 function fillFilters() {
   const channels = [['all', '전체 채널'], ...catalog.channels.map(channel => [channel.id, labels[channel.id] || channel.label])];
   const channelEditions = catalog.editions.filter(edition => state.channel === 'all' || edition.channel === state.channel);
@@ -206,7 +305,18 @@ function fillFilters() {
   $('#search-channel').disabled = state.kind === 'document';
   $('#search-institution').disabled = state.kind === 'news';
   $('#search-type').disabled = state.kind === 'news';
-  $('.search-heading').textContent = state.view === 'library' ? '지급결제 자료실' : '전체 검색';
+  $('#only-saved').setAttribute('aria-pressed',String(state.saved));
+  $('#reading').value = state.reading;
+  $('#saved-note').hidden = !state.saved;
+  const savedView = state.view==='search' && state.saved;
+  $('#saved-link').classList.toggle('active',savedView);
+  if (savedView) {
+    $('#saved-link').setAttribute('aria-current','page');
+    const search = $('.header-nav [data-view="search"]');
+    search.removeAttribute('aria-current');
+    search.classList.remove('active');
+  } else $('#saved-link').removeAttribute('aria-current');
+  $('.search-heading').textContent = state.view === 'library' ? '지급결제 자료실' : savedView ? '즐겨찾기' : '전체 검색';
   $('#library-note').hidden = state.view !== 'library';
   $('#library-note').textContent = documentCoverage();
   $('#library-coverage').hidden = state.view !== 'library';
@@ -286,6 +396,7 @@ function documentCard(meta, heading = 'h2') {
   const footer = element('div','search-result-footer'); footer.append(externalLink(meta,'발행기관 자료정보 ↗'));
   if (meta.issueUrl) { const issueLink=externalLink({...meta,url:meta.issueUrl},'간행물 해당 호 ↗'); footer.append(issueLink); }
   card.append(footer);
+  addMarks(card,footer,meta.id,meta.title);
   if (meta.summaryStatus === 'ready') {
     if (heading === 'h2' && meta.region === 'domestic') { const intro=element('p','document-intro'); appendHighlighted(intro,meta.summary.split('\n')[0]); card.append(intro); }
     const details = element('details','document-summary');
@@ -353,6 +464,7 @@ function articleCard(item, index) {
   if (item.publishedAt) { const time = element('time', 'published-time', articleTime(item.publishedAt)); time.dateTime = item.publishedAt; footer.append(time); }
   else footer.append(element('span', 'published-time', '기사 발행 시각 미제공'));
   footer.append(externalLink(item)); card.append(footer);
+  addMarks(card,footer,item.articleId,item.title);
   if (item.linkStatus === 'unavailable') card.append(element('p', 'link-note', item.linkNote || '보관된 원문 링크가 현재 열리지 않습니다.'));
   return card;
 }
@@ -393,7 +505,7 @@ async function renderRoute({ preservePosition = false } = {}) {
   $('#edition-content').replaceChildren(); $('#search-results').replaceChildren();
   $('#archive-controls').hidden = state.view !== 'archive'; $('#search-controls').hidden = !['search','library'].includes(state.view); $('#search-results').hidden = !['search','library'].includes(state.view);
   document.querySelectorAll('[data-view]').forEach(node => { if (node.tagName === 'BUTTON') node.setAttribute('aria-pressed', String(node.dataset.view === state.view)); else { node.classList.toggle('active', node.dataset.view === state.view); if (node.dataset.view === state.view) node.setAttribute('aria-current', 'page'); else node.removeAttribute('aria-current'); } });
-  const viewLabels = { latest: '최신 브리핑', archive: '지난 자료', search: '전체 검색', library:'지급결제 자료실' };
+  const viewLabels = { latest: '최신 브리핑', archive: '지난 자료', search: state.saved ? '즐겨찾기' : '전체 검색', library:'지급결제 자료실' };
   document.title = `${viewLabels[state.view]} · Payment Hub`;
   fillFilters();
   if (['search','library'].includes(state.view)) { await runSearch(); return; }
@@ -427,7 +539,8 @@ async function renderRoute({ preservePosition = false } = {}) {
             history.pushState(null,'',link.href);
             jumpToHash();
           });
-          row.append(link); list.append(row);
+          row.dataset.markId = item.articleId;
+          row.append(link); drawMarks(row); list.append(row);
         }
         card.append(list);
       }
@@ -483,6 +596,7 @@ function searchCard(group) {
   }
   const footer = element('div', 'search-result-footer');
   footer.append(editionLink(meta, '정리본에서 보기 →'), externalLink({ title: meta.title, url: meta.url, linkStatus: meta.linkStatus })); card.append(footer);
+  addMarks(card,footer,group.articleId,meta.title);
   return card;
 }
 function appendHighlighted(node, text, query = state.query) {
@@ -507,12 +621,23 @@ async function runSearch() {
   try {
     const records = await getSearchRecords();
     if (token !== searchToken || !['search','library'].includes(state.view)) return;
-    const matches = SearchText.find(records, state.query, state);
+    const eligible = records.filter(item=>
+      (!state.saved || marks.saved.has(item.articleId)) &&
+      (state.reading==='all' || marks.read.has(item.articleId)===(state.reading==='read')));
+    const matches = SearchText.find(eligible, state.query, state);
     searchResults = SearchText.group(matches);
     suggest(!searchResults.length);
     const queryTerms = SearchText.terms(state.query);
     const newsMatches=matches.filter(r=>r.kind !== 'document');
     $('#results-status').textContent = `${state.query.trim() ? `“${state.query.trim()}” 검색 결과 · ` : ''}기사 ${SearchText.group(newsMatches).length}개 · 게재 ${newsMatches.length}건 · 기관자료 ${matches.length-newsMatches.length}건`;
+    if (!matches.length && state.saved && !records.some(item=>marks.saved.has(item.articleId))) {
+      showEmpty('즐겨찾기가 비어 있습니다', '뉴스나 기관자료에서 ☆ 즐겨찾기를 누르면 여기에 모입니다.');
+      return;
+    }
+    if (!matches.length && (state.saved || state.reading!=='all')) {
+      showEmpty('조건에 맞는 자료가 없습니다', '즐겨찾기나 읽음 상태를 변경하거나 검색 조건을 초기화하세요.');
+      return;
+    }
     if (!searchResults.length) { showEmpty('일치하는 자료가 없습니다', queryTerms.length > 1 ? '입력한 검색어를 모두 포함하는 제목·요약·언론사를 찾지 못했습니다. 검색어를 하나씩 검색하거나 날짜·채널 조건을 바꿔 보세요.' : '다른 검색어를 입력하거나 날짜·채널 조건을 바꿔 보세요.'); return; }
     await appendSearchResults(token);
   } catch { if (token === searchToken) { $('#results-status').textContent = '검색을 불러오지 못했습니다.'; $('#error-description').textContent = '검색 파일을 불러오지 못했습니다. 다시 시도하거나 지난 자료에서 정리본을 선택해 주세요.'; $('#load-error').hidden = false; } }
@@ -654,7 +779,7 @@ for (const field of ['channel','date','sort','kind','institution','type','region
   navigate(changes,{replace:true});
 });
 $('#clear-search').addEventListener('click', () => { navigate({ query: '' }, { replace: true }); $('#news-search').focus(); });
-$('#reset-search').addEventListener('click', () => navigate({ from:'',to:'',query: '', kind:state.view==='library'?'document':'all',region:'all',institution:'all',type:'all',channel: 'all', date: 'all', sort: 'relevance' }, { replace: true }));
+$('#reset-search').addEventListener('click', () => navigate({ saved:false,reading:'all',from:'',to:'',query: '', kind:state.view==='library'?'document':'all',region:'all',institution:'all',type:'all',channel: 'all', date: 'all', sort: 'relevance' }, { replace: true }));
 $('#retry-load').addEventListener('click', load);
 $('#check-updates').addEventListener('click', () => checkForUpdates({ apply: !activeSnapshot, force: true, userInitiated: true }));
 $('#apply-update').addEventListener('click', load);
