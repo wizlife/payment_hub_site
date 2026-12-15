@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "uiVersion": "e140f6285f6c7f0f4d34a3b12f91d9f6a75249e01da8bf23a0cb0df227fd53a2",
-  "sourceDigest": "f8cabc6cce40f5f8d176613fe9ace8b311f3de8282a11119d73488d21cd0755e",
+  "sourceDigest": "4acd6b34d40c28eb1a704c3767130e7c28289c5de4ab8b488d3a08034917d010",
   "files": {
     "data/catalog.json": "a5ca456a2406a7cf2c9b6518d1461b4ca0fac4b08cf1e38f70ae645f5c57fbe6",
-    "data/documents.json": "47ee07e671b4216139d256eb2bd337a84172af61efffcf2165645d63ce1cdeb7",
+    "data/documents.json": "68b0d3a6b3d65d725670dc3009dfaaec54f4678d97b7ae239c007dd010c43332",
     "data/editions/ai-2026-09-01-5f8374720465.json": "aa86eb55bc79273399663f302dd4e319198d2673effd8de4bb08818c0e644037",
     "data/editions/ai-2026-09-02-5a0c7137f1a8.json": "cfd7ba0336e51c4db03be04d7566f166e233a24589b123d406d05e61b0594aea",
     "data/editions/ai-2026-09-03-792535a2a09a.json": "7a08ccd7ddb278a9265dcfdccb35aae24266924d2533b0bc8d0276a31fd774d3",
@@ -253,9 +253,9 @@
     "data/editions/morning-2026-12-11-6db66f01df42.json": "b1178c892ddf00e1ba7e1420dae2ddcd5ca24ecca23b83405e039f58f6a6a46e",
     "data/editions/morning-2026-12-14-63ce2c2e2311.json": "e73a4fca555fabb2e77be86b2a9890c93135edf45c37d0026d0bc9156768315e",
     "data/editions/morning-2026-12-15-7214542b30b0.json": "c37fe2fef350a7c27002be33ad56a5563a707c42e77efeef1326eab624658b3b",
-    "data/search-manifest.json": "0e81a903c8c83691a56470e24d314bc8003aa4102081ab21bcc95ff9de89de83",
-    "data/search-records.json": "f998cc15eae4dc81e784c4fa64d22b8899d3a97421dcc8970643906743934b05",
+    "data/search-manifest.json": "69fab24675113cfd000f0803d8e13a39fa5e941e6ef8ad1dab4bd5e1cf3911dd",
+    "data/search-records.json": "03ed941d06ce0288d3316c730b6474b3dd1f55153f2b117c8e35da64b9877798",
     "report-institutions.json": "c5de985dfc98f352d7ee6da12e510bc1c025085e159df8a1e113cf86681cded2"
   },
-  "version": "306facdca625e7f0cd854eeea5205a7c06e2ec430982200b99c3af8bb82f89d8"
+  "version": "b56300c503ca083184a5d70305b2eda2140ff35e5c930adbce550b7e72e602cf"
 }

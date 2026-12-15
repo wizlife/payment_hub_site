@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T08:56:25.365466+09:00",
+  "updatedAt": "2026-12-16T05:05:24.843909+09:00",
   "window": {
     "from": "2026-07-22",
-    "to": "2026-12-14"
+    "to": "2026-12-15"
   },
   "scope": "지급결제·전자금융·인증·금융데이터·AI·보안·거래 보호 등 금융결제원 관련 공식 기관자료의 서지 목록. 첫 화면은 지급결제 중심. 원문 링크와 검증된 영문 자료의 국문 요약 제공. PDF 원문 미복제. 전체 자료의 완전 수집은 아님.",
   "coverage": [
@@ -111,6 +111,46 @@
     }
   ],
   "items": [
+    {
+      "id": "doc-fsc-ca46a605bb6e9e7d",
+      "title": "PG업 정산자금 보호 및 경영건전성 확보를 위한 ｢전자금융거래법 시행령｣ 개정안 국무회의 의결",
+      "publisher": "금융위원회",
+      "institution": "fsc",
+      "date": "2026-12-15",
+      "type": "policy",
+      "series": "보도자료",
+      "issue": "",
+      "issueUrl": "",
+      "url": "https://www.fsc.go.kr/no010101/88368",
+      "summary": "2025년 개정된 전자금융거래법의 후속 조치로 2026년 12월 15일 국무회의를 통과한 시행령 개정안을 소개하는 보도자료입니다. PG업자가 판매자 정산대상금액을 예치·신탁·지급보증보험으로 외부관리하는 기준과 운용 방법, 파산·폐업 등 지급 사유가 생겼을 때 판매자에게 지급하는 절차, 계약 기한 내 정산 의무의 예외 사유를 정했습니다. 또한 대규모 PG업자 등의 자본금 요건 상향, 대주주 변경허가·등록 절차, 전자금융업자의 분기·반기 공시 항목과 단계적 조치 기준을 담았으며, 12월 17일부터 시행될 예정입니다.",
+      "region": "domestic",
+      "focus": "payment",
+      "summaryStatus": "ready",
+      "titleKo": "",
+      "summaryBasis": "official-description",
+      "language": "ko",
+      "summarySourceUrl": "https://www.fsc.go.kr/no010101/88368"
+    },
+    {
+      "id": "doc-fsc-4902eb3213abb1bb",
+      "title": "’27년에는 “자금세탁방지    위험기반감독(RBS) 체계”를 더욱 강화합니다.",
+      "publisher": "금융위원회",
+      "institution": "fsc",
+      "date": "2026-12-15",
+      "type": "policy",
+      "series": "보도자료",
+      "issue": "",
+      "issueUrl": "",
+      "url": "https://www.fsc.go.kr/no010101/88370",
+      "summary": "금융정보분석원(FIU)이 2026년 12월 15일 11개 자금세탁방지 검사수탁기관과 협의회를 열어 2026년 AML 감독·검사 실적과 제도이행평가 결과를 점검한 내용을 알리는 보도자료입니다. 기관 간 검사 역량과 제재 수준의 편차를 줄이는 개선방안, 2027년 검사계획에 국가위험평가·제도이행평가·기관 자체 위험평가 결과를 반영해 위험기반감독(RBS)을 강화하는 방향, 「자금세탁방지 제재사례집」 발간 계획을 다루며, FATF 제5차 상호평가 대응 맥락도 함께 설명합니다.",
+      "region": "domestic",
+      "focus": "related",
+      "summaryStatus": "ready",
+      "titleKo": "",
+      "summaryBasis": "official-description",
+      "language": "ko",
+      "summarySourceUrl": "https://www.fsc.go.kr/no010101/88370"
+    },
     {
       "id": "doc-kcmi-7283ddd509a57e3c",
       "title": "K-자본시장 정책시리즈 7: 주식 토큰화의 확산과 정책적 시사점",
