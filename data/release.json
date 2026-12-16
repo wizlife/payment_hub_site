@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "uiVersion": "e140f6285f6c7f0f4d34a3b12f91d9f6a75249e01da8bf23a0cb0df227fd53a2",
-  "sourceDigest": "5a8ec64191171cbfdde5882363c682328a424baf88d07979cc5ce2154d5c3a8a",
+  "sourceDigest": "9ba1c4b8257ce993afc2345488566a9af52429360c887f39b768deaab873dea3",
   "files": {
-    "data/catalog.json": "d781c77dd5e8ff4e3abd14df23762ba61990351d3b1cd40af8b9a4a05d7fab96",
+    "data/catalog.json": "7139b0e485a8fee0fb9266f30418d314e7b91367f05844123f6582baebd95ac9",
     "data/documents.json": "68b0d3a6b3d65d725670dc3009dfaaec54f4678d97b7ae239c007dd010c43332",
     "data/editions/ai-2026-09-01-5f8374720465.json": "aa86eb55bc79273399663f302dd4e319198d2673effd8de4bb08818c0e644037",
     "data/editions/ai-2026-09-02-5a0c7137f1a8.json": "cfd7ba0336e51c4db03be04d7566f166e233a24589b123d406d05e61b0594aea",
@@ -187,6 +187,7 @@
     "data/editions/evening-2026-12-14-df89b468fc61.json": "3eb6afc81982a0e012e5b182c1c2b3f0c54b85d75542420e713994f159b0c8a7",
     "data/editions/evening-2026-12-15-c522b768d4f5.json": "7dfbe17d1fb90e2f5c737766c63d91372275b367578e87b45d619fc29f1aec10",
     "data/editions/evening-2026-12-16-0910994853ae.json": "887eeffc99ae8cc07ecc30cbc4d4777ad5a40af6bd8f758d39d713f2a173ec01",
+    "data/editions/evening-2026-12-17-acfd208548a7.json": "092b9f775c815fea3b3ee115111dd8ee5d0ce3f836828db700f16e242c955498",
     "data/editions/morning-2026-09-01-40f28e59496f.json": "dbe3fcd90ef73a12353a182f8c15b8d5cbc544346ffebbea6eb12fd3d43eb303",
     "data/editions/morning-2026-09-04-c82cdca56b1d.json": "d2d030e06e57de9c6dbe844de09457c9164e52d98ccc44f45f442217f946751e",
     "data/editions/morning-2026-09-07-47b494d5dbf7.json": "345263f1eb0e4a7ad7a7e56264247926ea2292eaa371a98b82bac6921241319f",
@@ -256,9 +257,9 @@
     "data/editions/morning-2026-12-14-63ce2c2e2311.json": "e73a4fca555fabb2e77be86b2a9890c93135edf45c37d0026d0bc9156768315e",
     "data/editions/morning-2026-12-15-7214542b30b0.json": "c37fe2fef350a7c27002be33ad56a5563a707c42e77efeef1326eab624658b3b",
     "data/editions/morning-2026-12-16-29218c41807c.json": "e2e85ffa353d05036aec6d4f3cf0ae0ea78c08bfe28c6a97d2d1e6bec7de4db9",
-    "data/search-manifest.json": "d9be725886f7644198ab736460ba7df10360aa9e1470d47bca825d639ded8cdc",
-    "data/search-records.json": "a903775c53d45c662ba554f42dc7f2121839fca85d144e098a3c8806ab42317e",
+    "data/search-manifest.json": "e2f842ac059207190e15fbd566e263091e39694d15a3470aeea2ec741c6bbb53",
+    "data/search-records.json": "2ee09720a4bdba01dac993d8744f0e02b9477c0fe113d781f780533231b672d7",
     "report-institutions.json": "c5de985dfc98f352d7ee6da12e510bc1c025085e159df8a1e113cf86681cded2"
   },
-  "version": "195323e26a35946b2e391535ff90a6a74e1fcf92d3d1b1622f31a439e00c5547"
+  "version": "31eccde140856d87e36b5d22b80067b2b387e6857283b865806e1f6146dd994d"
 }
