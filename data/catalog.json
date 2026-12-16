@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T06:30:05.153963+09:00",
+  "updatedAt": "2026-12-16T09:10:18.686971+09:00",
   "channels": [
     {
       "id": "morning",
       "label": "조간스크랩",
-      "latestEditionId": "morning-2026-12-15-7214542b30b0",
+      "latestEditionId": "morning-2026-12-16-29218c41807c",
       "status": "available"
     },
     {
@@ -17,12 +17,13 @@
     {
       "id": "ai",
       "label": "AI 뉴스",
-      "latestEditionId": "ai-2026-12-15-75321ff0666c",
+      "latestEditionId": "ai-2026-12-16-f5dc31d90a80",
       "status": "available"
     }
   ],
   "defaultEditionIds": {
     "morning": {
+      "2026-12-16": "morning-2026-12-16-29218c41807c",
       "2026-12-15": "morning-2026-12-15-7214542b30b0",
       "2026-12-14": "morning-2026-12-14-63ce2c2e2311",
       "2026-12-11": "morning-2026-12-11-6db66f01df42",
@@ -165,6 +166,7 @@
       "2026-09-01": "evening-2026-09-01-c10ede7d9180"
     },
     "ai": {
+      "2026-12-16": "ai-2026-12-16-f5dc31d90a80",
       "2026-12-15": "ai-2026-12-15-75321ff0666c",
       "2026-12-14": "ai-2026-12-14-d09fd5070aad",
       "2026-12-11": "ai-2026-12-11-e17d5d13cab8",
@@ -254,12 +256,28 @@
   },
   "editions": [
     {
+      "id": "morning-2026-12-16-29218c41807c",
+      "channel": "morning",
+      "date": "2026-12-16",
+      "title": "2026-12-16 조간스크랩",
+      "itemCount": 10,
+      "path": "data/editions/morning-2026-12-16-29218c41807c.json"
+    },
+    {
       "id": "evening-2026-12-16-0910994853ae",
       "channel": "evening",
       "date": "2026-12-16",
       "title": "2026-12-16 지급결제 아침 스크랩",
       "itemCount": 16,
       "path": "data/editions/evening-2026-12-16-0910994853ae.json"
+    },
+    {
+      "id": "ai-2026-12-16-f5dc31d90a80",
+      "channel": "ai",
+      "date": "2026-12-16",
+      "title": "2026-12-16 AI 뉴스",
+      "itemCount": 12,
+      "path": "data/editions/ai-2026-12-16-f5dc31d90a80.json"
     },
     {
       "id": "morning-2026-12-15-7214542b30b0",

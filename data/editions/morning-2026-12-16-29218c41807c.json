@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "morning-2026-12-16-29218c41807c",
+  "channel": "morning",
+  "date": "2026-12-16",
+  "title": "2026-12-16 조간스크랩",
+  "items": [
+    {
+      "id": "morning-2026-12-16-29218c41807c-001",
+      "articleId": "article-726e5ba19a0e4c486c87b3bb",
+      "rank": 1,
+      "title": "NHN KCP, 신한은행 예금토큰 온라인 결제 인프라 구축… 연동 개발 마무리",
+      "publisher": "이데일리",
+      "url": "https://n.news.naver.com/article/018/0006425816",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-16-29218c41807c-002",
+      "articleId": "article-6ce3b783215cbb0fd0510954",
+      "rank": 2,
+      "title": "'AI 비서' 쇼핑 현실화, 생존 불안한 카드사",
+      "publisher": "머니투데이",
+      "url": "https://n.news.naver.com/article/008/0005455837",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-16-29218c41807c-003",
+      "articleId": "article-6870b3c8ce5dcd594a95945d",
+      "rank": 3,
+      "title": "\"검은 니트 찾아줘·오송 KTX 예매해줘\"…모두의 AI 써보니",
+      "publisher": "머니투데이",
+      "url": "https://n.news.naver.com/article/008/0005455659",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-16-29218c41807c-004",
+      "articleId": "article-879b2b20c45457e5c964913b",
+      "rank": 4,
+      "title": "삼성·LG·SK, 기업용 '클로드' 시장 총력전",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005778235",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-16-29218c41807c-005",
+      "articleId": "article-16e8d4f3bc222c49ff34526a",
+      "rank": 5,
+      "title": "AI 금융시대, 10년 전 인터넷은행 규제 손질해야",
+      "publisher": "전자신문",
+      "url": "https://n.news.naver.com/article/030/0003497244",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-16-29218c41807c-006",
+      "articleId": "article-d9edfa73f2064f52b47bf217",
+      "rank": 6,
+      "title": "금융사 ‘조 단위 해킹 과징금’ 국회서 공회전...연내 처리 불투명",
+      "publisher": "이데일리",
+      "url": "https://n.news.naver.com/article/018/0006425717",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-16-29218c41807c-007",
+      "articleId": "article-126058abe2a4d974eddbf9b7",
+      "rank": 7,
+      "title": "\"보안사고 나면 나도 책임\"… CISO, 데이터 개방에 소극적",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005619710",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-16-29218c41807c-008",
+      "articleId": "article-71a2d32e36d4be8783e4df99",
+      "rank": 8,
+      "title": "은행 적금에 뭉칫돈 몰린다…하락장에 다시 뜨는 고금리 매력",
+      "publisher": "한국경제",
+      "url": "https://n.news.naver.com/article/015/0005366058",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-16-29218c41807c-009",
+      "articleId": "article-e335855775035eb181078a61",
+      "rank": 9,
+      "title": "주담대 고정형 내리고, 변동형 오르고",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005619693",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-16-29218c41807c-010",
+      "articleId": "article-1b9b49f6d22f6bfcd542f458",
+      "rank": 10,
+      "title": "신현송 총재 \"물가 2% 확신 들 때까지 대응\"…긴축 의지 재확인",
+      "publisher": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2661209",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    }
+  ]
+}
