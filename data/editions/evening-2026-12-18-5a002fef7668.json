@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "id": "evening-2026-12-18-5a002fef7668",
+  "channel": "evening",
+  "date": "2026-12-18",
+  "title": "2026-12-18 지급결제 아침 스크랩",
+  "items": [
+    {
+      "id": "evening-2026-12-18-5a002fef7668-001",
+      "articleId": "article-a2fc83e690d0c4629b61f390",
+      "rank": 1,
+      "title": "네이버페이, 수익성 부담에도...오프라인 영토 확장",
+      "publisher": "서울경제TV",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612170106",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-17T19:06:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-18-5a002fef7668-002",
+      "articleId": "article-ab8ace88a058e4378d70ae6f",
+      "rank": 2,
+      "title": "“AI야 이거 사줘”...카카오·네이버, AI 비서에 결제 심는다",
+      "publisher": "매일경제",
+      "url": "https://www.mk.co.kr/article/12236460",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-17T10:07:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-18-5a002fef7668-003",
+      "articleId": "article-b6085106808bf97cf92d1691",
+      "rank": 3,
+      "title": "AI가 지갑 여는 시대...카카오페이 선점 나섰다",
+      "publisher": "sidae.com",
+      "url": "https://www.sidae.com/article/2026121711034998905",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-17T13:36:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-18-5a002fef7668-004",
+      "articleId": "article-ce8238766bb23a975626dad3",
+      "rank": 4,
+      "title": "4대 시중은행 모두 개인정보 유출...AI 해킹에 금융권 비상",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217145400002?input=1195m",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-17T16:01:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-18-5a002fef7668-005",
+      "articleId": "article-76192019968487311092508a",
+      "rank": 5,
+      "title": "쇼핑부터 결제까지 파고드는 AI 에이전트...유통·카드업계 지각변동 예...",
+      "publisher": "아주경제",
+      "url": "https://www.ajunews.com/view/20261217094910290",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-17T10:02:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-18-5a002fef7668-006",
+      "articleId": "article-7761304a1ad32c80b83ae6a3",
+      "rank": 6,
+      "title": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회...원점서 재점검\"",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217172100002?input=1195m",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-17T17:47:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-18-5a002fef7668-007",
+      "articleId": "article-5f6bb63b20b63abe05117309",
+      "rank": 7,
+      "title": "부산은행, 해외 QR결제·ATM 출금 서비스 시행",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261217_0003913278",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-17T14:04:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-18-5a002fef7668-008",
+      "articleId": "article-e9299c1bab5b4c9d72167e50",
+      "rank": 8,
+      "title": "잇단 해킹에 금융위, 5대 금융지주·은행 소집...22일 긴급 점검",
+      "publisher": "헤럴드경제",
+      "url": "https://biz.heraldcorp.com/article/10973252?ref=naver",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-17T19:57:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-18-5a002fef7668-009",
+      "articleId": "article-ffba6820ca9e94859ea063ac",
+      "rank": 9,
+      "title": "전북은행 “스테이블코인 해외송금 상용화까지 최소 2년 걸릴 것” [크...",
+      "publisher": "헤럴드경제",
+      "url": "https://biz.heraldcorp.com/article/10973167?ref=naver",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-17T17:52:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-18-5a002fef7668-010",
+      "articleId": "article-4ac56660b4ce867e9123a733",
+      "rank": 10,
+      "title": "티머니모빌리티 결제·가맹점 정보 8.7만건 유출...카드번호 포함",
+      "publisher": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03506326645679504",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-17T15:27:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-18-5a002fef7668-011",
+      "articleId": "article-cf90a4559a85827500cd2dd7",
+      "rank": 11,
+      "title": "은행부터 금융보안원까지 줄줄이 해킹...금융사 130곳 '보안 관리 미흡'",
+      "publisher": "ppss.kr",
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=327209",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-17T17:15:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-18-5a002fef7668-012",
+      "articleId": "article-cd826de234f8d19fda48bb51",
+      "rank": 12,
+      "title": "하나은행 GLN, 베트남·몽골 QR결제 뚫었다...방한 관광객 결제 편의 확대",
+      "publisher": "eroun.net",
+      "url": "https://www.eroun.net/news/articleView.html?idxno=99405",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-17T11:42:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-18-5a002fef7668-013",
+      "articleId": "article-c360a99d2bb029abc37d7cb1",
+      "rank": 13,
+      "title": "'티메프 사태 막겠다' PG 정산자금 외부관리 법제화, 은행·보험사 10조...",
+      "publisher": "비즈니스포스트",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454711",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-17T13:56:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-18-5a002fef7668-014",
+      "articleId": "article-3d983060556fa16b499ede44",
+      "rank": 14,
+      "title": "유럽중앙은행, 기준금리 0.25%P 인상...연 2.75%",
+      "publisher": "머니투데이",
+      "url": "https://www.mt.co.kr/world/2026/12/17/2026121722221945114",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-17T22:38:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-18-5a002fef7668-015",
+      "articleId": "article-bb67c217aceb564d3396fdfa",
+      "rank": 15,
+      "title": "은행 연체율 한 달 만에 0.65%로 반등...중소법인 다시 1%대",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612170839258025",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-17T18:11:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-18-5a002fef7668-016",
+      "articleId": "article-356f481a2bad8ea196825e1f",
+      "rank": 16,
+      "title": "금감원 '용도 외 사업자대출' 무더기 적발",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612171830578309",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-17T18:32:00+09:00"
+    }
+  ]
+}
