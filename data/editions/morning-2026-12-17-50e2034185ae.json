@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "morning-2026-12-17-50e2034185ae",
+  "channel": "morning",
+  "date": "2026-12-17",
+  "title": "2026-12-17 조간스크랩",
+  "items": [
+    {
+      "id": "morning-2026-12-17-50e2034185ae-001",
+      "articleId": "article-40db8c1f0bdbe825aa4fd92f",
+      "rank": 1,
+      "title": "금융결제원, 어카운트인포 이용 대상 확대…만 14세 이상 청소년·외국인도 가능",
+      "publisher": "동아일보",
+      "url": "https://n.news.naver.com/article/020/0003770215",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-17-50e2034185ae-002",
+      "articleId": "article-5c583bde77aa2e76b23777f0",
+      "rank": 2,
+      "title": "증권사로 옮겨가는 노후자금... 은행, 점유율 50% 사수 '비상'",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005620410",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-17-50e2034185ae-003",
+      "articleId": "article-cdeb5d2f3f12b1e26db10eb6",
+      "rank": 3,
+      "title": "“내 정보는 공공재” 자조까지…전국민 올해 1번 이상 털렸다",
+      "publisher": "중앙일보",
+      "url": "https://n.news.naver.com/article/025/0003573196",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-17-50e2034185ae-004",
+      "articleId": "article-f8d10da2efbd7a534b83f6bc",
+      "rank": 4,
+      "title": "AI에 뚫린 은행권, AI로 막는다…보안점검 'AI 전환' 가속",
+      "publisher": "전자신문",
+      "url": "https://n.news.naver.com/article/030/0003497622",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-17-50e2034185ae-005",
+      "articleId": "article-bc9fb3d51104344ba0785c18",
+      "rank": 5,
+      "title": "금감원, '보안·민생' 중심 조직 재편 …부서장 22명 신규 승진",
+      "publisher": "아주경제",
+      "url": "https://www.ajunews.com/view/20261216145925471",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-17-50e2034185ae-006",
+      "articleId": "article-312c58eb105fce2d8bb9533f",
+      "rank": 6,
+      "title": "한은 지방이전 거론에… 신현송 “대외신뢰 부정적 영향”",
+      "publisher": "동아일보",
+      "url": "https://n.news.naver.com/article/020/0003770389",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-17-50e2034185ae-007",
+      "articleId": "article-775ec009c3a3beebb6d4dec3",
+      "rank": 7,
+      "title": "조용히 몸집 불리는 스테이블코인 … 명확한 규제가 혁신 이끌어",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005778745",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-17-50e2034185ae-008",
+      "articleId": "article-a5bfcbef53973819c6b6c31e",
+      "rank": 8,
+      "title": "직접 카톡열어 사진 잘못 보낸 AI비서 … 실수해도 '속수무책'",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005778880",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-17-50e2034185ae-009",
+      "articleId": "article-46f48a40c9e2ff90419cc2ee",
+      "rank": 9,
+      "title": "리벨리온·퓨리오사AI 실전 검증 통과…TTA, 국산 AI 반도체 인증제 시작",
+      "publisher": "이데일리",
+      "url": "https://n.news.naver.com/article/018/0006426470",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    }
+  ]
+}
