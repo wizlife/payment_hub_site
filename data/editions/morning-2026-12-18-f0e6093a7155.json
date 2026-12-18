@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "morning-2026-12-18-f0e6093a7155",
+  "channel": "morning",
+  "date": "2026-12-18",
+  "title": "2026-12-18 조간스크랩",
+  "items": [
+    {
+      "id": "morning-2026-12-18-f0e6093a7155-001",
+      "articleId": "article-2d2b98075f213513db8f5b30",
+      "rank": 1,
+      "title": "카드 분실 넘어 보이스피싱까지…일괄 신고서비스 확대",
+      "publisher": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2662396",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-18-f0e6093a7155-002",
+      "articleId": "article-7bb4e3c578f43c460fcbf476",
+      "rank": 2,
+      "title": "4대銀, 석달새 AI 해킹에 다 뚫렸다",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005779380",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-18-f0e6093a7155-003",
+      "articleId": "article-1e8085a0759c0cbd7d9f100d",
+      "rank": 3,
+      "title": "AI해킹 전면전 나선 오픈AI “한국 보안인력 1000명 양성”",
+      "publisher": "동아일보",
+      "url": "https://n.news.naver.com/article/020/0003770665",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-18-f0e6093a7155-004",
+      "articleId": "article-80eab4e30d91f918a1f30185",
+      "rank": 4,
+      "title": "“AI 활용한 불완전판매 막아야”…금감원, 은행권 내부통제 강화 주문",
+      "publisher": "이데일리",
+      "url": "https://n.news.naver.com/article/018/0006426908",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-18-f0e6093a7155-005",
+      "articleId": "article-8aa6d9ba68a9f73a83842204",
+      "rank": 5,
+      "title": "CPO 임명하려면 이사회 동의…보안 전문성 시험대",
+      "publisher": "머니투데이",
+      "url": "https://n.news.naver.com/article/008/0005456834",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-18-f0e6093a7155-006",
+      "articleId": "article-21a49df13f058f9e77b60015",
+      "rank": 6,
+      "title": "토큰증권 개막 두 달 남았는데... 조각투자 발행·유통 모두 '난항'",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005621093",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-18-f0e6093a7155-007",
+      "articleId": "article-8f9497a7d40114bd3f5afee1",
+      "rank": 7,
+      "title": "30대까지 희망퇴직 대상에…수억원 들여 몸집 줄이는 은행들",
+      "publisher": "이데일리",
+      "url": "https://n.news.naver.com/article/018/0006426904",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-18-f0e6093a7155-008",
+      "articleId": "article-c52ebe9aad744c13692e3ceb",
+      "rank": 8,
+      "title": "은행 대출 연체율 10년만에 최고… 中企 부실 증가",
+      "publisher": "동아일보",
+      "url": "https://n.news.naver.com/article/020/0003770672",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-18-f0e6093a7155-009",
+      "articleId": "article-43cb158c1b59b31480b6f8d1",
+      "rank": 9,
+      "title": "몸집 키우는 핀테크…영세 가맹점 수수료는 여전히 자율",
+      "publisher": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2662343",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-18-f0e6093a7155-010",
+      "articleId": "article-cc6a2283310b103ce39abcd9",
+      "rank": 10,
+      "title": "한은 노조 “지방 이전 중단하라” 파업 예고… 與 “전쟁 거론, 선 넘어”",
+      "publisher": "동아일보",
+      "url": "https://n.news.naver.com/article/020/0003770688",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    }
+  ]
+}
