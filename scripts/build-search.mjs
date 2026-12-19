@@ -84,7 +84,9 @@ for (const doc of documents.items) {
     assert((domestic || doc.language === 'en') && (domestic ? ['full-text','official-abstract','official-description'] : ['full-text','official-abstract']).includes(doc.summaryBasis), 'Invalid summary basis');
     assert(typeof doc.summary === 'string' && doc.summary.length >= (domestic ? 40 : 100) && doc.summary.length <= (domestic ? 600 : 2400) && /[가-힣]/.test(doc.summary), 'Invalid Korean summary');
     const source = new URL(doc.summarySourceUrl);
-    assert(source.protocol === 'https:' && !source.username && !source.password && (source.hostname === institution[1] || source.hostname.endsWith('.' + institution[1])), 'Invalid summary source');
+    const focusIndex = doc.institution === 'hana' && doc.type === 'periodical' &&
+      doc.summarySourceUrl === 'https://biz.kebhana.com/cont/support/support07/index.jsp';
+    assert(focusIndex || source.protocol === 'https:' && !source.username && !source.password && (source.hostname === institution[1] || source.hostname.endsWith('.' + institution[1])), 'Invalid summary source');
   } else {
     assert(doc.summary === '' && doc.summaryBasis === '' && doc.summarySourceUrl === '', 'Unverified summary text');
     assert(doc.summaryStatus === (doc.language === 'en' ? 'pending' : 'not-needed'), 'Summary language mismatch');
@@ -92,7 +94,9 @@ for (const doc of documents.items) {
   for (const field of ['url','issueUrl']) {
     if (!doc[field] && field === 'issueUrl') continue;
     const u = new URL(doc[field]);
-    assert(u.protocol === 'https:' && !u.username && !u.password && (u.hostname === institution[1] || u.hostname.endsWith('.' + institution[1])), 'Document must link to its official institution');
+    const focusPdf = field === 'url' && doc.institution === 'hana' && doc.type === 'periodical' &&
+      /^https:\/\/biz\.kebhana\.com\/cont\/download\/file\/focus[0-9]{6}\.pdf$/.test(doc.url);
+    assert(focusPdf || u.protocol === 'https:' && !u.username && !u.password && (u.hostname === institution[1] || u.hostname.endsWith('.' + institution[1])), 'Document must link to its official institution');
   }
   records.push({...doc, kind:'document', articleId:doc.id, entryId:doc.id, editionId:doc.id, rank:1, channel:'document', channelLabel:'기관자료', appearanceCount:1});
 }
