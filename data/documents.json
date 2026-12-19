@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T00:10:32.208275+09:00",
+  "updatedAt": "2026-12-20T00:50:59.860770+09:00",
   "window": {
     "from": "2026-07-22",
     "to": "2026-12-19"
@@ -269,6 +269,26 @@
       "summaryBasis": "official-description",
       "focus": "related",
       "language": "ko",
+      "titleKo": ""
+    },
+    {
+      "id": "doc-hana-f62ab8e978a66abd",
+      "title": "하나금융포커스 [제16권 23호]",
+      "publisher": "하나금융연구소",
+      "institution": "hana",
+      "date": "2026-12-07",
+      "type": "periodical",
+      "series": "하나금융포커스",
+      "issue": "",
+      "issueUrl": "",
+      "url": "https://biz.kebhana.com/cont/download/file/focus261204.pdf",
+      "summary": "이번 호는 디지털자산법안의 의의와 향후 과제를 다룬 논단과 함께, 미국 금융사가 외부 AI 에이전트의 고객 계좌 접근을 제한하는 동향 등 금융경영 이슈를 소개한다.",
+      "region": "domestic",
+      "summarySourceUrl": "https://biz.kebhana.com/cont/support/support07/index.jsp",
+      "language": "ko",
+      "summaryStatus": "ready",
+      "focus": "related",
+      "summaryBasis": "official-description",
       "titleKo": ""
     },
     {

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "uiVersion": "e140f6285f6c7f0f4d34a3b12f91d9f6a75249e01da8bf23a0cb0df227fd53a2",
-  "sourceDigest": "d0a15a6ea1f41da5cc04ff07d8d1420843cbe8707179c977dec657990d953671",
+  "sourceDigest": "1af2c5222c49aa492e49b3e032976c569b565959e7ec6b98cd267ad35a0ca0b3",
   "files": {
     "data/catalog.json": "1383b73e2cc84a258eaf45faf1ed7bca60a446f1ff086e0aeff22c065a9f2d2b",
-    "data/documents.json": "3d9c1897dc4f794358059251a3804cdb96cc8f3e4e59e3d3a4e32d8bbaa04de5",
+    "data/documents.json": "e13823219d8fdde874d936c8d056712b0a9f43edebf6019753656d75a83d57be",
     "data/editions/ai-2026-09-01-5f8374720465.json": "aa86eb55bc79273399663f302dd4e319198d2673effd8de4bb08818c0e644037",
     "data/editions/ai-2026-09-02-5a0c7137f1a8.json": "cfd7ba0336e51c4db03be04d7566f166e233a24589b123d406d05e61b0594aea",
     "data/editions/ai-2026-09-03-792535a2a09a.json": "7a08ccd7ddb278a9265dcfdccb35aae24266924d2533b0bc8d0276a31fd774d3",
@@ -262,9 +262,9 @@
     "data/editions/morning-2026-12-16-29218c41807c.json": "e2e85ffa353d05036aec6d4f3cf0ae0ea78c08bfe28c6a97d2d1e6bec7de4db9",
     "data/editions/morning-2026-12-17-50e2034185ae.json": "e67cd23b14bbb6175a665b42aa13ec6735f895aad0992f881b6de0b3f0c76eea",
     "data/editions/morning-2026-12-18-f0e6093a7155.json": "9f6fab7962b928b3d31603d03362f6a00b83da1e177b0bd4d6fa31ba455f6917",
-    "data/search-manifest.json": "f606383888a6a0a7d12b0bd62c99482e45b8bedd98bd7c957c82ec36398c9b60",
-    "data/search-records.json": "75c259fb159a893a41f674870429863ab162e9c2cf152bc657bbd323cbe63f4f",
+    "data/search-manifest.json": "dbd5738fb068d5cc460e6791908a9c13f174f6b72a147be75ac3162a2a208ae9",
+    "data/search-records.json": "9898681ec4f295a5edbf15f001d277f33df2638f454d61db1312441dc784eb6b",
     "report-institutions.json": "c5de985dfc98f352d7ee6da12e510bc1c025085e159df8a1e113cf86681cded2"
   },
-  "version": "6b76cf1805452be63f5914c48cc2b62485ef6a3b58c6a78efb3daeb35c244aac"
+  "version": "ef5fd9aae4381cf1fab4b13ddf5b3da750c006a14c3b17e4bb8c04ab9f841d57"
 }
