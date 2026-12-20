@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "id": "evening-2026-12-21-a8d7b1764a63",
+  "channel": "evening",
+  "date": "2026-12-21",
+  "title": "2026-12-21 지급결제 아침 스크랩",
+  "items": [
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-001",
+      "articleId": "article-0488d69fbd27e9de5bacaaa5",
+      "rank": 1,
+      "title": "해외銀 절반 양자해킹 대비...韓은 구형 암호 그대로",
+      "publisher": "서울경제",
+      "url": "https://www.sedaily.com/article/20128907?ref=naver",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-20T17:34:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-002",
+      "articleId": "article-a823d4a35472df852ce833be",
+      "rank": 2,
+      "title": "상속인, 금융사 한 곳서 신청 ... 고인 자동납부 내역 한눈에",
+      "publisher": "매일경제",
+      "url": "https://www.mk.co.kr/article/12238745",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-20T17:32:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-003",
+      "articleId": "article-e58637e8b8ca18af74af9972",
+      "rank": 3,
+      "title": "[오늘의 채권ᆞ외환 메모] (12월18일)",
+      "publisher": "연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450258",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-18T09:24:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-004",
+      "articleId": "article-f5ff06d03d2f3527bf915b94",
+      "rank": 4,
+      "title": "고인 자동납부 일괄 조회 21일 시행...상속인 금융 정리 간소화",
+      "publisher": "viva100.com",
+      "url": "https://www.viva100.com/article/20261220500391",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-20T14:42:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-005",
+      "articleId": "article-7cc4b662e78ec380e1796886",
+      "rank": 5,
+      "title": "상속인이 고인 자동납부 내역 한 곳서 일괄조회...카드 결제분 제외",
+      "publisher": "raonnews.com",
+      "url": "https://www.raonnews.com/news/article.html?no=63781",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-20T14:06:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-006",
+      "articleId": "article-804bb1c57f5e28e548b0f8af",
+      "rank": 6,
+      "title": "\"사후 자동이체 한눈에\"...금융권 한 곳서 고인 납부내역 일괄 조회",
+      "publisher": "globalepic.co.kr",
+      "url": "https://www.globalepic.co.kr/view.php?ud=202612201357555987cc35ccc5c_29",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-20T14:02:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-007",
+      "articleId": "article-197a31c0a310f252ce35dbaf",
+      "rank": 7,
+      "title": "“사망한 가족 자동이체 내역, 은행 한 곳서 확인”...21일부터 시행",
+      "publisher": "ddaily.co.kr",
+      "url": "https://www.ddaily.co.kr/page/view/2026122012233809303",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-20T12:24:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-008",
+      "articleId": "article-6185588f7cd158fd80dec46c",
+      "rank": 8,
+      "title": "고인 계좌서 빠져나가는 통신비·보험료 ... 은행 한 곳서 한 번에 확인",
+      "publisher": "biz.newdaily.co.kr",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/20/2026122050013.html",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-20T12:02:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-009",
+      "articleId": "article-25f7bcf79be1eefd226dab0f",
+      "rank": 9,
+      "title": "[용호상박 카드vs핀테크]결제회사에서 기술기업으로...카드사 미래금융...",
+      "publisher": "dnews.co.kr",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171047358350733",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-18T06:40:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-010",
+      "articleId": "article-81023e77ebe15101a3953ac4",
+      "rank": 10,
+      "title": "정부, AI에이전트의 쇼핑·결제 서비스 안정성 검증 추진(종합)",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218058551017?input=1195m",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-18T15:15:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-011",
+      "articleId": "article-b6a47e577151f35bf640f0df",
+      "rank": 11,
+      "title": "BIS \"스테이블코인, 송금·틈새결제 그쳐...토큰화자산 결제는 주로 은행...",
+      "publisher": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01233286645680488",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-20T09:06:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-012",
+      "articleId": "article-21fdb4ae46c93b45fb1cccbc",
+      "rank": 12,
+      "title": "BNK부산은행, 실물카드 없이 해외 14개국서 QR결제·ATM출금 서비스",
+      "publisher": "updownnews.co.kr",
+      "url": "https://www.updownnews.co.kr/news/articleView.html?idxno=320101",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-18T12:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-013",
+      "articleId": "article-49338dfc081bc79d4fb8325e",
+      "rank": 13,
+      "title": "금융권, 양자컴퓨터 위협에 공동 대응...양자내성암호 전환 논의",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261219054300002?input=1195m",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-20T06:55:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-014",
+      "articleId": "article-2d36099f29959fa55d028395",
+      "rank": 14,
+      "title": "[단독] AI 대응 예산 3.5배로 늘렸는데...해킹에 뚫린 금융보안원",
+      "publisher": "매일경제",
+      "url": "https://www.mk.co.kr/article/12238293",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-19T08:29:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-015",
+      "articleId": "article-9ff0cb1fa2ea4d18489d3bcf",
+      "rank": 15,
+      "title": "AI 해킹에 무너진 은행 보안 공식...4대銀 모두 뚫려, 핵심 DB·금융망도...",
+      "publisher": "아시아경제",
+      "url": "https://view.asiae.co.kr/article/2026121810190081911",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-18T11:32:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-016",
+      "articleId": "article-9b986533f376b756eaa7b7b8",
+      "rank": 16,
+      "title": "해킹 확산에...증권업계도 '2단계 인증' 도입",
+      "publisher": "전자신문",
+      "url": "https://www.etnews.com/20261218000274",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-20T09:01:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-017",
+      "articleId": "article-6cc22ca3a78677ca0cec0495",
+      "rank": 17,
+      "title": "\"통화정책 뒤흔드는 한은 졸속이전 반대한다\"",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISI20261220_0021574502",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-20T16:49:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-018",
+      "articleId": "article-5252dae52a156f12d45a21c0",
+      "rank": 18,
+      "title": "은행권 '영업용' 신용평가체계 손본다",
+      "publisher": "머니투데이",
+      "url": "https://www.mt.co.kr/finance/2026/12/21/2026122019072926886",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T03:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-019",
+      "articleId": "article-3be17835148fd387dea43334",
+      "rank": 19,
+      "title": "[취재수첩] 금융소비자 울리는 기습적 '대출 절벽'",
+      "publisher": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121894851",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-19T00:32:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-020",
+      "articleId": "article-e0f0b2a617e32d5703263a1b",
+      "rank": 20,
+      "title": "[다음주 한국은행 및 금융위·금감원 일정]",
+      "publisher": "연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450439",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-19T08:02:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-21-a8d7b1764a63-021",
+      "articleId": "article-45d0d13ebeeacf045bcbca45",
+      "rank": 21,
+      "title": "임이자 “탄핵도 임명도 이전도 기습”...한국은행 이전 ‘3불가론’ 주...",
+      "publisher": "서울경제",
+      "url": "https://www.sedaily.com/article/20128672?ref=naver",
+      "category": "한국은행·금융위 인사",
+      "categoryBasis": "source"
+    }
+  ]
+}
