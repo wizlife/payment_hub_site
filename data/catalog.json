@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T09:10:20.323389+09:00",
+  "updatedAt": "2026-12-22T06:30:03.848726+09:00",
   "channels": [
     {
       "id": "morning",
@@ -11,7 +11,7 @@
     {
       "id": "evening",
       "label": "석간스크랩",
-      "latestEditionId": "evening-2026-12-21-a8d7b1764a63",
+      "latestEditionId": "evening-2026-12-22-1c8af3dd4c5f",
       "status": "available"
     },
     {
@@ -97,6 +97,7 @@
       "2026-09-01": "morning-2026-09-01-40f28e59496f"
     },
     "evening": {
+      "2026-12-22": "evening-2026-12-22-1c8af3dd4c5f",
       "2026-12-21": "evening-2026-12-21-a8d7b1764a63",
       "2026-12-18": "evening-2026-12-18-5a002fef7668",
       "2026-12-17": "evening-2026-12-17-acfd208548a7",
@@ -264,6 +265,14 @@
     }
   },
   "editions": [
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f",
+      "channel": "evening",
+      "date": "2026-12-22",
+      "title": "2026-12-22 지급결제 아침 스크랩",
+      "itemCount": 20,
+      "path": "data/editions/evening-2026-12-22-1c8af3dd4c5f.json"
+    },
     {
       "id": "morning-2026-12-21-c4fa61af5536",
       "channel": "morning",

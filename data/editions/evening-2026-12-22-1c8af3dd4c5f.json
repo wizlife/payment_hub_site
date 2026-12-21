@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "id": "evening-2026-12-22-1c8af3dd4c5f",
+  "channel": "evening",
+  "date": "2026-12-22",
+  "title": "2026-12-22 지급결제 아침 스크랩",
+  "items": [
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-001",
+      "articleId": "article-1eeaf6741c20bab274499172",
+      "rank": 1,
+      "title": "해외 대형銀 절반 양자보안 채비...국내 은행은 이전 규격 머물러",
+      "publisher": "서울경제",
+      "url": "https://www.sedaily.com/article/20128889?ref=naver",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T06:01:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-002",
+      "articleId": "article-c237b7e6359754ce1dcb7811",
+      "rank": 2,
+      "title": "박상진 네이버페이 대표, ‘피클’發 결제 주도권 경쟁에 네이버 쇼핑 ...",
+      "publisher": "fntimes.com",
+      "url": "https://www.fntimes.com/html/view.php?ud=202612211636047036ed56b8e1f8_18",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T17:30:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-003",
+      "articleId": "article-c28b40f986361fbb9de09c4c",
+      "rank": 3,
+      "title": "\"결제도 AI가 고른다\"...카드업계, '에이전틱 커머스' 대응 본격화",
+      "publisher": "youthdaily.co.kr",
+      "url": "https://www.youthdaily.co.kr/news/article.html?no=231446",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T09:06:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-004",
+      "articleId": "article-000bc00a514ac93d10c8c1c3",
+      "rank": 4,
+      "title": "티머니모빌리티 해킹 여파...서울시 바로녹색결제 결제정보 유출",
+      "publisher": "dailysecu.com",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210404",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T14:08:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-005",
+      "articleId": "article-497fa64a6af3a22e5397713e",
+      "rank": 5,
+      "title": "AI가 대신 쇼핑하고 결제하는 시대...카드업계 공동 대응",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261219056900002?input=1195m",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T06:13:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-006",
+      "articleId": "article-05593a71a19496ea151b6030",
+      "rank": 6,
+      "title": "새마을금고, 상시 감시 보안 시스템 도입...\"상호금융권 최초\"",
+      "publisher": "wolyo.co.kr",
+      "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322451",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T11:12:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-007",
+      "articleId": "article-0018a739850cc1a630ea7348",
+      "rank": 7,
+      "title": "'예금토큰'으로 온라인 쇼핑도... 내년 3월부터 결제 서비스 개시",
+      "publisher": "한국일보",
+      "url": "https://www.hankookilbo.com/news/article/A2026122114520003627?did=NA",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T15:35:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-008",
+      "articleId": "article-03b9bc101caa3f26e7cd6cdf",
+      "rank": 8,
+      "title": "정부, 내년 '독파모' 산업 현장 적용 추진...AI가 쇼핑·결제까지",
+      "publisher": "연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450528",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T08:02:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-009",
+      "articleId": "article-5482de22e85073e8679aee4f",
+      "rank": 9,
+      "title": "“양자내성암호 지원 장비 납품하라”...금융권, 보안체계 전환 시동",
+      "publisher": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03985206645680816",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T19:31:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-010",
+      "articleId": "article-42aa4a0b2531c8ef9a2f9446",
+      "rank": 10,
+      "title": "현대차증권도 해킹 피해...고객 1만9225명 개인정보 유출",
+      "publisher": "매일경제",
+      "url": "https://www.mk.co.kr/article/12239272",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T15:26:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-011",
+      "articleId": "article-1b98e97008d8236dd43c3c7b",
+      "rank": 11,
+      "title": "중앙아시아 4국·아제르바이잔, '통합 QR 결제망' 구축 착수...내년 시범...",
+      "publisher": "jemin.com",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=854006",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T17:34:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-012",
+      "articleId": "article-89654423d443dd5894b4a517",
+      "rank": 12,
+      "title": "양자컴퓨터발 금융보안 위협...국내외 금융권 PQC 전환 속도",
+      "publisher": "econovill.com",
+      "url": "https://www.econovill.com/news/articleView.html?idxno=761671",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T13:04:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-013",
+      "articleId": "article-e8447fa8e40055b46b2324ed",
+      "rank": 13,
+      "title": "이찬진 \"금융권 해킹, 컨설팅 검사로 대응...반복 사고엔 제재\"[일문일답...",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261221_0003917726",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T15:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-014",
+      "articleId": "article-7009b09fc1ab02570beaa3f1",
+      "rank": 14,
+      "title": "메리츠증권, 'AI 해킹'대비 해외 IP 접속 일시차단...업계 선제 대응 확산",
+      "publisher": "연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450562",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T09:26:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-015",
+      "articleId": "article-f47752d6d358f6657d8fd8c4",
+      "rank": 15,
+      "title": "인도 국영은행에 사이버 공격...약 134억원 불법 인출",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261221_0003917884",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T16:43:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-016",
+      "articleId": "article-dcf5b61e3aabbbf5289ec677",
+      "rank": 16,
+      "title": "AI가 상품 선택부터 카드 결제까지...카드업계, 내년 초 공동 대응체계 ...",
+      "publisher": "polinews.co.kr",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751271",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T14:18:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-017",
+      "articleId": "article-fa63d028fc41601ca0cbe1f2",
+      "rank": 17,
+      "title": "'대출 옥죄기' 계속...이찬진 금감원장 \"내년에도 가계대출 총량규제 유...",
+      "publisher": "한국경제",
+      "url": "https://www.hankyung.com/article/202612212976i",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T16:45:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-018",
+      "articleId": "article-ab8bf3e2ccabc636c28cc5ce",
+      "rank": 18,
+      "title": "오세훈 “경제수도 서울이라면서 한국은행 빼가나”···지방 이전 반대...",
+      "publisher": "경향신문",
+      "url": "https://www.khan.co.kr/article/202612211423001",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T14:23:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-019",
+      "articleId": "article-5fc88455561f410506bb22b9",
+      "rank": 19,
+      "title": "[DQN] 저축은행 4% 이상 예금 연초 ‘0’에서 202개까지 증가...조달 경쟁...",
+      "publisher": "fntimes.com",
+      "url": "https://www.fntimes.com/html/view.php?ud=2026121816390642867c96e79780_18",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-21T15:52:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-22-1c8af3dd4c5f-020",
+      "articleId": "article-456a805f2347c7d7e6a12544",
+      "rank": 20,
+      "title": "지지율 29.3% 받아든 李...한준호 임명 논란에 한은 이전 갈등까지",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612211531012078",
+      "category": "한국은행·금융위 인사",
+      "categoryBasis": "source"
+    }
+  ]
+}
