@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T00:50:59.860770+09:00",
+  "updatedAt": "2026-12-22T05:05:19.556099+09:00",
   "window": {
     "from": "2026-07-22",
-    "to": "2026-12-19"
+    "to": "2026-12-21"
   },
   "scope": "지급결제·전자금융·인증·금융데이터·AI·보안·거래 보호 등 금융결제원 관련 공식 기관자료의 서지 목록. 첫 화면은 지급결제 중심. 원문 링크와 검증된 영문 자료의 국문 요약 제공. PDF 원문 미복제. 전체 자료의 완전 수집은 아님.",
   "coverage": [
@@ -111,6 +111,26 @@
     }
   ],
   "items": [
+    {
+      "id": "doc-bis-109831d968ac5b77",
+      "title": "Stablecoin 101: a sectoral analysis across regulatory regimes",
+      "publisher": "BIS",
+      "institution": "bis",
+      "date": "2026-12-21",
+      "type": "report",
+      "series": "BIS Papers",
+      "issue": "179",
+      "issueUrl": "",
+      "url": "https://www.bis.org/publications/paper-179-stablecoin-101-a-sectoral-analysis-across-regulatory-regimes",
+      "summary": "[핵심 내용 – 공식 초록 기준] 저자(Gianluca Benigno, Boris Hofmann)는 미국·EU·영국의 규제체계에서 스테이블코인 한 단위가 발행될 때 가계, 은행, 딜러, MMF, 재무부, 중앙은행의 대차대조표에 어떤 변화가 생기는지 추적한다. 초록이 제시하는 결과는 네 가지다. 첫째, 발행사가 토큰의 준비자산으로 무엇을 보유해야 하는지가 이용자의 달러가 누구의 대차대조표로 가는지를 정한다. 따라서 스테이블코인 성장을 누가 흡수할지는 규제가 결정한다. 준비자산이 단기국채라면 발행이 늘어도 본원통화, 국채 잔액, 은행 예금 총량은 변하지 않는다. 둘째, 발행사가 단기국채를 사더라도 국채 수요가 그만큼 늘지는 않는다. 매수자가 현금을 마련하려고 판 국채와 재무부의 추가 발행이 이를 상쇄하기 때문이다. 저자는 이 두 효과를 합친 하나의 '상쇄 비율'로 국채시장의 순압력을 측정할 수 있다고 본다. 셋째, 해외의 달러 스테이블코인 수요가 미치는 영향은 국가별로 비대칭적이다. 이용국 중앙은행이 달러를 공급하면 이용국 예금이 줄고 중앙은행은 외환보유액 수익을 잃는다. 민간 중개기관이 공급하면 이용국 예금은 유지되고 미국 예금은 늘어날 수 있다. 넷째, 스테이블코인이 지폐를 대체하면 공공부문은 지폐를 대신한 부채에 대한 이자를 부담하게 된다. 무이자 중앙은행 예치금으로 준비자산을 구성하면 그 비중만큼 이 비용이 사라진다. 초록은 규제체계의 선택이 사실상 거시경제적 귀착(부담이 누구에게 돌아가는지)의 선택이라고 결론짓는다.\n\n[지급결제 관점 해석 – 검토자 의견] 이 해석은 원문 결론이 아닌 검토자 의견이다. 준비자산 규제가 은행 예금, 중앙은행 예치금, 현금 대체에 미치는 경로를 다루므로 결제수단으로서의 스테이블코인이 결제·예금 기반에 주는 영향을 검토할 때 참고가 될 수 있다.\n\n[확인 범위] BIS 공식 상세 페이지의 초록만 확인했다. 56쪽 PDF 본문은 검토하지 않았다. 본 요약은 BIS의 공식 번역이 아니다.",
+      "region": "international",
+      "summaryStatus": "ready",
+      "summaryBasis": "official-abstract",
+      "focus": "payment",
+      "titleKo": "스테이블코인 101: 규제체계별 부문 분석",
+      "language": "en",
+      "summarySourceUrl": "https://www.bis.org/publications/paper-179-stablecoin-101-a-sectoral-analysis-across-regulatory-regimes"
+    },
     {
       "id": "doc-kif-f442e089be8d24fb",
       "title": "AI Governance Frameworks for Financial Institutions: International Practices and Implications for Korea",
