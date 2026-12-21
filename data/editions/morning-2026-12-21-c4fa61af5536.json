@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "morning-2026-12-21-c4fa61af5536",
+  "channel": "morning",
+  "date": "2026-12-21",
+  "title": "2026-12-21 조간스크랩",
+  "items": [
+    {
+      "id": "morning-2026-12-21-c4fa61af5536-001",
+      "articleId": "article-3b776b98bfada9100545196c",
+      "rank": 1,
+      "title": "고인 명의 '통신비·구독료 자동납부' 내역, 금융사 한 곳서 확인한다",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005621870",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-21-c4fa61af5536-002",
+      "articleId": "article-fd1fa328532cdd2839ddcd51",
+      "rank": 2,
+      "title": "해외銀 절반 양자해킹 대비…韓은 구형 암호 그대로",
+      "publisher": "서울경제",
+      "url": "https://n.news.naver.com/article/011/0004694734",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-21-c4fa61af5536-003",
+      "articleId": "article-b76834a6dc8ee04f772d900b",
+      "rank": 3,
+      "title": "李 \"한은, 대구·세종에선 … 독립적 업무수행 안되나\"",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005780365",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-21-c4fa61af5536-004",
+      "articleId": "article-98b6c039d321a4325eff24b1",
+      "rank": 4,
+      "title": "대기업 대출 쟁탈전 나선 은행들…신용등급 상향의 유혹",
+      "publisher": "머니투데이",
+      "url": "https://n.news.naver.com/article/008/0005457926",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-21-c4fa61af5536-005",
+      "articleId": "article-680dc6093931768739c0b41c",
+      "rank": 5,
+      "title": "화이트해커부터 관제 전문가까지…보안 인력 확충 나선 은행권",
+      "publisher": "머니투데이",
+      "url": "https://n.news.naver.com/article/008/0005457831",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-21-c4fa61af5536-006",
+      "articleId": "article-6282f5a40c6e6d6c6c36a83d",
+      "rank": 6,
+      "title": "저금리 대출로 산 집 … 다시 토해낸 영끌족",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005780370",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-21-c4fa61af5536-007",
+      "articleId": "article-eff285703e88a7499106c01a",
+      "rank": 7,
+      "title": "비대면 진료, 초진도 年1회 30일분 약 처방 가능",
+      "publisher": "동아일보",
+      "url": "https://n.news.naver.com/article/020/0003771178",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-21-c4fa61af5536-008",
+      "articleId": "article-284cae54b5581bb92a227000",
+      "rank": 8,
+      "title": "‘항공기 230대’ 통합 대한항공 출항… 표값 오를까?",
+      "publisher": "조선일보",
+      "url": "https://n.news.naver.com/article/023/0004016497",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-21-c4fa61af5536-009",
+      "articleId": "article-7512ff0a1576fc2eb296b2eb",
+      "rank": 9,
+      "title": "[AI와 인간, 분쟁이 시작됐다] “AI가 나를 평가? 인간 기본권 침해” 첫 신고",
+      "publisher": "국민일보",
+      "url": "https://n.news.naver.com/article/005/0001892370",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-21-c4fa61af5536-010",
+      "articleId": "article-29947655c12fba7ef39ddad0",
+      "rank": 10,
+      "title": "[이번주 한국은행 및 금융위·금감원 일정]",
+      "publisher": "연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450516",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    }
+  ]
+}
