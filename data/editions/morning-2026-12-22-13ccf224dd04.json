@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "morning-2026-12-22-13ccf224dd04",
+  "channel": "morning",
+  "date": "2026-12-22",
+  "title": "2026-12-22 조간스크랩",
+  "items": [
+    {
+      "id": "morning-2026-12-22-13ccf224dd04-001",
+      "articleId": "article-bacde9f42a02f3b62f52a6f7",
+      "rank": 1,
+      "title": "'예금토큰'으로 온라인 쇼핑도… 내년 3월부터 결제 서비스 개시",
+      "publisher": "한국일보",
+      "url": "https://n.news.naver.com/article/469/0000972735",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-22-13ccf224dd04-002",
+      "articleId": "article-dbc5c6903bfe4210cb2ebd79",
+      "rank": 2,
+      "title": "“AI로 대출기간 절반 단축” 금융권도 활용 확대",
+      "publisher": "동아일보",
+      "url": "https://n.news.naver.com/article/020/0003771430",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-22-13ccf224dd04-003",
+      "articleId": "article-41b11ba687b24146d314ce64",
+      "rank": 3,
+      "title": "[단독] 부정행위 적발땐 응시 제한 10년…금투협, 시험 규정 대수술",
+      "publisher": "서울경제",
+      "url": "https://n.news.naver.com/article/011/0004695168",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-22-13ccf224dd04-004",
+      "articleId": "article-5cdaec0326e56ce5401af3b4",
+      "rank": 4,
+      "title": "우리銀, 3년 내 'AI 네이티브 뱅크' 로 도약",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005622553",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-22-13ccf224dd04-005",
+      "articleId": "article-0e737272d55ef299c9063b2c",
+      "rank": 5,
+      "title": "‘금감원 2인자’ 농협금융 도전… 이찬진, 개입설 일축",
+      "publisher": "세계일보",
+      "url": "https://n.news.naver.com/article/022/0004184765",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-22-13ccf224dd04-006",
+      "articleId": "article-93fae52b4188ccfdddc07a87",
+      "rank": 6,
+      "title": "[금융 라운지] 악성 민원 늘자 … 금감원 담당직원 수당 신설",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005780896",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-22-13ccf224dd04-007",
+      "articleId": "article-004bbc3dd968a6af41a652fc",
+      "rank": 7,
+      "title": "AI 비서가 사고 내면 누가 책임지나…이용자 보호 약관은 韓기업이 앞섰다",
+      "publisher": "이데일리",
+      "url": "https://n.news.naver.com/article/018/0006428759",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-22-13ccf224dd04-008",
+      "articleId": "article-e41c6a7e6bc19da99fbca1d8",
+      "rank": 8,
+      "title": "與, 금융사 사외이사 연임 금지도 만지작",
+      "publisher": "한국경제",
+      "url": "https://n.news.naver.com/article/015/0005368154",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-22-13ccf224dd04-009",
+      "articleId": "article-1f6383f3f40673bf29eaf943",
+      "rank": 9,
+      "title": "\"3년 근무하면 1억 모은다\"…'선택적 모병제' 내년 시행",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005780912",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-22-13ccf224dd04-010",
+      "articleId": "article-a1d63c0cbe042c49070cc711",
+      "rank": 10,
+      "title": "한은 총재 대외포상 실시…외환 23명·통화신용정책 28명 등",
+      "publisher": "연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450602",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    }
+  ]
+}
