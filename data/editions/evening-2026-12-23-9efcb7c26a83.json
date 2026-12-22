@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "id": "evening-2026-12-23-9efcb7c26a83",
+  "channel": "evening",
+  "date": "2026-12-23",
+  "title": "2026-12-23 지급결제 아침 스크랩",
+  "items": [
+    {
+      "id": "evening-2026-12-23-9efcb7c26a83-001",
+      "articleId": "article-82a551a64b202f3874a1d00c",
+      "rank": 1,
+      "title": "글로벌 AI에이전트 진출 가속에 결제 생태계 구축도 '속도전'",
+      "publisher": "zdnet.co.kr",
+      "url": "https://zdnet.co.kr/view/?no=20261222123502",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-22T13:29:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-23-9efcb7c26a83-002",
+      "articleId": "article-fd26d1a61812b2a2ada1c5e8",
+      "rank": 2,
+      "title": "카카오페이·포스텍, 금융 AI 공동연구 맞손...신뢰성·안전성 강화",
+      "publisher": "megaeconomy.co.kr",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065576990938456",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-22T10:38:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-23-9efcb7c26a83-003",
+      "articleId": "article-f1dee19e056f0029d3d0ae9d",
+      "rank": 3,
+      "title": "정부, 내년 하반기 스테이블코인 국경 간 거래 제도화...외국환거래법 개...",
+      "publisher": "뉴스1",
+      "url": "https://www.news1.kr/finance/general-finance/6394162",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-22T10:33:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-23-9efcb7c26a83-004",
+      "articleId": "article-cdfe847c6ab238d0153f3ec4",
+      "rank": 4,
+      "title": "[단독]與, 전금법 개정 대신 원화스테이블코인 유통법 별도 제정",
+      "publisher": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03198006645681144",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-22T10:12:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-23-9efcb7c26a83-005",
+      "articleId": "article-88fb437c4c75a416c32ab48d",
+      "rank": 5,
+      "title": "섹타나인, 개인정보 유출 확인...주민번호·카드번호 등 포함",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261222179000030?input=1195m",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-22T19:34:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-23-9efcb7c26a83-006",
+      "articleId": "article-22a9e70b94c27eb04a3065dd",
+      "rank": 6,
+      "title": "‘AI 에이전트 결제 시대’ 앞두고...비자, 발급사·PG 묶는 결제 인프라...",
+      "publisher": "헤럴드경제",
+      "url": "https://biz.heraldcorp.com/article/10977507?ref=naver",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-22T15:54:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-23-9efcb7c26a83-007",
+      "articleId": "article-032711d4710d438000a3cbd8",
+      "rank": 7,
+      "title": "카카오·네이버페이, 에이전트 AI 결제 시장서도 치열한 주도권 경쟁......",
+      "publisher": "consumernews.co.kr",
+      "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=770916",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-22T06:10:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-23-9efcb7c26a83-008",
+      "articleId": "article-f712ad62b3393ccc45796719",
+      "rank": 8,
+      "title": "또 불려간 지주·은행...해킹 대응책 실효성 '물음표'",
+      "publisher": "SBS",
+      "url": "https://biz.sbs.co.kr/article_hub/20000354443?division=NAVER",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-22T17:22:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-23-9efcb7c26a83-009",
+      "articleId": "article-ef6a9127f08073e380956118",
+      "rank": 9,
+      "title": "SC제일은행 해킹범, 유출 정보로 자금 인출 시도···주전산망서 차단",
+      "publisher": "smartbizn.com",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=163250",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-22T22:36:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-23-9efcb7c26a83-010",
+      "articleId": "article-bc32b35d757eca2e38bcbe9e",
+      "rank": 10,
+      "title": "[단독] 금융보안원, 금융권 해킹 감시에 AI 에이전트 투입",
+      "publisher": "IT조선",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003930",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-22T14:44:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-23-9efcb7c26a83-011",
+      "articleId": "article-0a671f5e8bd909c7be9e82f1",
+      "rank": 11,
+      "title": "[기획2 뚫린 K금융 보안] 전산장애 1위 SC제일의 민낯... 전수점검 13일...",
+      "publisher": "nbntv.co.kr",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029374",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-22T08:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-23-9efcb7c26a83-012",
+      "articleId": "article-1c023fadab383d6254f5cd93",
+      "rank": 12,
+      "title": "홍콩 증권사 해킹 비상...금융당국 보안 강화 지시",
+      "publisher": "아시아경제",
+      "url": "https://view.asiae.co.kr/article/2026122214411859038",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-22T14:45:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-23-9efcb7c26a83-013",
+      "articleId": "article-87ef21567031117ab22ec73d",
+      "rank": 13,
+      "title": "불법사금융 등 민생침해범죄 잡는다...공정위·금융위·국세청·금감원 ...",
+      "publisher": "머니투데이",
+      "url": "https://www.mt.co.kr/economy/2026/12/22/2026122209214134980",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-22T11:05:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-23-9efcb7c26a83-014",
+      "articleId": "article-90ac2304cfe0fa97fae784f5",
+      "rank": 14,
+      "title": "지방 이전 발표 하루 앞...긴장감 도는 한국은행",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261222_0003918789",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-22T09:53:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-23-9efcb7c26a83-015",
+      "articleId": "article-0bdd085dbb3cb01bbb858f48",
+      "rank": 15,
+      "title": "[카드사 딜레마2] 가맹점 수수료 수익 감소에도 본업 놓지 못하는 이유...",
+      "publisher": "연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450716",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-22T08:42:00+09:00"
+    }
+  ]
+}
