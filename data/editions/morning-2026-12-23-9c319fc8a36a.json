@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "morning-2026-12-23-9c319fc8a36a",
+  "channel": "morning",
+  "date": "2026-12-23",
+  "title": "2026-12-23 조간스크랩",
+  "items": [
+    {
+      "id": "morning-2026-12-23-9c319fc8a36a-001",
+      "articleId": "article-dc605f01735bf6bfa5ba1508",
+      "rank": 1,
+      "title": "KB금융, 오픈AI 손잡고 'AI 기반 보안' 강화",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005623285",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-23-9c319fc8a36a-002",
+      "articleId": "article-dce692e1d86c46859c902952",
+      "rank": 2,
+      "title": "18세 이상 국민에 5년마다 역량개발 크레딧",
+      "publisher": "조선일보",
+      "url": "https://n.news.naver.com/article/023/0004016976",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-23-9c319fc8a36a-003",
+      "articleId": "article-2983e3a261f7e9fe50df3ab3",
+      "rank": 3,
+      "title": "자사주 소각 기업 배당 분리과세.. '20조+α' 국부펀드 하반기 가동 [2027 경제정책방향]",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005623208",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-23-9c319fc8a36a-004",
+      "articleId": "article-194d48e88ddf514203a63f8f",
+      "rank": 4,
+      "title": "저신용자·청년 207만명에 31조 자금 지원",
+      "publisher": "조선일보",
+      "url": "https://n.news.naver.com/article/023/0004016973",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-23-9c319fc8a36a-005",
+      "articleId": "article-a9df24dd575ac86597377806",
+      "rank": 5,
+      "title": "\"STO 인프라 사활\"… 증권사 17곳, 504억 쏟는다",
+      "publisher": "머니투데이",
+      "url": "https://n.news.naver.com/article/008/0005459141",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-23-9c319fc8a36a-006",
+      "articleId": "article-92189e4e54f4d6342fe2f5f0",
+      "rank": 6,
+      "title": "'AI금융비서' 시대 본격화...초고속 뱅크런 위험도 '쑥'",
+      "publisher": "이데일리",
+      "url": "https://n.news.naver.com/article/018/0006429533",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-23-9c319fc8a36a-007",
+      "articleId": "article-38a425c5ffe8117ee083483c",
+      "rank": 7,
+      "title": "부산·울산 버스 탈 때, 교통카드 꼭 챙기세요",
+      "publisher": "한국경제",
+      "url": "https://n.news.naver.com/article/015/0005368595",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-23-9c319fc8a36a-008",
+      "articleId": "article-178fef311bf1039f3581a4a3",
+      "rank": 8,
+      "title": "한국인 AI 사랑 유별나네 … 톱10 인기 앱 중 7개가 AI",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005781406",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-23-9c319fc8a36a-009",
+      "articleId": "article-d1ad51f618cc8f25f6e5cc37",
+      "rank": 9,
+      "title": "정시 '막판 3시간' 경쟁률 못 본다… 수험번호도 랜덤 부여",
+      "publisher": "한국일보",
+      "url": "https://n.news.naver.com/article/469/0000972926",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-23-9c319fc8a36a-010",
+      "articleId": "article-bd2953496815c79b4830dfa0",
+      "rank": 10,
+      "title": "[단독] “AI로 노동자 감시”… 중노위에 첫 제소",
+      "publisher": "국민일보",
+      "url": "https://n.news.naver.com/article/005/0001892855",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-23-9c319fc8a36a-011",
+      "articleId": "article-240571d28dcfd4f5d2cbc4f4",
+      "rank": 11,
+      "title": "금융위, D-테스트베드 우수팀 시상...핀테크 실증 지원 확대",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005623006",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    }
+  ]
+}
