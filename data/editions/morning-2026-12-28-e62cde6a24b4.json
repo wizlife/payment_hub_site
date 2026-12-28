@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "morning-2026-12-28-e62cde6a24b4",
+  "channel": "morning",
+  "date": "2026-12-28",
+  "title": "2026-12-28 조간스크랩",
+  "items": [
+    {
+      "id": "morning-2026-12-28-e62cde6a24b4-001",
+      "articleId": "article-da3deebf963fa699876f5afe",
+      "rank": 1,
+      "title": "은행연합회도 뚫렸다… 대출모집인 5만9000명 개인정보 유출",
+      "publisher": "조선일보",
+      "url": "https://n.news.naver.com/article/023/0004017372",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-28-e62cde6a24b4-002",
+      "articleId": "article-5a3eae2fbfa3c7fbc9c946c6",
+      "rank": 2,
+      "title": "금융위 금정국장에 이동훈 대변인…금융당국 '연쇄 인사' 속도 난다",
+      "publisher": "머니투데이",
+      "url": "https://n.news.naver.com/article/008/0005460083",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-28-e62cde6a24b4-003",
+      "articleId": "article-1ed742cb9a32fb6939a4c1ed",
+      "rank": 3,
+      "title": "78년생·여성·증권 출신까지… 은행권 임원 젊고 다양해졌다",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005624999",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-28-e62cde6a24b4-004",
+      "articleId": "article-3b0ceae227fa8c0d32b95a0f",
+      "rank": 4,
+      "title": "은행은 AX 속도, 보안 책임은 지주로…5대 금융 새판 짠다",
+      "publisher": "이데일리",
+      "url": "https://n.news.naver.com/article/018/0006431229",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-28-e62cde6a24b4-005",
+      "articleId": "article-fe1d1eed3ca6fbf2a4c221b7",
+      "rank": 5,
+      "title": "KB·신한·하나·우리금융, 포용금융 전담 조직 강화",
+      "publisher": "조선일보",
+      "url": "https://n.news.naver.com/article/023/0004017615",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-28-e62cde6a24b4-006",
+      "articleId": "article-a3dcb95a779a210742ad8da2",
+      "rank": 6,
+      "title": "금융결제원 \"토큰화 국채, 한은 적격담보·RP대상증권 인정 검토해야\"",
+      "publisher": "이데일리",
+      "url": "https://n.news.naver.com/article/018/0006430699",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-28-e62cde6a24b4-007",
+      "articleId": "article-d8dc7ef3b4a3f7ac9bef2c14",
+      "rank": 7,
+      "title": "한은·예보 등 6곳 노조, 31일 광화문서 지방 이전 반대 집회 추진",
+      "publisher": "조선일보",
+      "url": "https://n.news.naver.com/article/023/0004017699",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-28-e62cde6a24b4-008",
+      "articleId": "article-60a9e25bcab6d5d553c5e465",
+      "rank": 8,
+      "title": "한은, ‘지방 이전 TF’ 공식 출범… 법개정 장기전 대비",
+      "publisher": "서울경제",
+      "url": "https://n.news.naver.com/article/011/0004696773",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-28-e62cde6a24b4-009",
+      "articleId": "article-18df7eb68d31bd3b5242fe1c",
+      "rank": 9,
+      "title": "탄핵에 멈춘 국회… 경제 입법 줄줄이 해 넘길라",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005625009",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-28-e62cde6a24b4-010",
+      "articleId": "article-ec8f3be0589e58f04d7f1ea4",
+      "rank": 10,
+      "title": "청구 깜빡한 실손보험금, 내년엔 실손24가 찾아준다",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005625000",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-28-e62cde6a24b4-011",
+      "articleId": "article-2d17233c975d186f702052cd",
+      "rank": 11,
+      "title": "삼성전자도 뚫렸다…협력사 해킹에 임직원 개인정보 유출",
+      "publisher": "한국경제",
+      "url": "https://n.news.naver.com/article/015/0005370212",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-28-e62cde6a24b4-012",
+      "articleId": "article-387f4de7e462af1da673af5b",
+      "rank": 12,
+      "title": "[이번주 한국은행 및 금융위·금감원 일정]",
+      "publisher": "연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451382",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    }
+  ]
+}
