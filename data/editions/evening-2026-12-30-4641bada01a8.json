@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "evening-2026-12-30-4641bada01a8",
+  "channel": "evening",
+  "date": "2026-12-30",
+  "title": "2026-12-30 지급결제 아침 스크랩",
+  "items": [
+    {
+      "id": "evening-2026-12-30-4641bada01a8-001",
+      "articleId": "article-7374ea946a6efaaf3b948541",
+      "rank": 1,
+      "title": "양자내성암호 전환 나선 국내 5대 은행...로그인 통신규약 교체가 먼저",
+      "publisher": "raonnews.com",
+      "url": "https://www.raonnews.com/news/article.html?no=63980",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-29T08:12:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-30-4641bada01a8-002",
+      "articleId": "article-b759b3789d1b2494ee061962",
+      "rank": 2,
+      "title": "[단독]해시드, 1월 '마루 프리뷰' 출시...가상 은행계좌 연계 원화코인 ...",
+      "publisher": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04792086645683440",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-29T17:44:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-30-4641bada01a8-003",
+      "articleId": "article-23fb8a8bf1279797cdaf7045",
+      "rank": 3,
+      "title": "교보증권, 해킹피해...고객·임직원 992명 개인정보 유출",
+      "publisher": "dealsite.co.kr",
+      "url": "https://dealsite.co.kr/articles/175480",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-29T14:04:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-30-4641bada01a8-004",
+      "articleId": "article-3447003e21fda257dc8c20ab",
+      "rank": 4,
+      "title": "금융권 해킹의심 정보 실시간 공유...30일부터 시범 운영",
+      "publisher": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122983116",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-29T13:41:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-30-4641bada01a8-005",
+      "articleId": "article-3b230a87d4d946c19c3d424f",
+      "rank": 5,
+      "title": "금융권 블록체인 활용 빗장 푼다...송금·결제 망분리 규제 완화",
+      "publisher": "매일경제",
+      "url": "https://www.mk.co.kr/article/12244983",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-29T13:48:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-30-4641bada01a8-006",
+      "articleId": "article-1cf4e00bfd160ef93d335802",
+      "rank": 6,
+      "title": "금융위, '양자내성암호' 단계적 전환...뱅킹·카드 결제 시스템 우선 적...",
+      "publisher": "wolyo.co.kr",
+      "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322829",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-29T08:08:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-30-4641bada01a8-007",
+      "articleId": "article-213e974b29f2fbd214be466c",
+      "rank": 7,
+      "title": "금융보안원, 올해 19개 금융사에 AI서비스 레드티밍 실시",
+      "publisher": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03545686645683440",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-29T12:11:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-30-4641bada01a8-008",
+      "articleId": "article-da531f58646e47f52e75753a",
+      "rank": 8,
+      "title": "[단독] 쿠팡 로켓페이, 오프라인 상륙...간편결제 판 흔든다",
+      "publisher": "매일경제",
+      "url": "https://www.mk.co.kr/article/12244896",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-29T10:43:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-30-4641bada01a8-009",
+      "articleId": "article-c996663584986557e1b1c975",
+      "rank": 9,
+      "title": "금융권 챗봇·AI 에이전트도 보안 점검 대상...1년 새 4배 늘었다",
+      "publisher": "뉴스1",
+      "url": "https://www.news1.kr/finance/general-finance/6401159",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-29T09:11:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-30-4641bada01a8-010",
+      "articleId": "article-4bc5220bd0334065f97b4fd7",
+      "rank": 10,
+      "title": "\"한 곳서 해킹 징후 포착하면 금융권 전체로\"...금감원, AI 해킹 공동대응",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612291031046668",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-29T12:01:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-30-4641bada01a8-011",
+      "articleId": "article-b48bbe42ada2174ab2bff539",
+      "rank": 11,
+      "title": "[금융사 해킹 쇼크] AI 위협 대응 '정보 공유망' 가동...안착 과제는",
+      "publisher": "bloter.net",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682685",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-29T16:27:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-30-4641bada01a8-012",
+      "articleId": "article-03c9807511932b0868f53565",
+      "rank": 12,
+      "title": "美 쿠바 공습에 달러 강세...환율 1340원대 등락[외환브리핑]",
+      "publisher": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02512486645683440",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-29T08:10:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-30-4641bada01a8-013",
+      "articleId": "article-917190e7f3f6dcbef8051a69",
+      "rank": 13,
+      "title": "은행권 주담대 금리, 7개월 만에 하락 전환",
+      "publisher": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122991151",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-29T17:27:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-30-4641bada01a8-014",
+      "articleId": "article-6499394905d14878e739a019",
+      "rank": 14,
+      "title": "한병도 \"한국은행 등 15개 기관 '소재지 규정' 법률 개정 즉각 착수\"",
+      "publisher": "머니투데이",
+      "url": "https://www.mt.co.kr/politics/2026/12/29/2026122909502825595",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-29T10:41:00+09:00"
+    }
+  ]
+}
