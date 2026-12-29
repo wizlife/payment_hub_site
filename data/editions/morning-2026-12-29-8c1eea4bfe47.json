@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "morning-2026-12-29-8c1eea4bfe47",
+  "channel": "morning",
+  "date": "2026-12-29",
+  "title": "2026-12-29 조간스크랩",
+  "items": [
+    {
+      "id": "morning-2026-12-29-8c1eea4bfe47-001",
+      "articleId": "article-bf32286865a87b84385d75a0",
+      "rank": 1,
+      "title": "금융권 암호체계 대전환…인터넷뱅킹·카드결제부터",
+      "publisher": "연합뉴스",
+      "url": "https://n.news.naver.com/article/001/0016523583",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-29-8c1eea4bfe47-002",
+      "articleId": "article-7aecda2137d956989ffbd73e",
+      "rank": 2,
+      "title": "금융위, 금감원 신임 부원장에 안창국·서재완 임명",
+      "publisher": "전자신문",
+      "url": "https://n.news.naver.com/article/030/0003501241",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-29-8c1eea4bfe47-003",
+      "articleId": "article-d296792a3833999faeddfb1f",
+      "rank": 3,
+      "title": "계산대 선점에 돈 쏟는 토스·네이버페이…실속 챙기는 카카오페이",
+      "publisher": "아주경제",
+      "url": "https://www.ajunews.com/view/20261228135902807",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-29-8c1eea4bfe47-004",
+      "articleId": "article-4f43eeda5e2d0c1634d00b4f",
+      "rank": 4,
+      "title": "\"AI비서에 일 시킬 때 매번 '개인정보 동의' 안해도 된다\"",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005625324",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-29-8c1eea4bfe47-005",
+      "articleId": "article-9367866c83a44a42e42a9b01",
+      "rank": 5,
+      "title": "결제도 맡기는데… AI 비서 4곳 중 3곳 '보안 인증' 대상 아냐",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005625569",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-29-8c1eea4bfe47-006",
+      "articleId": "article-58e5bbb47a69129be5d7804d",
+      "rank": 6,
+      "title": "AI비서 상담 요청 전화 폭증… 은행 “가이드라인 절실”",
+      "publisher": "세계일보",
+      "url": "https://n.news.naver.com/article/022/0004186423",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-29-8c1eea4bfe47-007",
+      "articleId": "article-2257db63e5fd126968546e6a",
+      "rank": 7,
+      "title": "초대형 증권사 ‘은행급’ 규제 검토…고객 돈 돌려줄 ‘재무 능력’ 점검",
+      "publisher": "서울신문",
+      "url": "https://n.news.naver.com/article/081/0003713026",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-29-8c1eea4bfe47-008",
+      "articleId": "article-7ad4743f47e4eb57bf01c5b3",
+      "rank": 8,
+      "title": "보험 해지 대비한 ‘환급준비금’…보험사들 부담 덜게 규제 완화",
+      "publisher": "중앙일보",
+      "url": "https://n.news.naver.com/article/025/0003575741",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-29-8c1eea4bfe47-009",
+      "articleId": "article-19914a5100fd3a06e2ef315d",
+      "rank": 9,
+      "title": "외환당국·국민연금 외환스왑 1년 연장",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005783789",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-29-8c1eea4bfe47-010",
+      "articleId": "article-6499f98046be7e001b6b61e3",
+      "rank": 10,
+      "title": "전산업체 해킹에…투썸 급여 내역도 유출",
+      "publisher": "경향신문",
+      "url": "https://n.news.naver.com/article/032/0003491767",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    }
+  ]
+}
