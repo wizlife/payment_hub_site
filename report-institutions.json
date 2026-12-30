@@ -2,6 +2,7 @@
   "bok": {"label": "한국은행", "domain": "bok.or.kr", "region": "domestic"},
   "kif": {"label": "한국금융연구원", "domain": "kif.re.kr", "region": "domestic"},
   "kcmi": {"label": "자본시장연구원", "domain": "kcmi.re.kr", "region": "domestic"},
+  "crefia": {"label": "여신금융협회", "domain": "crefia.or.kr", "region": "domestic"},
   "fsc": {"label": "금융위원회", "domain": "fsc.go.kr", "region": "domestic"},
   "bis": {"label": "BIS", "domain": "bis.org", "region": "international"},
   "ecb": {"label": "유럽중앙은행(ECB)", "domain": "ecb.europa.eu", "region": "international"},
