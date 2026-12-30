@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "uiVersion": "e140f6285f6c7f0f4d34a3b12f91d9f6a75249e01da8bf23a0cb0df227fd53a2",
-  "sourceDigest": "60052dd07f01538f22ce07b8757d98fcaa244ba96e689b6384a6b6a6ea701fb3",
+  "sourceDigest": "f24d2be9c9557c9f99c805481c394c9436cbe7cef8f9e82005e9231ef708b5fc",
   "files": {
     "data/catalog.json": "1f84d74aa35c88a462b0473e6c8defa113299f042631567597702987a748dc48",
-    "data/documents.json": "9ac146e681dcdac15a1919298717d95965cc487e177b31fa575400f7a3cd5eef",
+    "data/documents.json": "3cf995a9480cce204b9af40b2d3f72824bf347e07f01525da592a25eaca7e274",
     "data/editions/ai-2026-09-01-5f8374720465.json": "aa86eb55bc79273399663f302dd4e319198d2673effd8de4bb08818c0e644037",
     "data/editions/ai-2026-09-02-5a0c7137f1a8.json": "cfd7ba0336e51c4db03be04d7566f166e233a24589b123d406d05e61b0594aea",
     "data/editions/ai-2026-09-03-792535a2a09a.json": "7a08ccd7ddb278a9265dcfdccb35aae24266924d2533b0bc8d0276a31fd774d3",
@@ -281,9 +281,9 @@
     "data/editions/morning-2026-12-28-e62cde6a24b4.json": "396a01d60228d06ed6ea85365e056f0080d8ee65d11e83ab5d2b6310844fbf20",
     "data/editions/morning-2026-12-29-8c1eea4bfe47.json": "401a548335d32f7debaed7108a23e5f4ad527589b45c6c810221fd79c0268b33",
     "data/editions/morning-2026-12-30-2ef38165df11.json": "39d35c5cd5c30212ce7a8cb099b1ef61cefe8cbda4f132ff26de08d1c3089ffb",
-    "data/search-manifest.json": "ba10463bf3ec7062e9130eb391cad44b3136ed622a30d40135a9c9a6ac02ffba",
-    "data/search-records.json": "1ad63650c0a0088448470cba3ddd3813453fe561b85a7576143c9d89bd872897",
-    "report-institutions.json": "c5de985dfc98f352d7ee6da12e510bc1c025085e159df8a1e113cf86681cded2"
+    "data/search-manifest.json": "746f944369a722625b5f43e7bd51633f2a7dfa10decce6bc389b978d943ed725",
+    "data/search-records.json": "db4cd8c3b578698e608f75736b5f94ab46cc15947f4a49151606eb2e26e91dd9",
+    "report-institutions.json": "a256aad083093ef5f1842ba3290edfce1323629ea5b9ceec0a74a53ced98031b"
   },
-  "version": "0070b0e22a85159466fb2f4eea6fa556e7bb17cdcfd1c21f8697a0f170183c92"
+  "version": "315327989f1944a4c179828f065a4bbc216fda3ea1e7886c8d90602477a0e1b8"
 }
