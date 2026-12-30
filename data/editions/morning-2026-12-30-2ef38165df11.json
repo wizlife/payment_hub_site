@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "morning-2026-12-30-2ef38165df11",
+  "channel": "morning",
+  "date": "2026-12-30",
+  "title": "2026-12-30 조간스크랩",
+  "items": [
+    {
+      "id": "morning-2026-12-30-2ef38165df11-001",
+      "articleId": "article-34832d85eb4dc4abe4f8020f",
+      "rank": 1,
+      "title": "신한·우리·NH, 원화코인 공동전선…네이버와 지분출자도 논의",
+      "publisher": "서울경제",
+      "url": "https://n.news.naver.com/article/011/0004697725",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-30-2ef38165df11-002",
+      "articleId": "article-d0b6021975dc4030588b26f0",
+      "rank": 2,
+      "title": "해킹 징후 잡아내면 全금융권 공유",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005626217",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-30-2ef38165df11-003",
+      "articleId": "article-440a5a0f5642c1c2415843e4",
+      "rank": 3,
+      "title": "내년 2월부터 토큰증권 시대…개인 투자할 상품발굴은 과제",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005626201",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-30-2ef38165df11-004",
+      "articleId": "article-18ff18c06f8225d4b67a8672",
+      "rank": 4,
+      "title": "미신고 가상자산 영업 대응에 민관 공조 확대…조치 대상 1년 새 7배↑",
+      "publisher": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2666314",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-30-2ef38165df11-005",
+      "articleId": "article-82251d1572e64d1637f09400",
+      "rank": 5,
+      "title": "금융사 블록체인 활용 길 열린다…내년 1월부터 망분리 특례 추진",
+      "publisher": "이데일리",
+      "url": "https://n.news.naver.com/article/018/0006432202",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-30-2ef38165df11-006",
+      "articleId": "article-5f4c0426af4bc887e8259429",
+      "rank": 6,
+      "title": "케이뱅크, 기업뱅킹 전면 개편…내년 중소법인 대출 추진",
+      "publisher": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2666284",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-30-2ef38165df11-007",
+      "articleId": "article-22b20cd7c8625238cc921ec0",
+      "rank": 7,
+      "title": "무료인 줄 알았는데...카드사, ‘스텔스 유료결제’ 민원 6900건",
+      "publisher": "서울경제",
+      "url": "https://n.news.naver.com/article/011/0004697657",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-30-2ef38165df11-008",
+      "articleId": "article-445ef6f3fbd389d555e49053",
+      "rank": 8,
+      "title": "기업대출로 대부분 채운 '118조'… 모험자본 공급엔 인색",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://n.news.naver.com/article/014/0005626238",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-30-2ef38165df11-009",
+      "articleId": "article-21f27b89306889300c536177",
+      "rank": 9,
+      "title": "세종 이전 공무원에 매달 20만 원 이주비 지원… 주택 6만2,000가구 공급",
+      "publisher": "한국일보",
+      "url": "https://n.news.naver.com/article/469/0000974331",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    },
+    {
+      "id": "morning-2026-12-30-2ef38165df11-010",
+      "articleId": "article-c4009689002fc479253bdaeb",
+      "rank": 10,
+      "title": "李대통령 “억지 주장에 흔들림 없어야…공공기관 지방이전에 정부역량 총집중”",
+      "publisher": "매일경제",
+      "url": "https://n.news.naver.com/article/009/0005784018",
+      "category": "금융일반 등",
+      "categoryBasis": "source"
+    }
+  ]
+}
