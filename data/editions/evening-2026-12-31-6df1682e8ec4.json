@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "evening-2026-12-31-6df1682e8ec4",
+  "channel": "evening",
+  "date": "2026-12-31",
+  "title": "2026-12-31 지급결제 아침 스크랩",
+  "items": [
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-001",
+      "articleId": "article-440d48aa9bdd849993e07f49",
+      "rank": 1,
+      "title": "\"AI 결제도 이용자 승인해야\"...'K-에이전트 결제' 표준 만든다",
+      "publisher": "뉴스1",
+      "url": "https://www.news1.kr/finance/bank/6402704",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T10:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-002",
+      "articleId": "article-5708bc50f18f09236933b36d",
+      "rank": 2,
+      "title": "계좌이체·결제 대신 해주는 AI... 내년부터 금융서비스 실증",
+      "publisher": "한국일보",
+      "url": "https://www.hankookilbo.com/news/article/A2026123010330004973?did=NA",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T12:08:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-003",
+      "articleId": "article-546ead83b10fa4a68fc30acf",
+      "rank": 3,
+      "title": "AI가 계좌이체에 예금 가입까지..내년부터 실증 추진",
+      "publisher": "MBC",
+      "url": "https://imnews.imbc.com/news/2026/econo/article/10004157_36932.html",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T11:35:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-004",
+      "articleId": "article-4dd765807871743938a9c359",
+      "rank": 4,
+      "title": "AI로 계좌 이체·상품 가입까지?...금융권 AI 에이전트 도입 첫걸음",
+      "publisher": "KBS",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751666&ref=A",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T10:17:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-005",
+      "articleId": "article-2941d3fd2ff15b798eccb740",
+      "rank": 5,
+      "title": "“AI가 송금하고 예금도 가입”...금융권 AI 에이전트 실증 착수",
+      "publisher": "디지털타임스",
+      "url": "https://www.dt.co.kr/article/12103116?ref=naver",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T10:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-006",
+      "articleId": "article-247b67fdf5452119c75477ed",
+      "rank": 6,
+      "title": "AI에 내 돈 맡겨도 될까...금융당국, 내년부터 검증",
+      "publisher": "smarttoday.co.kr",
+      "url": "https://www.smarttoday.co.kr/ko-kr/articles/114990",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T16:08:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-007",
+      "articleId": "article-16d8569d2be818dbfb39caf3",
+      "rank": 7,
+      "title": "금융위, AI 에이전트 금융거래 시대 연다...내년 2월부터 이체·결제 실...",
+      "publisher": "m-economynews.com",
+      "url": "https://www.m-economynews.com/news/article.html?no=74955",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T11:48:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-008",
+      "articleId": "article-31f3417979a80eb99894ccd2",
+      "rank": 8,
+      "title": "“금융거래도 AI비서에 맡겨볼까”... 당국 실증작업 착수",
+      "publisher": "문화일보",
+      "url": "https://www.munhwa.com/article/11642266?ref=naver",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T11:39:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-009",
+      "articleId": "article-9803932e0e72d6c48b3571b2",
+      "rank": 9,
+      "title": "AI 이체·결제 내년 1분기 실증...쇼핑 AI는 카드번호 접근 제한",
+      "publisher": "raonnews.com",
+      "url": "https://www.raonnews.com/news/article.html?no=64033",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T10:38:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-010",
+      "articleId": "article-3258788a357a48b6fc191910",
+      "rank": 10,
+      "title": "‘행동하는 AI’ 금융시장 진입...‘K-에이전트’ 시대 열린다",
+      "publisher": "조세일보",
+      "url": "http://www.joseilbo.com/news/news_read.php?class=18&grp=&uid=582841",
+      "category": "금융결제원 직접 관련",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T10:17:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-011",
+      "articleId": "article-358c86a7969b76b24f4e1759",
+      "rank": 11,
+      "title": "전자금융공동망·대형 금융사, 핵심 시스템부터 '양자내성암호' 적용키...",
+      "publisher": "dailypop.kr",
+      "url": "http://www.dailypop.kr/news/articleView.html?idxno=106386",
+      "category": "지급결제·인증·보안",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T10:30:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-012",
+      "articleId": "article-b84113bdb768456b376ec4e9",
+      "rank": 12,
+      "title": "우리은행, 개인정보 유출 12시간 전 공격 탐지...서비스 중단까지 40시간",
+      "publisher": "mdtoday.co.kr",
+      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634320",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T14:16:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-013",
+      "articleId": "article-d02b99223f7ad0a5b1c84313",
+      "rank": 13,
+      "title": "[네이버·두나무 빅딜] 간편결제·거래소 1위의 결합, 공정위가 막았다",
+      "publisher": "bloter.net",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682797",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T12:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-014",
+      "articleId": "article-164b68e1d030afa981bff4b2",
+      "rank": 14,
+      "title": "AI 계좌이체·결제 내년 1분기 실증...최종 승인은 소비자가",
+      "publisher": "데일리안",
+      "url": "https://www.dailian.co.kr/news/view/1733621/?sc=Naver",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T10:04:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-015",
+      "articleId": "article-a34af6a438c401dd5b056ac8",
+      "rank": 15,
+      "title": "AI 에이전트 '해킹·결제 사고' 막는다...TTA, 내년 말까지 표준 마련",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261230_0003928763",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T09:20:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-016",
+      "articleId": "article-225a0acf2183f3a16ce4b83f",
+      "rank": 16,
+      "title": "로켓페이 외부 진출, 간편결제 판도 흔들까···와우 순환 vs 사용 습관",
+      "publisher": "globale.co.kr",
+      "url": "https://www.globale.co.kr/news/articleView.html?idxno=42540",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T10:24:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-017",
+      "articleId": "article-319243b987bf4f2e113893df",
+      "rank": 17,
+      "title": "쿠팡 밖으로 나온 로켓페이...간편결제 시장 판 흔드나",
+      "publisher": "아시아투데이",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011792",
+      "category": "디지털금융·정책 동향",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T13:18:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-018",
+      "articleId": "article-2e8fa065d9d80fbe1e6e7afa",
+      "rank": 18,
+      "title": "가계대출 금리 3년9개월 만에 최고...차주 부담 커지고 예대금리차 확대",
+      "publisher": "econovill.com",
+      "url": "https://www.econovill.com/news/articleView.html?idxno=762741",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T10:00:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-019",
+      "articleId": "article-435dbedc75bf81b4a6ccfe82",
+      "rank": 19,
+      "title": "금감원 출신 모셨더니 제재 확률 16% 뚝... 금융지주의 속내[경제블로그...",
+      "publisher": "서울신문",
+      "url": "https://www.seoul.co.kr/news/economy/finance/2026/12/30/20261230500238?wlog_tag3=naver",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T20:11:00+09:00"
+    },
+    {
+      "id": "evening-2026-12-31-6df1682e8ec4-020",
+      "articleId": "article-7fb619a5ec1812a2c38f5128",
+      "rank": 20,
+      "title": "강준현·조상호, 한국은행 등 공공기관 27곳 세종 이전 힘 모은다",
+      "publisher": "뉴스1",
+      "url": "https://www.news1.kr/local/sejong-chungbuk/6403408",
+      "category": "금융일반 등",
+      "categoryBasis": "source",
+      "publishedAt": "2026-12-30T16:18:00+09:00"
+    }
+  ]
+}
