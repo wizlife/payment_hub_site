@@ -1,4 +1,6 @@
 {
+  "kiep": {"label": "대외경제정책연구원", "domain": "kiep.go.kr", "region": "domestic"},
+  "eba": {"label": "유럽은행감독청(EBA)", "domain": "eba.europa.eu", "region": "international"},
   "bok": {"label": "한국은행", "domain": "bok.or.kr", "region": "domestic"},
   "kif": {"label": "한국금융연구원", "domain": "kif.re.kr", "region": "domestic"},
   "kcmi": {"label": "자본시장연구원", "domain": "kcmi.re.kr", "region": "domestic"},
