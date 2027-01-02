@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T23:17:20.207900+09:00",
+  "updatedAt": "2027-01-02T20:32:56.416385+09:00",
   "window": {
-    "from": "2026-07-22",
+    "from": "2026-07-01",
     "to": "2026-12-30"
   },
   "scope": "지급결제·전자금융·인증·금융데이터·AI·보안·거래 보호 등 금융결제원 관련 공식 기관자료의 서지 목록. 첫 화면은 지급결제 중심. 원문 링크와 검증된 영문 자료의 국문 요약 제공. PDF 원문 미복제. 전체 자료의 완전 수집은 아님.",
@@ -112,6 +112,24 @@
     {
       "institution": "crefia",
       "label": "여신금융협회",
+      "status": "partial",
+      "note": "공식 연구보고서 목록에서 관련 자료의 서지·원문 링크만 선별. 기관 전체 발간물을 수록한 것은 아님."
+    },
+    {
+      "institution": "rba",
+      "label": "호주중앙은행(RBA)",
+      "status": "partial",
+      "note": "공식 연구보고서 목록에서 관련 자료의 서지·원문 링크만 선별. 기관 전체 발간물을 수록한 것은 아님."
+    },
+    {
+      "institution": "boc",
+      "label": "캐나다은행(Bank of Canada)",
+      "status": "partial",
+      "note": "공식 연구보고서 목록에서 관련 자료의 서지·원문 링크만 선별. 기관 전체 발간물을 수록한 것은 아님."
+    },
+    {
+      "institution": "worldbank",
+      "label": "세계은행(World Bank)",
       "status": "partial",
       "note": "공식 연구보고서 목록에서 관련 자료의 서지·원문 링크만 선별. 기관 전체 발간물을 수록한 것은 아님."
     }
@@ -1782,6 +1800,26 @@
       "titleKo": "미 연준, GENIUS법에 따른 연준 감독 대상 지급용 스테이블코인 발행자의 규제체계 수립에 관한 두 가지 제안에 대해 의견수렴"
     },
     {
+      "id": "doc-rba-cd0217b962861291",
+      "title": "Payments System Board Annual Report 2026",
+      "publisher": "호주중앙은행(RBA)",
+      "institution": "rba",
+      "date": "2026-09-23",
+      "type": "report",
+      "series": "Payments System Board Annual Report",
+      "issue": "",
+      "issueUrl": "",
+      "url": "https://www.rba.gov.au/publications/annual-reports/psb/2026/",
+      "summary": "호주중앙은행(RBA)은 카드 결제 시 가맹점이 소비자에게 부과하는 추가 요금을 없애고 카드사 간 수수료 상한을 낮추는 방안이 경쟁과 효율을 높일 수 있다고 평가했다. 전자결제 장애에 대비한 현금 접근성 유지와 계좌 간 지급의 개선 방향도 다뤘다.",
+      "region": "international",
+      "summaryStatus": "ready",
+      "language": "en",
+      "focus": "payment",
+      "summarySourceUrl": "https://www.rba.gov.au/publications/annual-reports/psb/2026/pdf/psb-annual-report-2026.pdf",
+      "summaryBasis": "full-text",
+      "titleKo": "호주 지급결제위원회 2026년 연차보고서"
+    },
+    {
       "id": "doc-bok-99140f97fa0e0697",
       "title": "「한국은행원화국제결제망」 시범운영 개시",
       "publisher": "한국은행",
@@ -2185,6 +2223,26 @@
       "focus": "related"
     },
     {
+      "id": "doc-boc-42e9eacf5520f8af",
+      "title": "2025 Methods-of-Payment Survey Report: Cash in an Increasingly Digital and Mobile Economy",
+      "publisher": "캐나다은행(Bank of Canada)",
+      "institution": "boc",
+      "date": "2026-08-20",
+      "type": "report",
+      "series": "Methods-of-Payment Survey",
+      "issue": "",
+      "issueUrl": "",
+      "url": "https://www.bankofcanada.ca/2026/08/staff-analytical-paper-2026-36/",
+      "summary": "캐나다은행의 2025년 조사에서 대면 결제 중 비접촉식 카드 결제가 차지한 비중은 건수와 금액 모두 60%를 넘었다. 매장 결제에서 현금 비중은 감소했지만, 응답자의 80%는 앞으로도 현금 사용을 중단할 계획이 없다고 답했다.",
+      "region": "international",
+      "summaryStatus": "ready",
+      "language": "en",
+      "focus": "payment",
+      "summarySourceUrl": "https://www.bankofcanada.ca/wp-content/uploads/2026/08/sap2026-36.pdf",
+      "summaryBasis": "full-text",
+      "titleKo": "캐나다 2025년 지급수단 조사 보고서 – 디지털·모바일 경제에서 현금의 역할"
+    },
+    {
       "id": "doc-fsc-aa478c0dfcca8976",
       "title": "가상자산사업자 신고제 강화에 맞춰 신고매뉴얼을 전면 개정합니다. - FIU·금감원, 개정 신고매뉴얼에 대한 「찾아가는 설명회」 개최",
       "publisher": "금융위원회",
@@ -2335,6 +2393,26 @@
       "summarySourceUrl": "",
       "summaryBasis": "",
       "focus": "related"
+    },
+    {
+      "id": "doc-worldbank-f8f266b018c570b7",
+      "title": "Fast Payment Systems as Macroeconomic Infrastructures (PART I) : Liquidity and Information Acceleration for Inclusive Growth",
+      "publisher": "세계은행(World Bank)",
+      "institution": "worldbank",
+      "date": "2026-07-01",
+      "type": "report",
+      "series": "FASTT · Fast Payments",
+      "issue": "",
+      "issueUrl": "",
+      "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099070626150041210",
+      "summary": "세계은행 보고서는 송금한 돈을 실제로 쓸 수 있을 때까지의 시간과 거래 정보를 확인하는 데 걸리는 시간을 구분한다. 실시간 지급시스템이 두 지연을 줄이면 가계와 기업의 예비자금 부담이 줄고 신용 접근성이 높아질 수 있다는 가설을 제시한다. 성장과 고용에 미치는 효과는 추가 검증이 필요하다고 설명한다.",
+      "region": "international",
+      "summaryStatus": "ready",
+      "language": "en",
+      "focus": "payment",
+      "summarySourceUrl": "https://documents1.worldbank.org/curated/en/099070626150041210/pdf/P512054-9f60b55f-0944-47fa-8dcd-f5f8413db725.pdf",
+      "summaryBasis": "full-text",
+      "titleKo": "거시경제 인프라로서의 실시간 지급시스템 1부 – 포용적 성장을 위한 유동성과 정보 흐름의 가속"
     }
   ]
 }
