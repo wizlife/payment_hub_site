@@ -1,4 +1,7 @@
 {
+  "worldbank": {"label": "세계은행(World Bank)", "domain": "worldbank.org", "region": "international"},
+  "boc": {"label": "캐나다은행(Bank of Canada)", "domain": "bankofcanada.ca", "region": "international"},
+  "rba": {"label": "호주중앙은행(RBA)", "domain": "rba.gov.au", "region": "international"},
   "kiep": {"label": "대외경제정책연구원", "domain": "kiep.go.kr", "region": "domestic"},
   "eba": {"label": "유럽은행감독청(EBA)", "domain": "eba.europa.eu", "region": "international"},
   "bok": {"label": "한국은행", "domain": "bok.or.kr", "region": "domestic"},
